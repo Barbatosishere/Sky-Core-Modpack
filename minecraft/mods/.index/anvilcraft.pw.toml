@@ -1,0 +1,21 @@
+filename = "anvilcraft-neoforge-1.21.1-1.6.0-rc.1.jar"
+name = "AnvilCraft: Gravity Technology"
+side = "both"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "beta"
+x-prismlauncher-version-number = "AnvilCraft 1.6.0+rc.1 · NeoForge 1.21.1"
+
+[download]
+hash = "fd6dca9343220135dccbaa3f408b48fb7e02e852"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9556690
+project-id = 986251
+
+[[x-prismlauncher-dependencies]]
+addonId = "1484302"
+type = "EMBEDDED"

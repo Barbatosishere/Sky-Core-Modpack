@@ -1,0 +1,33 @@
+filename = 'NeoEnchant-5.14.0.jar'
+name = 'NeoEnchant+'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'NeoEnchant - v5.14.0'
+
+[download]
+hash = '8c948f93d02705a7dd020f14a389878e0be7ef30'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7659255
+project-id = 1135663
+
+[[x-prismlauncher-dependencies]]
+addonId = '1135665'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1300883'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1135664'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1417361'
+type = 'OPTIONAL'

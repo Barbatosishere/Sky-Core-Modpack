@@ -1,0 +1,25 @@
+filename = 'AppliedFlux-1.21-2.1.7-neoforge.jar'
+name = 'AppliedFlux'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'AppliedFlux-1.21-2.1.7-neoforge.jar'
+
+[download]
+hash = '46080cef7d9cbf6d2bf6356d97838df03ff1e40c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9288549
+project-id = 965012
+
+[[x-prismlauncher-dependencies]]
+addonId = '957920'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'REQUIRED'

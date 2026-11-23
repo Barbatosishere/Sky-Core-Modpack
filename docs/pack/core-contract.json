@@ -1,0 +1,241 @@
+{
+  "contract_version": 1,
+  "status": "runtime_mapped_verification_in_installation_receipt",
+  "game_directory": "minecraft",
+  "display_owner": "pack_read_api_bridge",
+  "display_task_type": "custom",
+  "state_authority": "Sky Core",
+  "milestones": [
+    {
+      "name": "world_fuel",
+      "task_id": "20BCCA7D9F3BCFF7",
+      "quest_key": "world_fuel",
+      "title": "石质工作台与首批矿物",
+      "description": [
+        "在背包中用四份残渣合成原初燃料，用四份碎石按 2×2 合成石质工作台。由本队成员放置工作台。",
+        "四个输入槽各放 1 份碎石，热源槽放 1 份原初燃料。处理 200 刻后获得石英与红石各 1 份。",
+        "本队完成首批矿物处理后记录此任务。原初燃料继续用于工作台加热，真正的世界燃料配方见「借光为世界续燃」。"
+      ],
+      "source_core_milestone": "skycore:ch01/minerals_refined"
+    },
+    {
+      "name": "first_tree",
+      "task_id": "1CFBB4DB3A357129",
+      "quest_key": "first_tree",
+      "title": "生命萌芽",
+      "description": [
+        "在工作台投入矿质土、凝露、石英、红石各一份和一份原初燃料，处理 20 秒制成生命胚种。",
+        "放置另一份矿质土，主手胚种、副手凝露右键播种。上方留出居中的 3×5×3 空间，保持本队在线并等待 60 秒。",
+        "树长成后由核心记入本队进度。若任务仍锁定，先检查前面的岩石、石英和红石物品目标。",
+        "用木材和凝露在石质工作台加工营养果实。保留树苗续种，用剪刀留一些树叶，下一章可加工为线和纸。"
+      ],
+      "source_core_milestone": "skycore:ch01/first_tree"
+    },
+    {
+      "name": "first_flight",
+      "task_id": "52CA3521A4CE59A5",
+      "quest_key": "first_flight",
+      "title": "飞行技术",
+      "description": [
+        "结合安山合金、充能赛特斯与风之精华合成飞行宝石，JEI查看配方。",
+        "在本队天空岛主手右键，获得8秒浮空与30秒缓降，冷却10秒且不消耗。",
+        "本队种出第一棵树后，使用宝石实际离地上升至少4格，核心才记录首次飞行；持有或合成不完成任务。"
+      ],
+      "source_core_milestone": "skycore:ch02/first_flight"
+    },
+    {
+      "name": "first_rain",
+      "task_id": "41FA7529683B57B0",
+      "quest_key": "first_rain",
+      "title": "云与雨",
+      "description": [
+        "用玻璃、风之精华、水之精华和凝露合成云核。把云核和世界燃料投入本队露天世界复苏仪。",
+        "本队首次飞行后，仪式累计 200 刻，实际降雨时记录本队里程碑并产出 4 凝露。保留凝露给后续仪式。",
+        "没有产物时，打开本章「复苏仪开机检查」，逐项检查供燃料、头顶遮挡与输出空间。"
+      ],
+      "source_core_milestone": "skycore:ch03/rain_restored"
+    },
+    {
+      "name": "first_snow",
+      "task_id": "676AB8128C52ADBE",
+      "quest_key": "first_snow",
+      "title": "霜雪千年",
+      "description": [
+        "恢复降雨后，在石质工作台制凝霜核心，投入露天世界复苏仪。",
+        "仪式把机器所在区块东侧相邻区块改为雪原，降雨时在该寒区降雪；温暖区仍降雨。",
+        "另产8雪块与2冰。先在东侧寒区铺设平台，避免物品掉入虚空。"
+      ],
+      "source_core_milestone": "skycore:ch03/snow_restored"
+    },
+    {
+      "name": "first_thunder",
+      "task_id": "0F5C6BA1ACC7035A",
+      "quest_key": "first_thunder",
+      "title": "过·载",
+      "description": [
+        "用避雷针、火之精华、充能晶体与云核合成雷暴核心，投入露天世界复苏仪。",
+        "机器南侧两格留出空地与地面，成功产生一次安全受控闪电，恢复本队雷暴并产8红石、4铜锭。",
+        "本队下界此时开放，使用 /skycore world nether 进入，/skycore world home 返回。"
+      ],
+      "source_core_milestone": "skycore:ch03/storm_restored"
+    },
+    {
+      "name": "first_moss",
+      "task_id": "1ABDBD62941CF7C3",
+      "quest_key": "first_moss",
+      "title": "原初的生命",
+      "description": [
+        "本队完成凝霜与雷暴后，把矿质土、凝露和土/水精华在石质工作台制成苔藓培养物。",
+        "投入露天世界复苏仪，南侧两格的坚实地面变成真实苔藓，并产8苔藓和4骨粉。",
+        "苔藓用于初始锇矿物、冶金灌注机与培养基。先让任务检测到 8 份苔藓块，再留一块用骨粉扩繁。"
+      ],
+      "source_core_milestone": "skycore:ch03/first_moss"
+    },
+    {
+      "name": "first_ecosystem",
+      "task_id": "6DFC1EBFF3911E98",
+      "quest_key": "first_ecosystem",
+      "title": "生命大爆发",
+      "description": [
+        "用苔藓、Mek生物燃料、注入合金和源质宝石在石质工作台制造培养基。",
+        "投入露天世界复苏仪，南侧保留两格高空气与安全地面，创造牛、鸡、羊各两只。",
+        "另产8小麦种子与2甘蔗。围栏、农田与繁殖可建立持续食物供应。",
+        "培养基还能用于繁荣碎片、下界精华、海带与Occultism种子的启动配方，JEI查看。"
+      ],
+      "source_core_milestone": "skycore:ch04/ecosystem_created"
+    },
+    {
+      "name": "cognitive_substrate",
+      "task_id": "58BBDED579754E45",
+      "quest_key": "cognitive_substrate",
+      "title": "交换灵魂",
+      "description": [
+        "完成生态仪式后，结合Occultism灵魂协调宝石与金质祭碗、Mek精英电路、AE工程处理器和培养基，制作认知核心。",
+        "把认知核心投入露天世界复苏仪，真实产出认知基底后记录本队里程碑。",
+        "本队末地开放：/skycore world end。持有或获赠基底不能代替本队仪式。"
+      ],
+      "source_core_milestone": "skycore:ch05/cognition_substrate"
+    },
+    {
+      "name": "first_villager",
+      "task_id": "7B12BF2A0B1BFB00",
+      "quest_key": "first_villager",
+      "title": "人造人",
+      "description": [
+        "用认知基底与培养基等材料合成人造村民胚胎，投入露天世界复苏仪。",
+        "南侧留出安全地面与两格高空气，创造一名带本队归属的真实村民，并产4绿宝石。",
+        "每次仪式创造一名村民。后传的「六种职业，一座集市」提供六位村民的职业站、交易预算和备货方法。"
+      ],
+      "source_core_milestone": "skycore:ch05/first_villager"
+    },
+    {
+      "name": "trade_farmer",
+      "task_id": "2C0BA02AD4F1DEFF",
+      "quest_key": "trade_farmer",
+      "title": "文明的餐桌",
+      "description": [
+        "与本队创造的农民完成金胡萝卜交易。",
+        "凭证来自真实交易；其他来源的同名物品不会建立文明记录。",
+        "放置堆肥桶并等待村民认领职业；对应文明交易单次需3绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_farmer"
+    },
+    {
+      "name": "trade_librarian",
+      "task_id": "6B507599522C9F12",
+      "quest_key": "trade_librarian",
+      "title": "文明的文字",
+      "description": [
+        "与本队创造的图书管理员完成命名牌交易。",
+        "建立知识与命名的传统。",
+        "放置讲台并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_librarian"
+    },
+    {
+      "name": "trade_cleric",
+      "task_id": "6F4516E6B55A550D",
+      "quest_key": "trade_cleric",
+      "title": "文明的记忆",
+      "description": [
+        "与本队创造的牧师完成附魔之瓶交易。",
+        "让积累的经验进入文明档案。",
+        "放置酿造台并等待村民认领职业；对应文明交易单次需8绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_cleric"
+    },
+    {
+      "name": "trade_armorer",
+      "task_id": "3F2FBA25F1B3F023",
+      "quest_key": "trade_armorer",
+      "title": "文明的守护",
+      "description": [
+        "与本队创造的盔甲匠完成钻石胸甲交易。",
+        "放置高炉并等待村民认领职业；对应文明交易单次需24绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_armorer"
+    },
+    {
+      "name": "trade_toolsmith",
+      "task_id": "57F65BD53BF2EC12",
+      "quest_key": "trade_toolsmith",
+      "title": "文明的工具",
+      "description": [
+        "与本队创造的工具匠完成钻石镐交易。",
+        "放置锻造台并等待村民认领职业；对应文明交易单次需16绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_toolsmith"
+    },
+    {
+      "name": "trade_weaponsmith",
+      "task_id": "75963F24DB437214",
+      "quest_key": "trade_weaponsmith",
+      "title": "文明的边界",
+      "description": [
+        "与本队创造的武器匠完成钻石剑交易。",
+        "放置砂轮并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+      ],
+      "source_core_milestone": "skycore:ch06/trade_weaponsmith"
+    },
+    {
+      "name": "sky_civilization",
+      "task_id": "23D9B889F7E1BED4",
+      "quest_key": "sky_civilization",
+      "title": "收录文明：天空",
+      "description": [
+        "先完成本队创造的六种职业村民的真实交易，再用六种贸易商品与书合成文明档案。",
+        "把文明档案投入本队露天世界复苏仪，成功归档后完成主线；只取得商品不会补发贸易记录。",
+        "继续供养世界；断供和离线不会清除文明记录。"
+      ],
+      "source_core_milestone": "skycore:ch06/sky_civilization"
+    }
+  ],
+  "entropy_evidence": [
+    {
+      "name": "entropy_world_fuel_produced",
+      "task_id": "7CA1B5BDA8E08F0A",
+      "quest_key": "entropy_world_fuel_produced",
+      "source_core_evidence": "skycore:entropy/world_fuel_produced"
+    },
+    {
+      "name": "entropy_world_fuel_supplied",
+      "task_id": "1FD3E43463643248",
+      "quest_key": "entropy_world_fuel_supplied",
+      "source_core_evidence": "skycore:entropy/world_fuel_supplied"
+    }
+  ],
+  "trade_candidate_tag": "skypack:trade_basic",
+  "trade_requires_both_teams": {
+    "minecraft:cobblestone": "world_fuel",
+    "minecraft:stone": "world_fuel",
+    "minecraft:granite": "world_fuel",
+    "minecraft:diorite": "world_fuel",
+    "minecraft:andesite": "world_fuel",
+    "minecraft:oak_planks": "first_tree",
+    "minecraft:glass": "first_tree"
+  },
+  "dimension_unlocks": {
+    "nether": "first_thunder",
+    "end": "cognitive_substrate"
+  }
+}

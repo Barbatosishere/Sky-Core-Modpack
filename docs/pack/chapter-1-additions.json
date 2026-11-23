@@ -1,0 +1,36 @@
+[
+  {
+    "id":"skypack:ch01/cobblestone",
+    "json":{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"skycore:stone_fragment"}],"result":{"id":"minecraft:cobblestone","count":1}}
+  },
+  {
+    "id":"skypack:ch01/natural_soil",
+    "json":{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"skycore:mineral_soil"}],"result":{"id":"minecraft:dirt","count":1}}
+  },
+  {
+    "id":"skypack:ch02/first_water",
+    "json":{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"minecraft:bucket"},{"item":"skycore:condensate"},{"item":"skycore:condensate"},{"item":"skycore:condensate"}],"result":{"id":"minecraft:water_bucket","count":1}}
+  },
+  {
+    "id":"skypack:ch02/first_lava",
+    "json":{
+      "type":"skycore:stone_processing",
+      "inputs":[{"ingredient":{"item":"minecraft:bucket"},"count":1},{"ingredient":{"item":"minecraft:netherrack"},"count":4},{"ingredient":{"item":"minecraft:charcoal"},"count":4}],
+      "fuel":{"ingredient":{"item":"skycore:primordial_fuel"},"count":1},
+      "results":[{"id":"minecraft:lava_bucket","count":1}],
+      "duration_ticks":400,
+      "required_milestone":"skycore:ch01/first_tree"
+    }
+  },
+  {
+    "id":"skypack:ch02/nutrient_fruit",
+    "json":{
+      "type":"skycore:stone_processing",
+      "inputs":[{"ingredient":{"item":"minecraft:oak_log"},"count":1},{"ingredient":{"item":"skycore:condensate"},"count":1}],
+      "fuel":{"ingredient":{"item":"skycore:primordial_fuel"},"count":1},
+      "results":[{"id":"minecraft:apple","count":4}],
+      "duration_ticks":100,
+      "required_milestone":"skycore:ch01/first_tree"
+    }
+  }
+]

@@ -1,0 +1,3151 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "java": 21,
+  "mods": [
+    {
+      "file": "1.21.1-maid_storage_manager-1.15.6.jar",
+      "name": "Maid Storage Manager",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7976865,
+        "project-id": 1210244
+      },
+      "sha256": "15241ca71f6620f8b4b21189b1c092d470968afca55003a02fba6cf798f9f837"
+    },
+    {
+      "file": "actuallyadditions-1.3.26+mc1.21.1.jar",
+      "name": "Actually Additions",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8281896,
+        "project-id": 228404
+      },
+      "sha256": "072451bb6069025e255a39216edc0f892cda00c12b9905b552e7dd4631d44a41"
+    },
+    {
+      "file": "AdvancedAE-1.6.12-1.21.1.jar",
+      "name": "AdvancedAE",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8564177,
+        "project-id": 1084104
+      },
+      "sha256": "a01d9718667ac13899013e91c5b0b7708b9b9db1da9b8e380772dde54bbe8f41"
+    },
+    {
+      "file": "AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar",
+      "name": "AdvancedCoreInfo",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9212278,
+        "project-id": 1661923
+      },
+      "sha256": "b5c3d48012a2b2f9921588d325f0ad3802999392c4b8586483b4487ae7ac75ff"
+    },
+    {
+      "file": "AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar",
+      "name": "AdvancedLootInfo",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9212286,
+        "project-id": 1205426
+      },
+      "sha256": "b9197ee621d0d49dd4dadf641e8f6ae706f3242f567c159d0fed27a58946f693"
+    },
+    {
+      "file": "AE2-Things-1.4.2-beta.jar",
+      "name": "AE2 Things [Forge]",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5637783,
+        "project-id": 609977
+      },
+      "sha256": "9725dd363cc874601737b417ddfe675e4a5ae4a6428bdeb67ac408f775eb4241"
+    },
+    {
+      "file": "ae2ct-1.21.1-1.1.1.jar",
+      "name": "AE2: Crafting Tree",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7182163,
+        "project-id": 1086241
+      },
+      "sha256": "70a704742cf8bc13778a201a2338d0f4108dc0700bca47ed265aba02180f6777"
+    },
+    {
+      "file": "ae2jeiintegration-1.2.1.jar",
+      "name": "AE2 JEI Integration",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7727898,
+        "project-id": 1074338
+      },
+      "sha256": "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b"
+    },
+    {
+      "file": "ae2lt-2.1.4-beta3.jar",
+      "name": "AE2 Lightning Tech",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9480008,
+        "project-id": 1527395
+      },
+      "sha256": "8a59b5f07d35292e62e73cdcc4b739acf4e87c9a5a7c917b4447edc9bfd20d6f"
+    },
+    {
+      "file": "ae2ltpp-1.2.4-beta2.jar",
+      "name": "AE2LT Packaged Pattern Provider",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9453226,
+        "project-id": 1572723
+      },
+      "sha256": "f16c922d4e51d85d1f6b017e548261c77dfbc8eb28791ef426c0c73778de145f"
+    },
+    {
+      "file": "AE2NetworkAnalyzer-1.21-2.1.5-neoforge.jar",
+      "name": "AE2 Network Analyser",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7622554,
+        "project-id": 961856
+      },
+      "sha256": "74b68e9ec57dbf21a0417ce099d61b834f88efb0de3cccba4413e5dcf9d69f3c"
+    },
+    {
+      "file": "ae2omnicells-1.21.1-neoforge-1.1.6.jar",
+      "name": "OMNI Cells",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8050965,
+        "project-id": 1359517
+      },
+      "sha256": "9ced732d2140d103df8d675a1986940395c15c82dc1bfd14bf1f45e2c68a2fc1"
+    },
+    {
+      "file": "ae2wtlib-19.5.1.jar",
+      "name": "Applied Energistics 2 Wireless Terminals",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8450398,
+        "project-id": 459929
+      },
+      "sha256": "407e7300351353cb4cb7698286e180aef2bd6e7a97ec7efc6493f9daa4dbffe5"
+    },
+    {
+      "file": "allthemodium-3.2.1_mc_1.21.1.jar",
+      "name": "Allthemodium",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9143638,
+        "project-id": 364466
+      },
+      "sha256": "c18a46415b3740b5c7625656c3e8f67d4b2019022fe113f7f5a2768a3e63df0a"
+    },
+    {
+      "file": "alltheores-3.2.0_neoforge_1.21.1.jar",
+      "name": "ATO - All the Ores",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7825464,
+        "project-id": 405593
+      },
+      "sha256": "7de4018f8475874347bd8dc5b7551cad80c31446de8daae7c86aee5480f9c80a"
+    },
+    {
+      "file": "almostunified-neoforge-1.21.1-1.4.2.jar",
+      "name": "Almost Unified",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8127603,
+        "project-id": 633823
+      },
+      "sha256": "65202adf4dccf7b3033537e539e23eccc541c6a15ad88d87fa1c5a09ceb3359f"
+    },
+    {
+      "file": "anvilcraft-neoforge-1.21.1-1.6.0-rc.1.jar",
+      "name": "AnvilCraft: Gravity Technology",
+      "side": "both",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9556690,
+        "project-id": 986251
+      },
+      "sha256": "40472bc099f7e4cb81aaaa02e7a39f4a3a398d3696aca8d859a4764ca90fb1af"
+    },
+    {
+      "file": "AnvilCraft_AlloyExtension-1.21.1-neoforge-1.0.7.jar",
+      "name": "Anvilcraft:Alloy Extension",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9329972,
+        "project-id": 1319734
+      },
+      "sha256": "dceda9ec72761d5bd31d694525a3afbc3b461fdcb33d42855e1bdb9c40395b71"
+    },
+    {
+      "file": "anvilcraft_create_addition-neoforge-1.21.1-1.0.0+snapshot.15.jar",
+      "name": "AnvilCraft: Create",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9048702,
+        "project-id": 1489968
+      },
+      "sha256": "e3ac4f119ad5166ec519e9eda6d195994bc8667f12091782b9ba5dda468b7247"
+    },
+    {
+      "file": "anvilcraft_ponder-neoforge-anc-1.6-1.21.1-1.0.0+build.15.jar",
+      "name": "AnvilCraft: Ponder",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8608399,
+        "project-id": 1411305
+      },
+      "sha256": "42f76e80989ac70f010ce887772b0fd6c62517caf85cf28c4aa7e2759e8407a9"
+    },
+    {
+      "file": "Apotheosis-1.21.1-8.9.0.jar",
+      "name": "Apotheosis",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8993983,
+        "project-id": 313970
+      },
+      "sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e"
+    },
+    {
+      "file": "ApothicAttributes-1.21.1-2.11.0.jar",
+      "name": "Apothic Attributes",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9006294,
+        "project-id": 898963
+      },
+      "sha256": "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba"
+    },
+    {
+      "file": "ApothicEnchanting-1.21.1-1.6.4.jar",
+      "name": "Apothic Enchanting",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9095862,
+        "project-id": 1063926
+      },
+      "sha256": "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb"
+    },
+    {
+      "file": "ApothicSpawners-1.21.1-1.4.0.jar",
+      "name": "Apothic Spawners",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8469405,
+        "project-id": 986583
+      },
+      "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe"
+    },
+    {
+      "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "name": "AppleSkin",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7854442,
+        "project-id": 248787
+      },
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
+    },
+    {
+      "file": "Applied-Mekanistics-1.6.3.jar",
+      "name": "Applied Mekanistics",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7096962,
+        "project-id": 574300
+      },
+      "sha256": "8946fea39451dbce8e709dedbef40a52ba337bdf7a25ac0c4b503800b1bf0773"
+    },
+    {
+      "file": "applied_extended_crafting-1.2.0.jar",
+      "name": "Applied Extended Crafting",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8697824,
+        "project-id": 1484112
+      },
+      "sha256": "48179e8eb61b78c11dec19be9bd8f0e45327f467d945361d7ea76ceea50cd2b9"
+    },
+    {
+      "file": "appliedcreate-1.21.1-1.1.8.jar",
+      "name": "Applied Create",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9306615,
+        "project-id": 1474758
+      },
+      "sha256": "e05cb882fb141c6aae568fbfbb098877fc24a8dbeed0374ecf025c096432b26e"
+    },
+    {
+      "file": "appliedenergistics2-19.2.20.jar",
+      "name": "Applied Energistics 2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9676922,
+        "project-id": 223794
+      },
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "file": "appliedenhancements-1.1.7.jar",
+      "name": "Applied Enhancements",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9732878,
+        "project-id": 1665696
+      },
+      "sha256": "9fbc5f7f5432da20c31cdf45d3168cef99cbfde67131a8f6d44391fca102165d"
+    },
+    {
+      "file": "AppliedFlux-1.21-2.1.7-neoforge.jar",
+      "name": "AppliedFlux",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9288549,
+        "project-id": 965012
+      },
+      "sha256": "3fa19f02317a795334805d67318708c5025911b55c24ae273125f1a0652311b8"
+    },
+    {
+      "file": "appliedpneumatics-1.21.1-neoforge-1.0.9.jar",
+      "name": "Applied Pneumatics",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8812885,
+        "project-id": 1355087
+      },
+      "sha256": "4324627b22bf60d42c69b57b60077c09ade55d98efa1da854b0631603eceba6b"
+    },
+    {
+      "file": "architectury-13.0.12-neoforge.jar",
+      "name": "Architectury",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9608861,
+        "project-id": 419699
+      },
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
+    },
+    {
+      "file": "arlib-1.0.38.jar",
+      "name": "ARLib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8810475,
+        "project-id": 1038780
+      },
+      "sha256": "7d1c337ecb1447e0fc6dbeddfa444e4e198a61fbd6f9efd9a4607447a58019b8"
+    },
+    {
+      "file": "ars_nouveau-1.21.1-5.13.5.jar",
+      "name": "Ars Nouveau",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9521184,
+        "project-id": 401955
+      },
+      "sha256": "f2cf7ea99cf4cb3db1aa4e02c9ef3cdc8aff6ee65eb992f7b560e99741c0b904"
+    },
+    {
+      "file": "ars_ocultas-1.21.1-2.6.2.jar",
+      "name": "Ars Ocultas",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9305372,
+        "project-id": 907843
+      },
+      "sha256": "7c5bba278d785334601f7a348136c19802d90edfaced707d3a80f54f121d6a30"
+    },
+    {
+      "file": "arseng-2.1.1-beta.jar",
+      "name": "Ars Énergistique",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6203425,
+        "project-id": 905641
+      },
+      "sha256": "9e2b78101f08bf325589cb98ffba9d91171fdd76ba587d54bdef9d5de18080bc"
+    },
+    {
+      "file": "AstralSorcery-2.0.3.59.jar",
+      "name": "Astral Sorcery",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9281073,
+        "project-id": 241721
+      },
+      "sha256": "a25d11d104e450c643369f54d4d4c50a9c5cd1cda315385803804bd255b182f9"
+    },
+    {
+      "file": "AstralSorceryKJS-2101.1.1-NeoForge.jar",
+      "name": "KubeJS AstralSorcery",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9116046,
+        "project-id": 1714080
+      },
+      "sha256": "ea3a4a863d83edf803925e0a55082394763bf5270a3837cea37b406e8533de2c"
+    },
+    {
+      "file": "athena-neoforge-1.21.1-4.0.6.jar",
+      "name": "Athena",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8061947,
+        "project-id": 841890
+      },
+      "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5"
+    },
+    {
+      "file": "balm-neoforge-1.21.1-21.0.67.jar",
+      "name": "Balm",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9406246,
+        "project-id": 531761
+      },
+      "sha256": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34"
+    },
+    {
+      "file": "bblcompat-1.21.1-5.6.8.jar",
+      "name": "BBL Compat",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7588303,
+        "project-id": 1052840
+      },
+      "sha256": "4eebdf33ea9e48fb4c596e461f84e798a7a24718390963ccf5f60f8993a0b9c9"
+    },
+    {
+      "file": "bblcore-1.21-1.3.20.jar",
+      "name": "BBL Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7048684,
+        "project-id": 1135181
+      },
+      "sha256": "7a051acd70d87cda57e86ca7af89133e2098b65918a448fe8d7ef8175f2176dc"
+    },
+    {
+      "file": "better_lib-neoforge-1.21.1-1.0.113.jar",
+      "name": "Better lib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9319311,
+        "project-id": 1150683
+      },
+      "sha256": "95cf137068a1cda2e647ef0266fa64acc892a8ade2a016076f099757c923dfa9"
+    },
+    {
+      "file": "BetterPingDisplay-1.21.1-1.1.jar",
+      "name": "Better Ping Display",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5936660,
+        "project-id": 292038
+      },
+      "sha256": "f8388de4831ca70f3e94d98d4655278b514f8589234fa92df0d6b2ff1dff321b"
+    },
+    {
+      "file": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "name": "Bookshelf",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7606240,
+        "project-id": 228525
+      },
+      "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
+    },
+    {
+      "file": "botanypots-neoforge-1.21.1-21.1.44.jar",
+      "name": "Botany Pots",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8243851,
+        "project-id": 353928
+      },
+      "sha256": "45b23ac195511f724f62ab5f0c2d7a1c2c2403ff324a7403a1142e28a7d65edd"
+    },
+    {
+      "file": "botanypotsmystical-neoforge-1.21.1-21.1.12.jar",
+      "name": "Botany Pots - Mystical Agriculture Compat",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8177218,
+        "project-id": 1329409
+      },
+      "sha256": "f7c67bb0fce976b8dfdd1c07e499fbdc472e1e97305ca7ae5e57ccba780f293e"
+    },
+    {
+      "file": "botanypotstiers-neoforge-1.21.1-7.0.11.jar",
+      "name": "Botany Pots Tiers",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7878798,
+        "project-id": 526754
+      },
+      "sha256": "2b7e569b7f095d9c72653e9f37b06558afe136fd6ef4afe2c524a2927147af35"
+    },
+    {
+      "file": "botanytrees-neoforge-1.21.1-21.1.7.jar",
+      "name": "Botany Trees",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8188485,
+        "project-id": 411357
+      },
+      "sha256": "72060638703da61e868d5d52674c580a58ed68cfc80a99697d360f8ed0092678"
+    },
+    {
+      "file": "BrandonsCore-1.21.1-3.2.1.309.jar",
+      "name": "Brandon's Core",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7130990,
+        "project-id": 231382
+      },
+      "sha256": "076b44de51c606e6cdd89694ac0a879fc028d4f0103880ef44f47dbcc69f1d23"
+    },
+    {
+      "file": "buildinggadgets2-21.1.1.jar",
+      "name": "Building Gadgets 2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9310471,
+        "project-id": 298187
+      },
+      "sha256": "cddd7b4345fdc38a4fc2ec0d85b55fd374d19f9edaf652747b95cb7881a72cce"
+    },
+    {
+      "file": "casting-1.21.1-2.3.16.jar",
+      "name": "Casting",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9696924,
+        "project-id": 1052163
+      },
+      "sha256": "14becf5f086d7e8f29c81a3c2b8c2426a66dc5bfa5d0f9bc010c88d95f10072e"
+    },
+    {
+      "file": "ClickMachine-1.21.1-9.0.1.jar",
+      "name": "Click Machine",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6751569,
+        "project-id": 298275
+      },
+      "sha256": "c1988d3267ab74d32e0e5419418bbcf45b465b10253a944d87cad3439f612545"
+    },
+    {
+      "file": "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+      "name": "Client Tweaks",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8696976,
+        "project-id": 251407
+      },
+      "sha256": "d14dfd2bf6d36e6bffe95e727444d73d5c5dfaec2b59cd67ef5686ceb2ef411f"
+    },
+    {
+      "file": "cloth-config-15.0.140-neoforge.jar",
+      "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5729127,
+        "project-id": 348521
+      },
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+    },
+    {
+      "file": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "name": "Clumps",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5623731,
+        "project-id": 256717
+      },
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "file": "cobblegengalore-1.21.1-0.2.9.jar",
+      "name": "Cobblegen Galore",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8523192,
+        "project-id": 1108467
+      },
+      "sha256": "06f2969117c1b79c3114f3cc695f736e78ccab54dc5f8ce81cd585283da42ba2"
+    },
+    {
+      "file": "CodeChickenLib-1.21.1-4.6.1.529.jar",
+      "name": "CodeChicken Lib 1.8.+",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8491811,
+        "project-id": 242818
+      },
+      "sha256": "8c453d5c49092860e9d7a692eb858ea54c15d0f9598daae524f9590f8edf276f"
+    },
+    {
+      "file": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "name": "Colorful Hearts",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6830399,
+        "project-id": 854213
+      },
+      "sha256": "332a7f3df1274cabeae05e9361c41561c42a670787adc7e4b6795961b4721401"
+    },
+    {
+      "file": "commoncapabilities-1.21.1-neoforge-2.11.6.jar",
+      "name": "Common Capabilities",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8859298,
+        "project-id": 247007
+      },
+      "sha256": "05f8237f6ae7e5acf1a8c0756c714da1d6b3151fea4ad60941b57de788315abf"
+    },
+    {
+      "file": "compactextremereactor-1.0.0-NeoForge-1.21.1.jar",
+      "name": "Compact Extreme Reactor",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8855322,
+        "project-id": 1690681
+      },
+      "sha256": "d6a44ed2dddaeab8c1a576716edf5e51483ebf8e9851fdaa80b465330e8a5756"
+    },
+    {
+      "file": "compactmachines-neoforge-7.0.81.jar",
+      "name": "Compact Machines",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7621553,
+        "project-id": 224218
+      },
+      "sha256": "3518f73228c6eae5829ac087e8644a8b06c8a3b494b9f411958b8d33771eade5"
+    },
+    {
+      "file": "compactmekanismmachinesplus-0.4.0.jar",
+      "name": "Compact Mekanism Machines Plus",
+      "side": "both",
+      "source": {
+        "provider": "manual"
+      },
+      "sha256": "6868b6dcdc25089207867bf905e7ef509cdd5c8cf3cd7bcd65db681e9db6325b"
+    },
+    {
+      "file": "configured-neoforge-1.21.1-2.6.3.jar",
+      "name": "Configured",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7276577,
+        "project-id": 457570
+      },
+      "sha256": "421ffd2604b5487cbdb284d1eb5d1cb8a7d28f3ff84d5b4bda25e0a579282a15"
+    },
+    {
+      "file": "ConstructionSticks-1.21.1-1.5.0.jar",
+      "name": "Construction Sticks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8763707,
+        "project-id": 1156098
+      },
+      "sha256": "26520f830b243840f8ce6faf2ba0ec4abe9ea8ef1afd1086ca9d6f56bfb7dde2"
+    },
+    {
+      "file": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "name": "Controlling",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6368976,
+        "project-id": 250398
+      },
+      "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0"
+    },
+    {
+      "file": "cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
+      "name": "Cooking for Blockheads",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9647375,
+        "project-id": 231484
+      },
+      "sha256": "40bd14389ecc36f6f3b7dcdfdee1b56160341fbe1d161ae3997770a0bbb5a1ff"
+    },
+    {
+      "file": "craftingstationjei-1.21.1-NeoForge-2.2.1.jar",
+      "name": "Crafting Station",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9239422,
+        "project-id": 1127715
+      },
+      "sha256": "8ccd2a3dab70fa4598d74bdb242098211d58a89d347d4d9b482a95330391247a"
+    },
+    {
+      "file": "craftingtweaks-neoforge-1.21.1-21.1.11.jar",
+      "name": "Crafting Tweaks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8697050,
+        "project-id": 233071
+      },
+      "sha256": "0964fefc4a07120a53232b2d934fac4baf15fdaa99b69add30a18a642bc1cf98"
+    },
+    {
+      "file": "CraftTweaker-neoforge-1.21.1-21.0.38.jar",
+      "name": "CraftTweaker",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7772819,
+        "project-id": 239197
+      },
+      "sha256": "4c4a95ca706e1aec41145b2db32737f2aebf1fdedefda0b35b651cad3fa4abaf"
+    },
+    {
+      "file": "create-1.21.1-6.0.10.jar",
+      "name": "Create",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7963363,
+        "project-id": 328085
+      },
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "file": "create_better_motors-4.0.0.jar",
+      "name": "Create Better Motors (Crafts & Additions Addon)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8340571,
+        "project-id": 1162812
+      },
+      "sha256": "d80322eded19804762d97af964df27cb336cd839dac4d0391649307b493a7585"
+    },
+    {
+      "file": "create_connected-1.3.3-mc1.21.1.jar",
+      "name": "Create: Connected",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8777573,
+        "project-id": 947914
+      },
+      "sha256": "89d2404d2d5bc696b1813e39b9d1616a41888f74a648771152b0b0323a490265"
+    },
+    {
+      "file": "createaddition-1.7.2.jar",
+      "name": "Create Crafts & Additions",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9029800,
+        "project-id": 439890
+      },
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "file": "createbetterfps-1.21.1-1.1.5.jar",
+      "name": "Create Better FPS",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8908301,
+        "project-id": 1217518
+      },
+      "sha256": "13fff8caa3fd6de652d12f8a989180c502bc11009e2a16bb0f89bb47fa57bac3"
+    },
+    {
+      "file": "createjeicompat-1.0.3.jar",
+      "name": "Create JEI Compat",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8534122,
+        "project-id": 1422344
+      },
+      "sha256": "f2f1d42caf628cddb29de7991c5a4d64f8ceef21727df997c4c355bfa20c5cf1"
+    },
+    {
+      "file": "createnuclear-2.0.2-neoforge.jar",
+      "name": "Create Nuclear",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9750470,
+        "project-id": 989797
+      },
+      "sha256": "223f36d42996665f7ba0c0812b92a10b0aface0e1371c8c314f8da0250867b01"
+    },
+    {
+      "file": "createstockbridge-1.21.1-0.2.0.jar",
+      "name": "Create Stock Bridge",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8044769,
+        "project-id": 1256341
+      },
+      "sha256": "e1ac644064fb9276d4aa529c2c3ff67ec4eb0e87b06f27f4c7cfeb1f38a0a613"
+    },
+    {
+      "file": "createultimine-1.21.1-neoforge-1.4.0.jar",
+      "name": "Create Ultimine",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9682486,
+        "project-id": 1231381
+      },
+      "sha256": "e5a447beea53fe0074bf7ab1977b1210a1c9be57b11427731b6f203cb454f92d"
+    },
+    {
+      "file": "Cucumber-1.21.1-8.0.16.jar",
+      "name": "Cucumber Library",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8035802,
+        "project-id": 272335
+      },
+      "sha256": "371f9551c676b76a39d5580be28f5cfeff364e131ad138fbf7108aeb2712f43f"
+    },
+    {
+      "file": "curios-neoforge-9.6.0-1.21.1.jar",
+      "name": "Curios API",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9694505,
+        "project-id": 309927
+      },
+      "sha256": "5ae6703ac25a5cfb138ce34924799b642021c8109aacef578e899e8591d67a3e"
+    },
+    {
+      "file": "CustomMachinery-neoforge-1.21.1-0.10.77.jar",
+      "name": "Custom Machinery",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9589802,
+        "project-id": 457017
+      },
+      "sha256": "aa72678a3cc7bbd755b8ced353c0c659031384d03beaa698542a43f7485be0d6"
+    },
+    {
+      "file": "CustomMachineryMekanism-1.21.1-1.4.17.jar",
+      "name": "Custom Machinery Mekanism",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8946960,
+        "project-id": 721079
+      },
+      "sha256": "d50c2973d614b60d85c45a4d8668c551d46b46e2e159521657ec8db6b527a25e"
+    },
+    {
+      "file": "cyclopscore-1.21.1-neoforge-1.30.2.jar",
+      "name": "Cyclops Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9626282,
+        "project-id": 232758
+      },
+      "sha256": "00a9dd8ca88ff5f71de08b9b795e4d92ea42a8a9dd37913ce01b15e4b9bee9b1"
+    },
+    {
+      "file": "death_muffler_fix-1.0.1-NeoForge-1.21.1.jar",
+      "name": "Death Muffler Fix",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8685618,
+        "project-id": 1589560
+      },
+      "sha256": "b971c410ec34791f85cbed7ad6cf55d91acc1f1b2cf1f435068e6b559ee84e2b"
+    },
+    {
+      "file": "Draconic-Evolution-1.21.1-3.1.4.633.jar",
+      "name": "Draconic Evolution",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8797042,
+        "project-id": 223565
+      },
+      "sha256": "e89f3a23a5478e35099905d7c08f9f6a2ff70289e964904e91f06a7ceeed39b5"
+    },
+    {
+      "file": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+      "name": "MmmMmmMmmMmm (Target Dummy)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8903254,
+        "project-id": 225738
+      },
+      "sha256": "eaece070b290e8399d97dfd01f8e4c0d8da5772efe50d97c99343e35b116cb67"
+    },
+    {
+      "file": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "name": "Dynamic FPS",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7546938,
+        "project-id": 335493
+      },
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
+    },
+    {
+      "file": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
+      "name": "Easy Villagers",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9289481,
+        "project-id": 400514
+      },
+      "sha256": "430a4b534c27d2fbbdf6c40bc3b9887a89a59d1a8cad6301246afc66dc721715"
+    },
+    {
+      "file": "elevatorid-neoforge-1.21.1-1.11.4.jar",
+      "name": "OpenBlocks Elevator",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6199696,
+        "project-id": 250832
+      },
+      "sha256": "c3908b14549addaa18951c473d2d1f67a3df61bcf5599c6031e71ca5685bf14c"
+    },
+    {
+      "file": "EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+      "name": "Enchanting Infuser",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7844709,
+        "project-id": 551151
+      },
+      "sha256": "8f0d315de1e404e5760297b862ab13f1d0f16246f9e6ce1db612ac332c4a2089"
+    },
+    {
+      "file": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+      "name": "Enchantment Descriptions",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8693034,
+        "project-id": 250419
+      },
+      "sha256": "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f"
+    },
+    {
+      "file": "enderio-8.2.14-beta.jar",
+      "name": "Ender IO",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9636417,
+        "project-id": 64578
+      },
+      "sha256": "1f6131db148b9bff5faa2c8678bcea0f5e8a097557d65119df7ced8db090856d"
+    },
+    {
+      "file": "enderio_conduit_opt-1.1.7-1.21.1.jar",
+      "name": "Ender IO: Conduit Optimizer",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9569720,
+        "project-id": 1575307
+      },
+      "sha256": "0a3b458ac5fe0896ab78f1de875fa0d3f775fcefa145a91bc54713c9351820f3"
+    },
+    {
+      "file": "enderio_evolution-3.1.6-NeoForge-1.21.1.jar",
+      "name": "Ender IO:Evolution",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9569722,
+        "project-id": 1453074
+      },
+      "sha256": "eb42c81fc44ddd6d9159691bd90fd138fa10bde165f31eb55dc5d8331fb83020"
+    },
+    {
+      "file": "entangled-1.3.21-neoforge-mc1.21.jar",
+      "name": "Entangled",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7783144,
+        "project-id": 301034
+      },
+      "sha256": "ed3d17b890029613da36146fd558d5d614595eefc6a9b9e6447ae95b0970d9c4"
+    },
+    {
+      "file": "exdeorum-3.12.jar",
+      "name": "Ex Deorum",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8384464,
+        "project-id": 901420
+      },
+      "sha256": "c77f59ecac64b147250e217d8fcda58899d07c62088bdc3a2a135514561215b4"
+    },
+    {
+      "file": "exmachinis-deorum-1.21.1-4.0.3.jar",
+      "name": "Ex Machinis: Divitiae Deorum",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8349644,
+        "project-id": 980111
+      },
+      "sha256": "b43a6f693ccf478e1bb28adea876144b67f81b989df9185c0b164d9a4d91910e"
+    },
+    {
+      "file": "explorerscompass-edited-1.21.1-3.0.4-neoforge.jar",
+      "name": "Explorer's Compass Edited",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8234657,
+        "project-id": 1203888
+      },
+      "sha256": "48d2850a0203ed57eca871179bcaa817f8aaac6273cf02db73e9ba20bcc5a961"
+    },
+    {
+      "file": "ExtendedAE-1.21-2.2.43-neoforge.jar",
+      "name": "ExtendedAE",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9391213,
+        "project-id": 892005
+      },
+      "sha256": "d723ad922d51868eaa393aa6c5439ce21ead37562dc48f29a08ef5828e841838"
+    },
+    {
+      "file": "extendedae_plus-1.6.4.2.jar",
+      "name": "ExtendedAE-Plus",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9677920,
+        "project-id": 1337639
+      },
+      "sha256": "b7c58f1f4cd2208c054c04a8d2d02b566ec1da3f869a4dd0728688f7bf64f5c3"
+    },
+    {
+      "file": "ExtendedCrafting-1.21.1-7.0.9.jar",
+      "name": "Extended Crafting",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8796905,
+        "project-id": 268387
+      },
+      "sha256": "8f40db51bbd946709c17614eca2e661c32141480ea6942d332154c9b3545cbaf"
+    },
+    {
+      "file": "extrahnn-1.21.1-2.2.5-NeoForge.jar",
+      "name": "Extra Hostile Neural Networks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8531861,
+        "project-id": 1162278
+      },
+      "sha256": "e2c2f31a3a39b9e155cc89f562d768c4b071dd2b5c709ba71ee9ebff92bc44cd"
+    },
+    {
+      "file": "ExtremeReactors2-1.21.1-2.4.28.jar",
+      "name": "Extreme Reactors",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7344744,
+        "project-id": 250277
+      },
+      "sha256": "74fdfdfc91c3c8e5a439d411e6f081d12193635fffe2c55142f2f28f75b9d621"
+    },
+    {
+      "file": "FarmersDelight-1.21.1-1.3.4.jar",
+      "name": "Farmer's Delight",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8765184,
+        "project-id": 398521
+      },
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "file": "farmingforblockheads-neoforge-1.21.1-21.1.14.jar",
+      "name": "Farming for Blockheads",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8969759,
+        "project-id": 261924
+      },
+      "sha256": "473e1e2fe970df030119f4d1e0214bcf0fd9b1673912c63bf6c5b5a75e65d2de"
+    },
+    {
+      "file": "FastFurnace-1.21.1-9.0.1.jar",
+      "name": "FastFurnace",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6751551,
+        "project-id": 299540
+      },
+      "sha256": "4a8743c5d870aa9885d65e20d728c76fec894e01e81d1b49ef0f4459a67f0eea"
+    },
+    {
+      "file": "fastleafdecay-35.jar",
+      "name": "Fast Leaf Decay",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5849090,
+        "project-id": 230976
+      },
+      "sha256": "0b90f259caef64c3aa09d05427859990a51adec072540a9c598370b86c966a98"
+    },
+    {
+      "file": "FastSuite-1.21.1-6.0.7.jar",
+      "name": "FastSuite",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7527945,
+        "project-id": 475117
+      },
+      "sha256": "3e274cd01bdc27dff8e2514213f1c45306c86fe38e4271a4209bc1471de6c70d"
+    },
+    {
+      "file": "FastWorkbench-1.21.1-9.1.3.jar",
+      "name": "FastWorkbench",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6751534,
+        "project-id": 288885
+      },
+      "sha256": "abf593ba1584c761f198989008d334c95932afe0a7c6b16af4baa16b54fd1449"
+    },
+    {
+      "file": "ferritecore-7.0.3-neoforge.jar",
+      "name": "FerriteCore ((Neo)Forge)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7524151,
+        "project-id": 429235
+      },
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "file": "flickerfix-1.21.1-6.1.0.jar",
+      "name": "FlickerFix",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7413025,
+        "project-id": 431430
+      },
+      "sha256": "5b3a18046867f9809820de5e8716285541d5b5418c00215c2ed28ff0246239cd"
+    },
+    {
+      "file": "flux_overdrive-1.0.4-1.21.1.jar",
+      "name": "Flux Overdrive",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8502760,
+        "project-id": 1533365
+      },
+      "sha256": "daa0b48ac801e40991bcf51bdcea4f0c55ccd7b34af19838d67ec662db2ce0d5"
+    },
+    {
+      "file": "FluxNetworks-1.21.1-8.0.0.jar",
+      "name": "Flux Networks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6089446,
+        "project-id": 248020
+      },
+      "sha256": "29e511b2d76f85bd247aa213a92bb059ecc037fcc3fed82baffcff97b638d3a6"
+    },
+    {
+      "file": "forbidden_arcanus-1.21.1-2.6.2.jar",
+      "name": "Forbidden Arcanus",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9308904,
+        "project-id": 309858
+      },
+      "sha256": "b6a37ddceb2d1a4260f2463983c4c24f0835244de4bdcb040027dca89d70772d"
+    },
+    {
+      "file": "ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "name": "Forge Config API Port",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7213611,
+        "project-id": 547434
+      },
+      "sha256": "1fffe12e3e8343ef52d306ee29f7d6f6724d47a185a375c4a3c75aab3894c68d"
+    },
+    {
+      "file": "forgivingvoid-neoforge-1.21.1-21.1.7.jar",
+      "name": "Forgiving Void",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7966159,
+        "project-id": 271009
+      },
+      "sha256": "49073587e3650bbf53b76476c65128715b31559fe21d4ff58bb8c738d08cbcb3"
+    },
+    {
+      "file": "ftb-chunks-neoforge-2101.1.24.jar",
+      "name": "FTB Chunks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9594476,
+        "project-id": 314906
+      },
+      "sha256": "4fd569936a0dc966e114d92d98277baec6c9b8337b215a30648b63f9cb860a1f"
+    },
+    {
+      "file": "ftb-essentials-neoforge-2101.1.10.jar",
+      "name": "FTB Essentials (Forge & Fabric)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8442866,
+        "project-id": 410811
+      },
+      "sha256": "a61de1b883ec9d6d652276f453e8e60b18bd315fef8c62f21d6545260d526587"
+    },
+    {
+      "file": "ftb-filter-system-neoforge-21.1.5.jar",
+      "name": "FTB Filter System",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9698388,
+        "project-id": 943925
+      },
+      "sha256": "0d6b9fe2d0d26ed326ed074b18d436d51e2a610042577093b2bba71f895f243b"
+    },
+    {
+      "file": "ftb-library-neoforge-2101.1.40.jar",
+      "name": "FTB Library",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9650381,
+        "project-id": 404465
+      },
+      "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+    },
+    {
+      "file": "ftb-quests-neoforge-2101.1.39.jar",
+      "name": "FTB Quests",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9650792,
+        "project-id": 289412
+      },
+      "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+    },
+    {
+      "file": "ftb-teams-neoforge-2101.1.12.jar",
+      "name": "FTB Teams",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9434081,
+        "project-id": 404468
+      },
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+    },
+    {
+      "file": "ftb-ultimine-neoforge-2101.1.15.jar",
+      "name": "FTB Ultimine (NeoForge)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8231400,
+        "project-id": 386134
+      },
+      "sha256": "1393a85ceb6e4794450d5f06043e3a033278e31b86de8e03950d8b87604b2213"
+    },
+    {
+      "file": "ftb-xmod-compat-neoforge-21.1.14.jar",
+      "name": "FTB XMod Compat",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9344504,
+        "project-id": 889915
+      },
+      "sha256": "143c79710af4e17dbff7bb933f2e17c667091353e188e5d53fdaab4220a5ff64"
+    },
+    {
+      "file": "ftbbackups2-neoforge-1.21-1.0.28.jar",
+      "name": "FTB Backups 2",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5501351,
+        "project-id": 622737
+      },
+      "sha256": "03f8e0c2f2a7b5140e3cfd362fca1613f311d7b5175096a41b030a6389796630"
+    },
+    {
+      "file": "functionalstorage-1.21.1-1.5.8.jar",
+      "name": "Functional Storage",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8459097,
+        "project-id": 556861
+      },
+      "sha256": "e3e7368c28a24e7de5b877988aa92cc94ca7417c8f60b7d28e7f584a94a51147"
+    },
+    {
+      "file": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "name": "Fusion (Connected Textures)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9070353,
+        "project-id": 854949
+      },
+      "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048"
+    },
+    {
+      "file": "GatewaysToEternity-1.21.1-5.1.0.jar",
+      "name": "Gateways to Eternity",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6926284,
+        "project-id": 417802
+      },
+      "sha256": "5e4f87781e045e67492c0589b1062504df76ca33215ab0358fc8e4a1be5efac5"
+    },
+    {
+      "file": "geckolib-neoforge-1.21.1-4.9.4.jar",
+      "name": "GeckoLib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9748637,
+        "project-id": 388172
+      },
+      "sha256": "5f5d93386b6a660439a77c5cfda67b47a957864a3a6462a015bcc8402bfbb5b3"
+    },
+    {
+      "file": "GeOre-1.21.1-6.2.4.jar",
+      "name": "GeOre",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9101819,
+        "project-id": 530544
+      },
+      "sha256": "4ede6471a131726275f79e25b20289cdc729db879a6aeb58fd46c818c5dfbdb2"
+    },
+    {
+      "file": "Glodium-1.21-2.2-neoforge.jar",
+      "name": "Glodium",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5821676,
+        "project-id": 957920
+      },
+      "sha256": "369e99753df0bdc90a38a8c52df4abb37baf6b18c6ca130af4c7bc75fb160a85"
+    },
+    {
+      "file": "gravestone-neoforge-1.21.1-1.0.40.jar",
+      "name": "GraveStone Mod",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8671622,
+        "project-id": 238551
+      },
+      "sha256": "204be9ccb8632a56a87aee9aab4c7874d0f6749f566c07f5dd420d24e24dc8b0"
+    },
+    {
+      "file": "growthacceleratortiers-2.0.1+1.21.1.jar",
+      "name": "Growth Accelerator Tiers",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9212851,
+        "project-id": 1316818
+      },
+      "sha256": "79b2c075cefb4bb3bd615970f396ad7aac648239aa6cc34b4ab6dfd265f24342"
+    },
+    {
+      "file": "guideme-21.1.22.jar",
+      "name": "GuideME",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9366366,
+        "project-id": 1173950
+      },
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    {
+      "file": "HostileNeuralNetworks-1.21.1-6.6.0.jar",
+      "name": "Hostile Neural Networks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9712530,
+        "project-id": 552574
+      },
+      "sha256": "e001ae03bf41c033c7fed28980ea1076d75086a4e5292e37627969cbaa5a26d6"
+    },
+    {
+      "file": "I18nUpdateMod-3.8.0-all.jar",
+      "name": "I18nUpdateMod",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9670319,
+        "project-id": 297404
+      },
+      "sha256": "340116c57f1aee1d8f69e8c120ae996c3057026b12e44ca960b1c2ee984a02ee"
+    },
+    {
+      "file": "ifmup-1.0.3-mc1.21.1-neoforge.jar",
+      "name": "Industrial Foregoing：More Upgrade Plugins",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8936676,
+        "project-id": 1512810
+      },
+      "sha256": "156c58cc27e759e02eba288e4816944d8da39a3f94390f94a967bd041f4d7e74"
+    },
+    {
+      "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "name": "ImmediatelyFast",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9165518,
+        "project-id": 686911
+      },
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+    },
+    {
+      "file": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+      "name": "Immersive Engineering",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6733669,
+        "project-id": 231951
+      },
+      "sha256": "45942985a4a4aebf265b8e22a0c54a96208637471f36f2532ff5d4911322debc"
+    },
+    {
+      "file": "incontrol-1.21-10.3.1.jar",
+      "name": "InControl",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9321501,
+        "project-id": 257356
+      },
+      "sha256": "ed80956fdc224d5a5284eabd92fcb20a3c0b559e23e011296ff29057f62613c7"
+    },
+    {
+      "file": "industrialforegoing-1.21-3.6.39.jar",
+      "name": "Industrial Foregoing",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8370717,
+        "project-id": 266515
+      },
+      "sha256": "abeb644675398e7729eb5f3637e1dfbe080e0dbdfcced1b19bd4ab595ccdd4bb"
+    },
+    {
+      "file": "integrateddynamics-1.21.1-neoforge-1.39.1.jar",
+      "name": "IntegratedDynamics",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9626576,
+        "project-id": 236307
+      },
+      "sha256": "8adc049cb458fc25440218d19be656d40b6c734523fa6b4514e03cc81b64f564"
+    },
+    {
+      "file": "integratedmekanism-1.21.1-neoforge-1.2.0.jar",
+      "name": "IntegratedMekanism",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9239411,
+        "project-id": 1332544
+      },
+      "sha256": "f8b97794a0f237cbe2fe93db1bfac5a776d1862269424d6e2ac240220fd4fe27"
+    },
+    {
+      "file": "integratedterminals-1.21.1-neoforge-1.11.3.jar",
+      "name": "IntegratedTerminals",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9732500,
+        "project-id": 295910
+      },
+      "sha256": "eceb729001d3a70ad5fb5f7a196764dc45e30e3e4d6e3507ded315035797864e"
+    },
+    {
+      "file": "integratedtunnels-1.21.1-neoforge-1.13.1.jar",
+      "name": "IntegratedTunnels",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9494567,
+        "project-id": 251389
+      },
+      "sha256": "ec58c1ac96aaaaf369888db0db23d08d45533fe222afdb4cd5f94c1320d3bfee"
+    },
+    {
+      "file": "invtweaks-1.21.1-1.4.0.jar",
+      "name": "Inventory Tweaks Refoxed",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9488021,
+        "project-id": 976858
+      },
+      "sha256": "1a3b54d390c784daab0548fdf0273a1a88c8259e0d6b236630546d24f869fc95"
+    },
+    {
+      "file": "iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "name": "Iris & Oculus Flywheel Compat",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8047971,
+        "project-id": 659897
+      },
+      "sha256": "f5351cf9a838ae1624fcda78a8734b52cfde20de824db30e3f00dd00b9128ec8"
+    },
+    {
+      "file": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "name": "Iris Shaders",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8242804,
+        "project-id": 455508
+      },
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "file": "ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+      "name": "Iron Furnaces",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7034259,
+        "project-id": 237664
+      },
+      "sha256": "97c0d7c323fda4aa852fdce69bf1250a40323bb9d34ef6c87790e07334d1c2de"
+    },
+    {
+      "file": "itemcollectors-1.1.10-neoforge-mc1.21.jar",
+      "name": "Item Collectors",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5550187,
+        "project-id": 395620
+      },
+      "sha256": "148a3a90f2cfcff8c8c1549a4e7b706494ebc9bd859d848158f469426e6e5fb5"
+    },
+    {
+      "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "name": "Jade 🔍",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8591319,
+        "project-id": 324717
+      },
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+    },
+    {
+      "file": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "name": "Jade Addons (Neo/Forge)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9056575,
+        "project-id": 583345
+      },
+      "sha256": "1e7ce561f66c90446797e57f836c4459bb0dbc408b6bd551e5e18038774641ae"
+    },
+    {
+      "file": "jdte-0.6.5.4.jar",
+      "name": "JDT Extras",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9664764,
+        "project-id": 1566414
+      },
+      "sha256": "98a1efdb9043efaf73118e2825fe9ac2f2299cc63e09d675bc36e4157face3d9"
+    },
+    {
+      "file": "jecharacters-1.21.1-neoforge-4.5.30.jar",
+      "name": "Just Enough Characters",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9163765,
+        "project-id": 250702
+      },
+      "sha256": "1b8e41c97fe4bc3b569475c2adb1351a38547e25bfda322a6ab80e44efd992e1"
+    },
+    {
+      "file": "jei-1.21.1-neoforge-19.70.0.469.jar",
+      "name": "Just Enough Items",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9393327,
+        "project-id": 238222
+      },
+      "sha256": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+    },
+    {
+      "file": "jeimultiblocks-1.21.1-1.0.6.jar",
+      "name": "Just Enough Immersive Multiblocks",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7131196,
+        "project-id": 634571
+      },
+      "sha256": "86098b6a34a311e845713a199491458972f3a5f68cb7d6b9b380b4f576e20027"
+    },
+    {
+      "file": "justdirethings-1.5.7.jar",
+      "name": "Just Dire Things",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7463040,
+        "project-id": 1002348
+      },
+      "sha256": "6e5f7dd7091cc271fee66b0df62bde2250e8b52397b51dd911f79c088eb22d2f"
+    },
+    {
+      "file": "JustEnoughMekanismMultiblocks-1.21.1-7.23.jar",
+      "name": "Just Enough Mekanism Multiblocks",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9068212,
+        "project-id": 898746
+      },
+      "sha256": "69ba91372eed3ad69cafcc6bd8e2afec85e2a009a13e4e4814c4f474812985d6"
+    },
+    {
+      "file": "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+      "name": "Just Enough Professions (JEP)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7966681,
+        "project-id": 417645
+      },
+      "sha256": "b34d6bb434d507874a6ebe49d40169c26f7cad8f51c9ffea615eedb153746696"
+    },
+    {
+      "file": "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+      "name": "Just Enough Resources",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9452611,
+        "project-id": 240630
+      },
+      "sha256": "229f2f446668b8ac96c9b27fde4679261181f97a61277f910b6479cc9690f7d2"
+    },
+    {
+      "file": "kjsbotanypots-1.3.2.jar",
+      "name": "KubeJS Botany Pots",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7181867,
+        "project-id": 832870
+      },
+      "sha256": "5e66ccb2956665b9860d57ed05bb237f9dba8610525d2af3bb6020ace800f404"
+    },
+    {
+      "file": "kleeslabs-neoforge-1.21.1-21.1.11.jar",
+      "name": "KleeSlabs",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8163148,
+        "project-id": 241895
+      },
+      "sha256": "b11876740df221138de51905aa1b90e811e784c47bf24cb16e3f4f0ff6409fa3"
+    },
+    {
+      "file": "kotlinforforge-5.13.0-all.jar",
+      "name": "Kotlin for Forge",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9641139,
+        "project-id": 351264
+      },
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+      "name": "KubeJS Create",
+      "side": "both",
+      "source": {
+        "provider": "modrinth",
+        "mod-id": "T38eAZQC",
+        "version": "1qmcLagN",
+        "url": "https://cdn.modrinth.com/data/T38eAZQC/versions/1qmcLagN/kubejs-create-neoforge-2101.3.1-build.18.jar"
+      },
+      "sha256": "9051fd08349850cb9b28845554246ef4f2c976892835a704ee27dcb7c8bfd7a1"
+    },
+    {
+      "file": "kubejs-mekanism-neoforge-2101.1.7-build.18.jar",
+      "name": "KubeJS Mekanism",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7213666,
+        "project-id": 418651
+      },
+      "sha256": "dacb4a139b071b9958b0fc8fe8ba74585703886af0970d821bc49247ecbf89ae"
+    },
+    {
+      "file": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "name": "KubeJS",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9396059,
+        "project-id": 238086
+      },
+      "sha256": "e4539156a6e93badf140d050306d2b4d7975037541b3c51f746cf78bf6fe14a2"
+    },
+    {
+      "file": "kubejs_naturesaura-1.0.3.jar",
+      "name": "KubeJS Nature's Aura",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7394963,
+        "project-id": 1013074
+      },
+      "sha256": "2558152792859335ea5e49778d3f7d49659bdc7181c74ef42408f9b51eebd7ec"
+    },
+    {
+      "file": "kubejsde-1.21.1-1.1.0.jar",
+      "name": "KubeJS Draconic Evolution",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7202487,
+        "project-id": 1329843
+      },
+      "sha256": "9f701b663a0880e35532cf3d92d2be85f1965a433abf2ac5dfc99475ac7cd924"
+    },
+    {
+      "file": "l2library-3.0.10.jar",
+      "name": "L2Library",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9435203,
+        "project-id": 620203
+      },
+      "sha256": "a3a50e982a600741989b0bb78e063c10f73e5c558fe3311a1d99f9f301346ff8"
+    },
+    {
+      "file": "lanserverproperties-1.13.2-neoforge.jar",
+      "name": "Lan Server Properties",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5891138,
+        "project-id": 387365
+      },
+      "sha256": "7a0a065c7412116d8202d48ed05a475e6ac096cff798c99948f17b7140afdb10"
+    },
+    {
+      "file": "ldlib2-neoforge-1.21.1-2.2.46.a-all.jar",
+      "name": "LowDragLib2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9495128,
+        "project-id": 626676
+      },
+      "sha256": "5b0330f38e4a68f6c585b387c6f2f31ba7e5af0dc07a69ccdc98731379acbeeb"
+    },
+    {
+      "file": "LibX-1.21.1-6.0.15.jar",
+      "name": "LibX",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8813062,
+        "project-id": 412525
+      },
+      "sha256": "6c59bac8fc46f5a7c3cede7f4371ef28c25ef08ac1c32b7f97d64e0bb18e19ac"
+    },
+    {
+      "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "name": "Lithium (Fabric/NeoForge)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8330365,
+        "project-id": 360438
+      },
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+    },
+    {
+      "file": "lootjs-neoforge-1.21.1-3.7.0.jar",
+      "name": "LootJS: KubeJS Addon",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8009262,
+        "project-id": 570630
+      },
+      "sha256": "d168fd80f45e5f23dced8a54fdee87347a4c7fc6ccd9c76d30ae4d067ba9c60a"
+    },
+    {
+      "file": "mafglib-0.4.3+mc1.21.1.jar",
+      "name": "MaFgLib",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7493644,
+        "project-id": 910766
+      },
+      "sha256": "d40789ad40e5643ae232a07b4535135fe56585c12538bc30158076f956aab081"
+    },
+    {
+      "file": "MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar",
+      "name": "MaidUseHandCrank",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8226845,
+        "project-id": 1347168
+      },
+      "sha256": "7b24ce1007c57aefd9e444c4470c5064feaf4e16e7198ae5049e98f103fb5049"
+    },
+    {
+      "file": "mangomultiblock-1.21.1-3.0.1-release-NeoForge.jar",
+      "name": "Mango's MultiBlock Library Revived",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8897478,
+        "project-id": 1406189
+      },
+      "sha256": "f93b5bf5ead686a671c462fbbf52172a57c5f030d491d40b341b7d8e08ad6950"
+    },
+    {
+      "file": "me_beam_former-1.21.1-1.3.0.jar",
+      "name": "Me-Beam-Former",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7765462,
+        "project-id": 1351545
+      },
+      "sha256": "cfd96ad8ec16a8f3286cb8ad33252ead0379bb83ed910980474889022d76dcb3"
+    },
+    {
+      "file": "megacells-4.11.0.jar",
+      "name": "MEGA Cells",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7952621,
+        "project-id": 622112
+      },
+      "sha256": "a386bbf12afb11729b0dcf77f64221893d250f22e6185a4d728b9799b230bc55"
+    },
+    {
+      "file": "mekajadeupgrade-1.3.jar",
+      "name": "MekaJadeUpgrades (Mekanism addon)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7588752,
+        "project-id": 1400118
+      },
+      "sha256": "11f817f42163ed6cafe724e9d30b1c059fb7297d6e767030f472232ebe12368e"
+    },
+    {
+      "file": "Mekanism-1.21.1-10.7.19.85.jar",
+      "name": "Mekanism",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7904058,
+        "project-id": 268560
+      },
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "file": "mekanism_extras-1.21.1-1.4.2.jar",
+      "name": "MekanismExtras",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9476799,
+        "project-id": 1026040
+      },
+      "sha256": "e2dedb74e2d498774c0d2e7fee8de2a064877d326e81d007686739dba0d3da25"
+    },
+    {
+      "file": "mekanism_ponders-1.0.4-1.21.1.jar",
+      "name": "Mekanism: Ponders",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9110064,
+        "project-id": 1448575
+      },
+      "sha256": "476eacd0b3af5e27430cecaead960ad114e6d0d3723eb0b87c39995a4ec73d50"
+    },
+    {
+      "file": "MekanismEmpowered-1.21.1-21.1-1.2.2.jar",
+      "name": "Mekanism: Empowered",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8064666,
+        "project-id": 1256390
+      },
+      "sha256": "daf379a04bc34854e69247e5ca7b76204886bcdd46c7d6e8b87fbfba09759714"
+    },
+    {
+      "file": "MekanismEmpoweredCore-1.21.1-21.1-1.2.2.jar",
+      "name": "Mekanism: Empowered Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8064667,
+        "project-id": 1256399
+      },
+      "sha256": "ce7c747e8b20ffc807a5f64fa268673bdd6625bb1fc255159e13fa95138c7676"
+    },
+    {
+      "file": "MekanismGenerators-1.21.1-10.7.19.85.jar",
+      "name": "Mekanism Generators",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7904061,
+        "project-id": 268566
+      },
+      "sha256": "0e5783b111e756f27b48c62b2f0e02fff750c77f7985ff809bfadc5f444ba4ac"
+    },
+    {
+      "file": "mekmm-1.21.1-1.4.2.jar",
+      "name": "Mekanism: MoreMachine",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9393169,
+        "project-id": 1275257
+      },
+      "sha256": "f019b2d47d4dd6dfd72f066bb86b1572aa9089ac530221ef2b2ff136218f3c53"
+    },
+    {
+      "file": "meplacementtool-2.1.5-neoforge1.21.1.jar",
+      "name": "ME Placement Tool",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8524752,
+        "project-id": 1408718
+      },
+      "sha256": "887dcbea4f4569773f43125dbbe602861a5cfd5d088b96aa4b02883ed84e65bd"
+    },
+    {
+      "file": "merequester-neoforge-1.21.1-1.5.1.jar",
+      "name": "ME Requester",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9714170,
+        "project-id": 688367
+      },
+      "sha256": "6175b1b848a8f1a6d7ded62da224d183a5554eb4feedf366b1552eb969e3adc7"
+    },
+    {
+      "file": "metalbarrels-neoforge-1.21.1-7.jar",
+      "name": "Metal Barrels",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6111347,
+        "project-id": 324985
+      },
+      "sha256": "78115b71ac5e7b4a82bc23b39ab0c19132cc909b6dba040624ddda0355e98da7"
+    },
+    {
+      "file": "mob_grinding_utils-1.1.10+mc1.21.1.jar",
+      "name": "Mob Grinding Utils",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6804869,
+        "project-id": 254241
+      },
+      "sha256": "9781e7a5cffc53a9b2879160aef0d39a7e416d7f4b5805240ca03eaff5f4ed06"
+    },
+    {
+      "file": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "name": "ModernFix",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9309399,
+        "project-id": 790626
+      },
+      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
+    },
+    {
+      "file": "modonomicon-1.21.1-neoforge-1.123.1.jar",
+      "name": "Modonomicon",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9646793,
+        "project-id": 538392
+      },
+      "sha256": "11d0fc92cdfb2db646c7ee9d8fa821a6dc26c82e4ee713d1ece2764375ee3227"
+    },
+    {
+      "file": "modular-routers-13.2.7+mc1.21.1.jar",
+      "name": "Modular Routers",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9119568,
+        "project-id": 250294
+      },
+      "sha256": "3bb8ff7096c87920ecda1bc9d81a3ca5df6e7830b9dcfe1836be4e205ea02049"
+    },
+    {
+      "file": "moonlight-1.21.1-3.8.3-neoforge.jar",
+      "name": "Moonlight Lib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9519534,
+        "project-id": 499980
+      },
+      "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0"
+    },
+    {
+      "file": "more-immersive-wires-1.21.1-1.1.9.jar",
+      "name": "More Immersive Wires",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7658494,
+        "project-id": 850891
+      },
+      "sha256": "0ea0da6684ea00fa0e086c9fe234ca09b0e69c06f65d79b03593f67d202cf59c"
+    },
+    {
+      "file": "more_flux_storage-1.21.1-1.0.3.jar",
+      "name": "More Flux Storage",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8392634,
+        "project-id": 1492345
+      },
+      "sha256": "859a67e94f8c09f980724e2661cb96576ddf5c034251a646d22b65ad63187744"
+    },
+    {
+      "file": "morethermalevaporation-3.2.2-1.21.1.jar",
+      "name": "Mekanism: More Thermal Evaporation",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9117275,
+        "project-id": 1406469
+      },
+      "sha256": "589c53e0fa838f186dabcc265e75dfcdce9152c5f07122fd288870d5efa3e3d5"
+    },
+    {
+      "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "name": "Mouse Tweaks",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5637846,
+        "project-id": 60089
+      },
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
+    },
+    {
+      "file": "Multiblocked2-1.21-1.21.1-21.1.3-all.jar",
+      "name": "Multiblocked2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9489377,
+        "project-id": 1104057
+      },
+      "sha256": "1e4a898cfc719e61b193f95b2006173d85976419138b2a65cf8afa313c79aadd"
+    },
+    {
+      "file": "MysticalAgradditions-1.21.1-8.0.15.jar",
+      "name": "Mystical Agradditions",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9041182,
+        "project-id": 256247
+      },
+      "sha256": "8876b360dedf006cd3bff26719fccc4b148d626fb8be1e7f5e427107826fb01e"
+    },
+    {
+      "file": "MysticalAgriculture-1.21.1-8.0.29.jar",
+      "name": "Mystical Agriculture",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9291239,
+        "project-id": 246640
+      },
+      "sha256": "15c2cbde18f25d228b8da26d8c6a040f217f24cc73084b8176d3e18e7140971e"
+    },
+    {
+      "file": "MysticalCustomization-1.21.1-6.0.2.jar",
+      "name": "Mystical Customization",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7666340,
+        "project-id": 280441
+      },
+      "sha256": "70c63d765ec2bc0ab6e76097af08f6e0aa854f6c737bca828f50ec5b2d7e0f48"
+    },
+    {
+      "file": "NaNny-1.21.1-1.0.1.jar",
+      "name": "NaNny (Fix NaN Health / Absorption)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5728615,
+        "project-id": 634392
+      },
+      "sha256": "e9667ea0a7f43bf79b166dfd741ba35365056befc6663d9f21000216c101fd90"
+    },
+    {
+      "file": "NaturesAura-41.10.jar",
+      "name": "Nature's Aura",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8809415,
+        "project-id": 306626
+      },
+      "sha256": "5401704e76fb59719d48cd3aa76f088220ae90d8e3b1f4859365ad260355700c"
+    },
+    {
+      "file": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "name": "Nature's Compass",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7892954,
+        "project-id": 252848
+      },
+      "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c"
+    },
+    {
+      "file": "neoecoae-21.2.18.jar",
+      "name": "Neo ECO AE Extension",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9651586,
+        "project-id": 1460639
+      },
+      "sha256": "cf79c5aef7c68ab0effa66ac3bd5608ae1bda18de0d0e4d92bb0d4442e0b030c"
+    },
+    {
+      "file": "NeoEnchant-5.14.0.jar",
+      "name": "NeoEnchant+",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7659255,
+        "project-id": 1135663
+      },
+      "sha256": "71387a49cca8586b8fefe43f61d31f0ca45f49e501b5121a5b291f01fac04ca1"
+    },
+    {
+      "file": "nerb-neoforge-0.6.2-1.21.1.jar",
+      "name": "Not Enough Recipe Book",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9565202,
+        "project-id": 738663
+      },
+      "sha256": "a6bd317321332928a0e2eb011c039f1b492debda1f04fa9e25411476133a7408"
+    },
+    {
+      "file": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "name": "No Chat Reports",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5885735,
+        "project-id": 634062
+      },
+      "sha256": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
+    },
+    {
+      "file": "novillagerdm-1.21.1-6.0.0.jar",
+      "name": "No Villager Death Messages",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5812197,
+        "project-id": 451682
+      },
+      "sha256": "0301a4d56bef137ab8a48a388d80ae4b750b30522d9e8b98da7017d495107297"
+    },
+    {
+      "file": "observable-5.4.4.jar",
+      "name": "Observable",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6697124,
+        "project-id": 509575
+      },
+      "sha256": "f344b47b58f4fd48d1aa95ee4d5c16252b5e5bd39f829fabc96b27097202d2e5"
+    },
+    {
+      "file": "observerlib-1.10.3.jar",
+      "name": "ObserverLib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8726128,
+        "project-id": 316833
+      },
+      "sha256": "d2a2ae28d0f04845e1c803f200f89e47f4f5b4f1af917fe7750d0190820aefbf"
+    },
+    {
+      "file": "occultism-1.21.1-neoforge-1.227.0.jar",
+      "name": "Occultism",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9554025,
+        "project-id": 361026
+      },
+      "sha256": "f5de9cfc06198dddde0357f5c1c82d32608fd095c2b318b1c5e6e9e5106a94f1"
+    },
+    {
+      "file": "occultism_kubejs-1.21.1-neoforge-1.11.0.jar",
+      "name": "Occultism KubeJS",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7472859,
+        "project-id": 525693
+      },
+      "sha256": "7499b1ae2278f620eb57fd6cfcd455d27d0c1a8bea277d5c7471e9f5ad55c493"
+    },
+    {
+      "file": "OctoLib-NEOFORGE-0.6.3.2-1.21.jar",
+      "name": "OctoLib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9588915,
+        "project-id": 916747
+      },
+      "sha256": "34a770ed6a99f1310029c30249d20ad9ba331883d6454172ef9cb4655e0f91f5"
+    },
+    {
+      "file": "omnisequence-transfinite-21.3.0.3.jar",
+      "name": "OmniSequence: Transfinite",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9737299,
+        "project-id": 1624558
+      },
+      "sha256": "f348b47badda2ea04d12d04406cf599300f2eca03c41f4bd75f4ceaffbb00f67"
+    },
+    {
+      "file": "Packaged FAA-1.0.3+build.22.jar",
+      "name": "PakcagedFaa",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7862434,
+        "project-id": 1502096
+      },
+      "sha256": "e1feb3f8c4fb20096e29ac4576a1682fe3509ebebb752e9fc7083ea7024665cd"
+    },
+    {
+      "file": "PackagedAuto-1.21.1-4.0.8.23.jar",
+      "name": "PackagedAuto",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9690543,
+        "project-id": 308380
+      },
+      "sha256": "f7e2f2d590ee2c7ba2aba2ccd4a3287a781d1fec982cdeefc2807d241ac350da"
+    },
+    {
+      "file": "PackagedAvaritia-Re-1.21.1-3.0.1.5.jar",
+      "name": "PackagedAvaritia",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6828116,
+        "project-id": 308383
+      },
+      "sha256": "b43a7b5fd43c2e535d5a60f285be45db571563a0283a1dfa914411c7050492c6"
+    },
+    {
+      "file": "PackagedDraconic-1.21.1-4.0.0.1.jar",
+      "name": "PackagedDraconic",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7155031,
+        "project-id": 833931
+      },
+      "sha256": "5b97b3a3d620d74ab00b826ededbc5508f22b70025eb12aebff40a248f6b5a35"
+    },
+    {
+      "file": "PackagedExCrafting-1.21.1-4.0.0.11.jar",
+      "name": "PackagedExCrafting",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8533371,
+        "project-id": 322861
+      },
+      "sha256": "8e7950ce410a162cf783575f2b3bdb079eb84a6a7d4394cbc5be0749b38976d6"
+    },
+    {
+      "file": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "name": "Packet Fixer",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7221528,
+        "project-id": 689467
+      },
+      "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
+    },
+    {
+      "file": "PackMenu-1.21.1-7.0.4.jar",
+      "name": "PackMenu",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6751519,
+        "project-id": 358191
+      },
+      "sha256": "b322c14400d143de06543b25b6f280b4559a94c81dd70ed5f570f0768114e2bf"
+    },
+    {
+      "file": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "name": "Patchouli",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7730942,
+        "project-id": 306770
+      },
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
+    },
+    {
+      "file": "PickleTweaks-1.21.1-9.0.7.jar",
+      "name": "Pickle Tweaks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7841555,
+        "project-id": 238761
+      },
+      "sha256": "ae81ae1718eb06e46f6b2e6856e2cd89b9186356ff836a4f75679b209ab5577b"
+    },
+    {
+      "file": "pipe_connector-neoforge-0.5.29.jar",
+      "name": "Pipe Connector",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9731500,
+        "project-id": 846168
+      },
+      "sha256": "5a1774754c842db06339037ec837d13df82f2efdd7303b746a710f8cea20fa20"
+    },
+    {
+      "file": "pipez-neoforge-1.21.1-1.2.31.jar",
+      "name": "Pipez",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8351631,
+        "project-id": 443900
+      },
+      "sha256": "9b37e922443ea3452daeacbfba4bcf69de07692183c4ee09f1d1e82c9fc5cc5f"
+    },
+    {
+      "file": "pipez_optimizer-1.0.16-1.21.1.jar",
+      "name": "Pipez Optimizer",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9525322,
+        "project-id": 1643017
+      },
+      "sha256": "960c15dd17d5109d769c02d8e4ac4cd88c1e3064647a5d247cc3966b1de573d0"
+    },
+    {
+      "file": "Placebo-1.21.1-9.9.4.jar",
+      "name": "Placebo",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9153039,
+        "project-id": 283644
+      },
+      "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0"
+    },
+    {
+      "file": "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar",
+      "name": "PneumaticCraft: Repressurized",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9363728,
+        "project-id": 281849
+      },
+      "sha256": "03fa26883002b4252ec669a277b6fecf3367284e333a2165178fd236056f0b15"
+    },
+    {
+      "file": "polylib-2100.1.0-build.183-neoforge.jar",
+      "name": "PolyLib",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7140477,
+        "project-id": 576589
+      },
+      "sha256": "6861974b2300c899627374470b81cf4922378cd042363c383c36d758fb3808cb"
+    },
+    {
+      "file": "polymorph-neoforge-1.2.0+1.21.1.jar",
+      "name": "Polymorph",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8849478,
+        "project-id": 388800
+      },
+      "sha256": "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06"
+    },
+    {
+      "file": "potentials-neoforge-1.21-0.7.1.jar",
+      "name": "Potentials",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6912628,
+        "project-id": 1165185
+      },
+      "sha256": "b09ac57b03593b62e044b5e73536c369598f5181180050942f973210bfdf4cc7"
+    },
+    {
+      "file": "Powah-6.2.10.jar",
+      "name": "Powah! (Rearchitected)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8011715,
+        "project-id": 633483
+      },
+      "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"
+    },
+    {
+      "file": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "name": "Prickle",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6961457,
+        "project-id": 1023259
+      },
+      "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
+    },
+    {
+      "file": "ProbeJS-8.0.3.jar",
+      "name": "ProbeJS",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8304356,
+        "project-id": 585406
+      },
+      "sha256": "afb957ce00611cfc7de4bb33ac1ac8ea1d880c741ac14b9c67876b207b1377e7"
+    },
+    {
+      "file": "productivebees-1.21.1-13.14.0.jar",
+      "name": "Productive Bees",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8987967,
+        "project-id": 377897
+      },
+      "sha256": "2a7ecbcebb8bb91eca141261addfcdbc112f0be160b618ed47960c3b20ff0bf4"
+    },
+    {
+      "file": "productivebeesgenesis-1.2.6.jar",
+      "name": "Productive Bees Genesis",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9730741,
+        "project-id": 1655067
+      },
+      "sha256": "8d9a240b67dad125b9ca57cefe3fce145b74a343b2330f937f04c9e99e86f827"
+    },
+    {
+      "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "name": "Puzzles Lib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9331322,
+        "project-id": 495476
+      },
+      "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2"
+    },
+    {
+      "file": "pylons-1.21.1-5.4.2.jar",
+      "name": "Pylons",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7589396,
+        "project-id": 518211
+      },
+      "sha256": "aa650d4741dfc5506468d6472d30c2a98f91e38c4f5cde259eda471895d02ba7"
+    },
+    {
+      "file": "quest_enhance-1.21.1-neoforge-3.16.jar",
+      "name": "Quest Enhance",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9747884,
+        "project-id": 1610171
+      },
+      "sha256": "3512173fe0d180597d9dac557e7a54f03407a2279c031d65efcb6afbe6fae869"
+    },
+    {
+      "file": "Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar",
+      "name": "Re-Avaritia",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9567627,
+        "project-id": 623969
+      },
+      "sha256": "21401ed75d9811ef92f6f06d397eff7bcf1ccc4807fe787ecbf0d3c6a6ffd693"
+    },
+    {
+      "file": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "name": "Rechiseled",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8875899,
+        "project-id": 558998
+      },
+      "sha256": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a"
+    },
+    {
+      "file": "rechiseledae-1.0.1-neoforge-mc1.21.1.jar",
+      "name": "Rechiseled: Applied Energistics 2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8302952,
+        "project-id": 1483822
+      },
+      "sha256": "62ddfe0b361311a3808e7a721e3aee25382c6f150d2ff41f884e51fc5fe9b385"
+    },
+    {
+      "file": "rhino-2101.2.8-build.91.jar",
+      "name": "Rhino",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8463898,
+        "project-id": 416294
+      },
+      "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3"
+    },
+    {
+      "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "name": "Searchables",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5831692,
+        "project-id": 858542
+      },
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68"
+    },
+    {
+      "file": "simplemagnets-1.1.12c-neoforge-mc1.21.jar",
+      "name": "Simple Magnets",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6316527,
+        "project-id": 394140
+      },
+      "sha256": "c9236a8bfadb519b820be1d28e73876f034463ca8bcb4e8dce8a1897cf8446c1"
+    },
+    {
+      "file": "SkyblockBuilder-21.1.37.jar",
+      "name": "Skyblock Builder",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8988845,
+        "project-id": 446691
+      },
+      "sha256": "8e05c70558bd6152353488bd7b642b19393c3d5a13dc8ec4a4f839d73d746cde"
+    },
+    {
+      "file": "skycore-0.2.1-neoforge-1.21.1.jar",
+      "name": "Sky Core",
+      "side": "both",
+      "source": {
+        "provider": "github",
+        "url": "https://github.com/Barbatosishere/sky-core/releases/download/v0.2.1/skycore-0.2.1-neoforge-1.21.1.jar"
+      },
+      "sha256": "5d0f32ffa21991797d8b60c504432dc9f547f4d0ff599ac678da8f73d9a1e2a5"
+    },
+    {
+      "file": "SkyGUIs-21.1.10.jar",
+      "name": "Sky GUIs",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8799977,
+        "project-id": 557696
+      },
+      "sha256": "6754f77be6081b9ae3c63591974cd752fff95cddd5e8ce130dae2079d4677848"
+    },
+    {
+      "file": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "name": "SmartBrainLib (Forge/Fabric/Quilt)",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7055149,
+        "project-id": 661293
+      },
+      "sha256": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+    },
+    {
+      "file": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "name": "Sodium Extra",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9324102,
+        "project-id": 447673
+      },
+      "sha256": "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
+    },
+    {
+      "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "name": "Sodium",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8756580,
+        "project-id": 394468
+      },
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    },
+    {
+      "file": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+      "name": "Sophisticated Backpacks",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9758733,
+        "project-id": 422301
+      },
+      "sha256": "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4"
+    },
+    {
+      "file": "sophisticatedcore-1.21.1-1.5.42.2496.jar",
+      "name": "Sophisticated Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9758568,
+        "project-id": 618298
+      },
+      "sha256": "98b64bdebab47774fb7abefacb89727ea0a276d8f8395021624002afdef61925"
+    },
+    {
+      "file": "SophisticatedSorter-neoforge-1.21.1-1.1.1.jar",
+      "name": "Sophisticated Sorter",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8879826,
+        "project-id": 1375092
+      },
+      "sha256": "e3787bffa443844122eee845f7099c7d2408b1bb9cde74e05ea790a6cbde8875"
+    },
+    {
+      "file": "sophisticatedstorage-1.21.1-1.6.20.2239.jar",
+      "name": "Sophisticated Storage",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9692522,
+        "project-id": 619320
+      },
+      "sha256": "592199852e4d6419584e6ebad6420710ea3dc255a6d37512c29ca055acb63e6a"
+    },
+    {
+      "file": "spark-1.10.124-neoforge.jar",
+      "name": "spark",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6225208,
+        "project-id": 361579
+      },
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db"
+    },
+    {
+      "file": "squatgrow-neoforge-21.1.4+mc1.21.1.jar",
+      "name": "Squat Grow (Shift / Twerk to grow plants)",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8495735,
+        "project-id": 515698
+      },
+      "sha256": "737bb355c49f1439d4e085e5c4b7d2dcd8df8e66a3d125f3c7ce538fdec982b7"
+    },
+    {
+      "file": "Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar",
+      "name": "Super Factory Manager ( SFM )",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8370241,
+        "project-id": 306935
+      },
+      "sha256": "4b589e0b310133998f26f0c12c3ee8d367360be1771e0e96c951322cea6c7ad0"
+    },
+    {
+      "file": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "name": "SuperMartijn642's Config Lib",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 5546996,
+        "project-id": 438332
+      },
+      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b"
+    },
+    {
+      "file": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "name": "SuperMartijn642's Core Lib",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9689805,
+        "project-id": 454372
+      },
+      "sha256": "3d3edbae6ccef1272a09bfe3d05c10afc4841ab74ab3455cc3a2ef60c8608c54"
+    },
+    {
+      "file": "TeleportCakes-neoforge-1.21.1-v3.0.2.jar",
+      "name": "Teleport Cakes",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8340694,
+        "project-id": 1291963
+      },
+      "sha256": "1c13897594e2fa910742005681ac712bec9267799dfefc978ee495444ccb3f97"
+    },
+    {
+      "file": "thunderbolt-2.0.3.jar",
+      "name": "Thunderbolt Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9363797,
+        "project-id": 1631756
+      },
+      "sha256": "fe3be9a409f4d90da41e95ec1d6c8545d8c2004434dc23420442913c07a9f79f"
+    },
+    {
+      "file": "tiab-neoforge-6.5.4.jar",
+      "name": "Time in a Bottle",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7555622,
+        "project-id": 895919
+      },
+      "sha256": "0beb4ff1d81facfe9039e8d657a75836d1e8c13c137c90b491cc07e763f26325"
+    },
+    {
+      "file": "titanium-1.21-4.0.56.jar",
+      "name": "Titanium",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9627555,
+        "project-id": 287342
+      },
+      "sha256": "1484deb188aa48ce52a321f1dbd08db6b8ae1e604a4bc3148cdf0db460f9bea7"
+    },
+    {
+      "file": "torchmaster-neoforge-1.21.1-21.1.13.jar",
+      "name": "Torchmaster",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8949981,
+        "project-id": 254268
+      },
+      "sha256": "661afe53647ef687d3d970e5df7b53107d94d080671e25317f67cb02b4349cba"
+    },
+    {
+      "file": "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar",
+      "name": "Touhou Little Maid",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8061852,
+        "project-id": 355044
+      },
+      "sha256": "f6db04195820c8508704277ea76d63723804ff236a7b780369ba59ebe5cd9c27"
+    },
+    {
+      "file": "trashcans-1.1.2-neoforge-mc1.21.jar",
+      "name": "Trash Cans",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9289326,
+        "project-id": 394535
+      },
+      "sha256": "7759029b3d169cc0ed333ca771259a127db62848cc10356b9f4caaf385ba7464"
+    },
+    {
+      "file": "trashslot-neoforge-1.21.1-21.1.11.jar",
+      "name": "TrashSlot",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8163135,
+        "project-id": 235577
+      },
+      "sha256": "3289b5c84a79e63d83d4ce05d8e3e15b622b2e286e0770b86f00807974a77695"
+    },
+    {
+      "file": "tweakerge-0.4.3+mc1.21.1.jar",
+      "name": "Tweakerge",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7971130,
+        "project-id": 915857
+      },
+      "sha256": "c19f6e2200dd21b32b90119098a0608692605c4ced91146e67ea61e0e9855277"
+    },
+    {
+      "file": "ultimine_rewind-2.1.0.jar",
+      "name": "FTB Ultimine Rewind",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8701464,
+        "project-id": 1377018
+      },
+      "sha256": "d741a2f87ce4feb553c56308817784e0791140e8bf6d2fa5fb7b55368e1243c5"
+    },
+    {
+      "file": "useless_mod-1.21.1-2.4.6.9.jar",
+      "name": "Useless Mod",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9713010,
+        "project-id": 1401600
+      },
+      "sha256": "27c468cc8519b0f3ad335a50a9e58019b342fbfcb67f822316bb30add7901612"
+    },
+    {
+      "file": "valhelsia_core-neoforge-1.21.1-1.1.6.jar",
+      "name": "Valhelsia Core",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9616554,
+        "project-id": 416935
+      },
+      "sha256": "ee9e4bf0d1b3d714b09f432b7bdb4efd2ecd50480776e0f8de1bca746c02bb7a"
+    },
+    {
+      "file": "VoidMinersRemasteredReforked-1.21.1-1.6.11-NeoForge.jar",
+      "name": "VoidMiners Remastered Reforked",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 8885333,
+        "project-id": 1629146
+      },
+      "sha256": "a0e7fd80a7a85eec4b50a241982b72941f8785abfb2e573d299f0a05466b89c3"
+    },
+    {
+      "file": "waterwheelimmortal-neoforge-1.0.1.jar",
+      "name": "Waterwheel Immortal",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7855193,
+        "project-id": 1494238
+      },
+      "sha256": "44f1300a3ae59d1d6cecacfbc88769621aa248c1d73908dd6fea7f9c685e5b2a"
+    },
+    {
+      "file": "waystones-neoforge-1.21.1-21.1.47.jar",
+      "name": "Waystones",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 9626089,
+        "project-id": 245755
+      },
+      "sha256": "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353"
+    },
+    {
+      "file": "woodenhopper-neoforge-1.21.1-3.2.1.0.jar",
+      "name": "Wooden Hopper",
+      "side": "",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6753722,
+        "project-id": 440985
+      },
+      "sha256": "3973223c3c4c8521c268ba5f8aa8ece7ee763223810743b9f2be1065852ceec8"
+    },
+    {
+      "file": "xycraft_core-0.7.53-all.jar",
+      "name": "XyCraft",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6872525,
+        "project-id": 653786
+      },
+      "sha256": "0ae977880a244157c79fea6fad10b6cef788cf65f8fefa62809665a155aed256"
+    },
+    {
+      "file": "xycraft_machines-0.7.53.jar",
+      "name": "XyCraft: Machines",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6872530,
+        "project-id": 653791
+      },
+      "sha256": "51e82887cf9b09654e3e34b230e8ff5532db624a9dd1f5c7dfa01c4841b7ffef"
+    },
+    {
+      "file": "xycraft_world-0.7.53.jar",
+      "name": "XyCraft: World",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 6872532,
+        "project-id": 653789
+      },
+      "sha256": "b62397bb7d8cadf5bf34b4b57b45ac1fab055f5cf4e3f13559746508fc856606"
+    },
+    {
+      "file": "ZeroCore2-1.21.1-2.4.21.jar",
+      "name": "ZeroCore 2",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7344742,
+        "project-id": 247921
+      },
+      "sha256": "54ac755031b05c3a5b6ddfa22dabc45fb3775481041503dcecd75e5e86627779"
+    },
+    {
+      "file": "Zeta-1.1-40.jar",
+      "name": "Zeta",
+      "side": "server",
+      "source": {
+        "provider": "curseforge",
+        "file-id": 7980010,
+        "project-id": 968868
+      },
+      "sha256": "4f17d1a2b9fd6d18ddb7697aa451db7fb154053b8648f79de279ae0d7e68a2fa"
+    }
+  ]
+}

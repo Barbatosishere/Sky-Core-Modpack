@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "core_api_class": "dev.skycore.api.SkyCoreApi",
+  "snapshot_method": "snapshotJson",
+  "core_snapshot_schema_version": 1,
+  "poll_interval_ticks": 100,
+  "mapping": {
+    "world_fuel": "skycore:ch01/minerals_refined",
+    "first_tree": "skycore:ch01/first_tree",
+    "first_flight": "skycore:ch02/first_flight",
+    "first_rain": "skycore:ch03/rain_restored",
+    "first_snow": "skycore:ch03/snow_restored",
+    "first_thunder": "skycore:ch03/storm_restored",
+    "first_moss": "skycore:ch03/first_moss",
+    "first_ecosystem": "skycore:ch04/ecosystem_created",
+    "cognitive_substrate": "skycore:ch05/cognition_substrate",
+    "first_villager": "skycore:ch05/first_villager",
+    "trade_farmer": "skycore:ch06/trade_farmer",
+    "trade_librarian": "skycore:ch06/trade_librarian",
+    "trade_cleric": "skycore:ch06/trade_cleric",
+    "trade_armorer": "skycore:ch06/trade_armorer",
+    "trade_toolsmith": "skycore:ch06/trade_toolsmith",
+    "trade_weaponsmith": "skycore:ch06/trade_weaponsmith",
+    "sky_civilization": "skycore:ch06/sky_civilization"
+  },
+  "entropy_snapshot_method": "entropySnapshotJson",
+  "entropy_snapshot_schema_version": 1,
+  "entropy_evidence_mapping": {
+    "entropy_world_fuel_produced": "skycore:entropy/world_fuel_produced",
+    "entropy_world_fuel_supplied": "skycore:entropy/world_fuel_supplied"
+  }
+}

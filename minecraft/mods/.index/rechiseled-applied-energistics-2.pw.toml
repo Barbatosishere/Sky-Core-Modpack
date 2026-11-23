@@ -1,0 +1,25 @@
+filename = 'rechiseledae-1.0.1-neoforge-mc1.21.1.jar'
+name = 'Rechiseled: Applied Energistics 2'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Rechiseled: Applied Energistics 2 1.0.1 for NeoForge 1.21.1'
+
+[download]
+hash = 'e9e8d764ba2cefe7a21001ba51f37b77e5e78047'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8302952
+project-id = 1483822
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '558998'
+type = 'REQUIRED'

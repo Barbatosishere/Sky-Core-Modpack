@@ -1,0 +1,25 @@
+filename = 'anvilcraft_ponder-neoforge-anc-1.6-1.21.1-1.0.0+build.15.jar'
+name = 'AnvilCraft: Ponder'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'AnvilCraft-Ponder For NeoForge vanc-1.6-1.21.1-1.0.0+build.15'
+
+[download]
+hash = 'b87a034ffd90c3f91351be57cb17bf3baabd2158'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8608399
+project-id = 1411305
+
+[[x-prismlauncher-dependencies]]
+addonId = '986251'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

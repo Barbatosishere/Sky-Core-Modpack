@@ -1,0 +1,12 @@
+{
+  "version": 13,
+  "default_autoclaim_rewards": "disabled",
+  "default_consume_items": false,
+  "default_reward_team": true,
+  "default_quest_shape": "square",
+  "detection_delay": 20,
+  "fallback_locale": "zh_cn",
+  "progression_mode": "linear",
+  "drop_loot_crates": false,
+  "show_lock_icons": true
+}

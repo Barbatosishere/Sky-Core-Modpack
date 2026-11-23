@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.zip
+*.jar
+/.idea/
+/.vscode/
+/minecraft/backups/
+/minecraft/downloads/
+/minecraft/logs/
+/minecraft/saves/
+/minecraft/screenshots/
+/minecraft/options.txt
+/minecraft/servers.dat*
+/minecraft/usercache.json
+/minecraft/usernamecache.json

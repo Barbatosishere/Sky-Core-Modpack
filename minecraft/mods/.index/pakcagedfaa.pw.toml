@@ -1,0 +1,18 @@
+filename = 'Packaged FAA-1.0.3+build.22.jar'
+name = 'PakcagedFaa'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Packaged FAA-1.0.3fix'
+
+[download]
+hash = 'f61bfc7d14186f3fd8d7e2eba4940803b12afc28'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7862434
+project-id = 1502096

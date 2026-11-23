@@ -1,0 +1,33 @@
+filename = 'sodium-extra-neoforge-0.9.5+mc1.21.1.jar'
+name = 'Sodium Extra'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NeoForge] mc1.21.1-0.9.5'
+
+[download]
+hash = '6ca433df0ad08ce8413582e75dcae7619414a068'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9324102
+project-id = 447673
+
+[[x-prismlauncher-dependencies]]
+addonId = '1597214'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '394468'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '455508'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '511319'
+type = 'OPTIONAL'

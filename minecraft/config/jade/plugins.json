@@ -1,0 +1,361 @@
+{
+  "astralsorcery": {
+    "lumen": true
+  },
+  "exdeorum": {
+    "infested_leaves": true,
+    "barrel": true,
+    "crucible": true,
+    "sieve": true
+  },
+  "productivebeesgenesis": {
+    "resource_output": true,
+    "apiary_status": true,
+    "ae2_status": true
+  },
+  "maid_storage_manager": {
+    "virtual_frame": true
+  },
+  "custommachinery": {
+    "machine_component_provider": true
+  },
+  "ae2": {
+    "part_icon": true,
+    "debug": true,
+    "charger": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
+  },
+  "mbd2": {
+    "recipe_logic_provider": true,
+    "multiblock_provider": true
+  },
+  "extendedcrafting": {
+    "ender_crafter": true,
+    "elite_auto_table": true,
+    "basic_auto_table": true,
+    "flux_crafter": true,
+    "advanced_table": true,
+    "auto_ender_crafter": true,
+    "ultimate_table": true,
+    "ultimate_auto_table": true,
+    "elite_table": true,
+    "basic_table": true,
+    "crafting_core": true,
+    "advanced_auto_table": true,
+    "compressor": true
+  },
+  "extendedae_plus": {
+    "wt_locked": true,
+    "labeled_wireless_component": true,
+    "wt_frequency": true,
+    "wt_network_usable": true,
+    "wt_master_mode": true,
+    "wt_channels": true,
+    "wt_master_location": true,
+    "wt_owner": true
+  },
+  "ae2lt": {
+    "frequency_card_wireless_node": true,
+    "lightning_collector": true,
+    "firmament_conversion_core": true,
+    "wireless_energy": true
+  },
+  "mekanism": {
+    "chemical": true,
+    "remove_builtin": true,
+    "fluid": true,
+    "energy": true,
+    "tooltip_renderer": true
+  },
+  "waystones": {
+    "waystone": true
+  },
+  "jdte": {
+    "advanced_energy_transmitter_status": true,
+    "greenhouse_status": true,
+    "installed_upgrades": true,
+    "mineral_extractor_status": true
+  },
+  "appliedcreate": {
+    "grid_node_state": true,
+    "power_storage": true
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "toaster": true,
+    "milk_jar": true
+  },
+  "compactmachines": {
+    "show_owner": false,
+    "bound_machine": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "voidminers": {
+    "solars": true,
+    "miners": true
+  },
+  "mekajadeupgrade": {
+    "upgrades": true
+  },
+  "pneumaticcraft": {
+    "pneumatic": true,
+    "tube_module": true,
+    "redstone": true,
+    "camo": true,
+    "entity": true,
+    "semiblock": true
+  },
+  "compactextremereactor": {
+    "machine": true
+  },
+  "apotheosis": {
+    "adventure": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "integrateddynamicscompat": {
+    "proxy": true,
+    "mechanical_squeezer": true,
+    "mechanical_drying_basin": true,
+    "drying_basin": true,
+    "part": true,
+    "squeezer": true
+  },
+  "xycraft": {
+    "energy_pipe_debug": true,
+    "tank_component": true,
+    "extractor_component": true
+  },
+  "ars_nouveau": {
+    "mob_jar": true
+  },
+  "flux_overdrive": {
+    "flux_fe_storage": true,
+    "flux_device": true,
+    "remove_builtin": true,
+    "flux_link_crystal": true,
+    "flux_overdrive_storage": true
+  },
+  "mysticalagradditions": {
+    "infused_farmland": true
+  },
+  "anvilcraft": {
+    "ruby_prism": true,
+    "cursed_gold_enchant_power": true,
+    "heatable_block_provider": true,
+    "pulse_generator": true,
+    "creative_crate": true,
+    "control_valve": true,
+    "burning_heater_provider": true,
+    "load_monitor": true,
+    "crate": true,
+    "overflow_disposal_fluid_tank": true,
+    "charger_provider": true,
+    "item_detector": true,
+    "collector": true,
+    "power_provider": true,
+    "redstone_wire": true,
+    "discharger_provider": true,
+    "space_overcompressor": true,
+    "wip_block": true,
+    "smart_block_placer_provider": true,
+    "crab_trap": true,
+    "menger_sponge": true,
+    "auto_enchanting_table_provider": true,
+    "creative_fluid_tank": true
+  },
+  "mysticalagriculture": {
+    "infused_farmland": true,
+    "crop": true,
+    "inferium_crop": true
+  },
+  "minecraft": {
+    "item_storage.show_name_amount": 5,
+    "furnace": true,
+    "harvest_tool.show_unbreakable": false,
+    "animal_owner": true,
+    "harvest_tool.effective_tool": true,
+    "energy_storage.style": "PROGRESS_BAR",
+    "item_storage.normal_amount": 9,
+    "item_storage": true,
+    "harvest_tool": true,
+    "armor_stand": true,
+    "fluid_storage.detailed": false,
+    "next_entity_drop": true,
+    "entity_armor.max_for_render": 20,
+    "energy_storage": true,
+    "breaking_progress": true,
+    "tnt_stability": true,
+    "item_storage.items_per_line": 9,
+    "item_frame": true,
+    "crop_progress": true,
+    "command_block": true,
+    "mob_growth": true,
+    "harvest_tool.new_line": false,
+    "waxed": true,
+    "entity_health.max_for_render": 40,
+    "entity_health.show_fractions": false,
+    "mob_spawner": true,
+    "redstone": true,
+    "fluid_storage": true,
+    "jukebox": true,
+    "brewing_stand": true,
+    "energy_storage.detailed": false,
+    "note_block": true,
+    "beehive": true,
+    "fluid_storage.style": "PROGRESS_BAR",
+    "item_storage.detailed_amount": 54,
+    "player_head": true,
+    "lectern": true,
+    "entity_armor": true,
+    "harvest_tool.creative": false,
+    "horse_stats": true,
+    "item_tooltip": true,
+    "entity_health": true,
+    "enchantment_power": true,
+    "zombie_villager": true,
+    "villager_profession": true,
+    "mob_breeding": true,
+    "entity_health.icons_per_line": 10,
+    "total_enchantment_power": true,
+    "potion_effects": true,
+    "painting": true,
+    "chiseled_bookshelf": true
+  },
+  "jadeaddons.create": {
+    "filter": true,
+    "backtank_capacity": true,
+    "goggles.requires_goggles": true,
+    "goggles": false,
+    "blaze_burner": true,
+    "exact_block": true,
+    "goggles.detailed": false,
+    "placard": true
+  },
+  "apothic_spawners": {
+    "spawner": true
+  },
+  "hostilenetworks": {
+    "io_port_mode": true
+  },
+  "entangled": {
+    "entangled_block_component": true
+  },
+  "ftbquests": {
+    "barrier": true
+  },
+  "avaritia": {
+    "extreme_smithing": true,
+    "crafting_table": true,
+    "compressor": true
+  },
+  "immersiveengineering": {
+    "multiblock_icon": true
+  },
+  "growthacceleratortiers": {
+    "boosted_growth_accelerator": true,
+    "directional_growth_accelerator": true
+  },
+  "jade": {
+    "coordinates.rel": false,
+    "registry_name.special": false,
+    "block_states": false,
+    "distance": false,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "OFF",
+    "block_properties": false,
+    "mod_name": true
+  },
+  "allthemodium": {
+    "teleport_pad": true
+  },
+  "extendedae": {
+    "jade_chamber": true,
+    "jade_wireless": true
+  },
+  "enderio": {
+    "soul_bound": true
+  },
+  "easy_villagers": {
+    "villager": true,
+    "converter": true,
+    "breeder": true
+  },
+  "pipez": {
+    "pipe": true
+  },
+  "touhou_little_maid": {
+    "maid": true,
+    "shrine_lamp": true
+  },
+  "gravestone": {
+    "grave": true
+  },
+  "neoecoae": {
+    "large_workstation_current_inputs": true,
+    "eco_computation_system": true,
+    "eco_drive": true,
+    "eco_storage_interface": true,
+    "eco_crafting_worker": true,
+    "eco_storage_system": true,
+    "eco_crafting_system": true,
+    "eco_computation_drive": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
+  },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
+  },
+  "productivebees": {
+    "bee": true,
+    "solitary_nest": true,
+    "canvas_beehive": true,
+    "bee_attributes": true
+  },
+  "modularrouters": {
+    "router": true
+  },
+  "enderio_evolution": {
+    "capacitor_bank_render": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "enderio_conduit_opt": {
+    "conduit_info": true
+  },
+  "useless_mod": {
+    "temperature_regulator": true,
+    "multiblock_alloy_furnace_core_name": true,
+    "advanced_alloy_furnace_tasks": true
+  },
+  "packaged_faa": {
+    "hephaestus.log": true,
+    "hephaestus.essences": true,
+    "hephaestus.enhancers": true,
+    "hephaestus.level": true
+  }
+}

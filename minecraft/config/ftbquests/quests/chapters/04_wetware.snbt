@@ -1,0 +1,156 @@
+{
+  "id": "630C925C87E21324",
+  "filename": "04_wetware",
+  "order_index": 3,
+  "icon": {
+    "id": "mekanism:metallurgic_infuser",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "17A2EC1F7DDC13F5",
+      "icon": {
+        "id": "mekanism:metallurgic_infuser",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "30C11F336CEB8CF7",
+          "type": "item",
+          "item": {
+            "id": "mekanism:metallurgic_infuser",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "55A3C57EE6A036AE",
+          "type": "item",
+          "item": {
+            "id": "mekanism:ingot_osmium",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "5E5DC90099A57E3E",
+          "type": "item",
+          "item": {
+            "id": "mekanism:alloy_infused",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "6521E24BA938819C",
+          "type": "item",
+          "item": {
+            "id": "mekanism:basic_control_circuit",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "02D84C8D50008022"
+      ]
+    },
+    {
+      "id": "0809D7A4232E5018",
+      "icon": {
+        "id": "skycore:life_medium",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "6DFC1EBFF3911E98",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "17A2EC1F7DDC13F5"
+      ]
+    },
+    {
+      "id": "233546B68CFD6BB4",
+      "icon": {
+        "id": "mysticalagriculture:inferium_seeds",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": -1.0,
+      "tasks": [
+        {
+          "id": "5F988A6D4A15462F",
+          "type": "item",
+          "item": {
+            "id": "mysticalagriculture:inferium_seeds",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "0CA5255B07030D20",
+          "type": "item",
+          "item": {
+            "id": "mysticalagriculture:iron_seeds",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0809D7A4232E5018"
+      ]
+    },
+    {
+      "id": "053F4DAE701735F5",
+      "icon": {
+        "id": "ars_nouveau:sourceberry_bush",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": 1.0,
+      "tasks": [
+        {
+          "id": "115D41FAAF523C2B",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:sourceberry_bush",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        },
+        {
+          "id": "4E3B3DF62B4710F1",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:agronomic_sourcelink",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0809D7A4232E5018"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "1858515059930E65",
+  "filename": "03_split_the_sky",
+  "order_index": 2,
+  "icon": {
+    "id": "minecraft:lightning_rod",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "0FE61A17571DB154",
+      "icon": {
+        "id": "skycore:cloud_core",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "41FA7529683B57B0",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3A8A3149393E0BFD"
+      ]
+    },
+    {
+      "id": "1E747912128735FA",
+      "icon": {
+        "id": "skycore:frost_core",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": -1.0,
+      "tasks": [
+        {
+          "id": "676AB8128C52ADBE",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0FE61A17571DB154"
+      ]
+    },
+    {
+      "id": "642E01A3A73F5C08",
+      "icon": {
+        "id": "skycore:storm_core",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": 1.0,
+      "tasks": [
+        {
+          "id": "0F5C6BA1ACC7035A",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0FE61A17571DB154"
+      ]
+    },
+    {
+      "id": "02D84C8D50008022",
+      "icon": {
+        "id": "skycore:moss_culture",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "42DE983424C368EA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:moss_block",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        },
+        {
+          "id": "1ABDBD62941CF7C3",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "1E747912128735FA",
+        "642E01A3A73F5C08"
+      ]
+    },
+    {
+      "id": "060844183BE7779C",
+      "icon": {
+        "id": "skycore:world_restorer",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 2.0,
+      "tasks": [
+        {
+          "id": "11C83E57985AE3C0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3A8A3149393E0BFD"
+      ],
+      "optional": true
+    }
+  ]
+}

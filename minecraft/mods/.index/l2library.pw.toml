@@ -1,0 +1,25 @@
+filename = 'l2library-3.0.10.jar'
+name = 'L2Library'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'l2library-3.0.10.jar'
+
+[download]
+hash = 'f04b95ef4f008c498c223aacfc6dd5c16639f27b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9435203
+project-id = 620203
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'

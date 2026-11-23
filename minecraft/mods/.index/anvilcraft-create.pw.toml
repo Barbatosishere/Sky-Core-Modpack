@@ -1,0 +1,25 @@
+filename = 'anvilcraft_create_addition-neoforge-1.21.1-1.0.0+snapshot.15.jar'
+name = 'AnvilCraft: Create'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = 'AnvilCraft: Create Addition For NeoForge v1.21.1-1.0.0+snapshot.15'
+
+[download]
+hash = '0efb363e98cd673aa5b6d02a555572091dfe8ef5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9048702
+project-id = 1489968
+
+[[x-prismlauncher-dependencies]]
+addonId = '986251'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

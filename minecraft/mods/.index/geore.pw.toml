@@ -1,0 +1,18 @@
+filename = 'GeOre-1.21.1-6.2.4.jar'
+name = 'GeOre'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'GeOre-1.21.1-6.2.4.jar'
+
+[download]
+hash = '55a630b4cb73abf8c26a1405eca931a7128469e3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9101819
+project-id = 530544

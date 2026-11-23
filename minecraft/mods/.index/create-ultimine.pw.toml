@@ -1,0 +1,37 @@
+filename = "createultimine-1.21.1-neoforge-1.4.0.jar"
+name = "Create Ultimine"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "createultimine-1.21.1-neoforge-1.4.0.jar"
+
+[download]
+hash = "a7e4d9035a4b67d842a4fc8e548575cf10c29933"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9682486
+project-id = 1231381
+
+[[x-prismlauncher-dependencies]]
+addonId = "404465"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "419699"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "386134"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "328085"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "351264"
+type = "REQUIRED"

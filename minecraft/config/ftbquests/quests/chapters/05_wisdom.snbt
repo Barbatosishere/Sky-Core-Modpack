@@ -1,0 +1,86 @@
+{
+  "id": "4402C9F93E0A6036",
+  "filename": "05_wisdom",
+  "order_index": 4,
+  "icon": {
+    "id": "occultism:dictionary_of_spirits",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "1860609A273160DF",
+      "icon": {
+        "id": "occultism:dictionary_of_spirits",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "787821966FAF37CE",
+          "type": "item",
+          "item": {
+            "id": "occultism:dictionary_of_spirits",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "4D3BE45D042F8281",
+          "type": "item",
+          "item": {
+            "id": "occultism:golden_sacrificial_bowl",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "233546B68CFD6BB4",
+        "053F4DAE701735F5"
+      ]
+    },
+    {
+      "id": "4CDA023C35D49326",
+      "icon": {
+        "id": "skycore:cognition_core",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "58BBDED579754E45",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "1860609A273160DF"
+      ]
+    },
+    {
+      "id": "200F8930189605F6",
+      "icon": {
+        "id": "skycore:villager_embryo",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "7B12BF2A0B1BFB00",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "4CDA023C35D49326"
+      ]
+    }
+  ]
+}

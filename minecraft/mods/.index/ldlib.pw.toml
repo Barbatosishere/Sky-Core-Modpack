@@ -1,0 +1,21 @@
+filename = 'ldlib2-neoforge-1.21.1-2.2.46.a-all.jar'
+name = 'LowDragLib2'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'LDLib2-1.21.1-2.2.46.a-neoforge'
+
+[download]
+hash = '29c1702f4e63096207aaff2481d8f4ae188c34a0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9495128
+project-id = 626676
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

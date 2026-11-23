@@ -1,0 +1,282 @@
+{
+  "id": "2783304D1A5BD9D4",
+  "filename": "02_stargazing",
+  "order_index": 1,
+  "icon": {
+    "id": "create:andesite_alloy",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "59359887EB39DAD9",
+      "icon": {
+        "id": "create:andesite_alloy",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "103634599594E647",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_alloy",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "6DEBB7612C10806D",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_press",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "1C0570428A9082A9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "019F4318A051D22F"
+      ]
+    },
+    {
+      "id": "71204F1994EDA11A",
+      "icon": {
+        "id": "create:crushing_wheel",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "7F92CDDFA67DDF0B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 32,
+          "consume_items": false
+        },
+        {
+          "id": "1B3FC3F774DDEA94",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 32,
+          "consume_items": false
+        },
+        {
+          "id": "089F24C3AC1D5A68",
+          "type": "item",
+          "item": {
+            "id": "create:zinc_ingot",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "3DBFA805456A2E45",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        },
+        {
+          "id": "4915D69E9ECD4EB4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "59359887EB39DAD9"
+      ]
+    },
+    {
+      "id": "0758C162B36F5F9E",
+      "icon": {
+        "id": "ae2:certus_quartz_crystal",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": -1.0,
+      "tasks": [
+        {
+          "id": "3413181F0982E4A4",
+          "type": "item",
+          "item": {
+            "id": "ae2:certus_quartz_crystal",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "152E28F318E904DF",
+          "type": "item",
+          "item": {
+            "id": "ae2:silicon",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "157A3C75A297C97E",
+          "type": "item",
+          "item": {
+            "id": "ae2:inscriber",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "3AECBB2754390C7B",
+          "type": "item",
+          "item": {
+            "id": "ae2:vibration_chamber",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "71204F1994EDA11A"
+      ]
+    },
+    {
+      "id": "3FF10F9FA631D645",
+      "icon": {
+        "id": "ars_nouveau:source_gem",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": 1.0,
+      "tasks": [
+        {
+          "id": "31FCCDBF28D69B96",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:imbuement_chamber",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "55A22CCCF7E4E8EC",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:source_gem",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "4FC083F638BB27FE",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:source_jar",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false
+        },
+        {
+          "id": "1348F3E002EB1EE3",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:air_essence",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        },
+        {
+          "id": "78BC350DFEDF7B25",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:earth_essence",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        },
+        {
+          "id": "192906EF3E71F56A",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:fire_essence",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        },
+        {
+          "id": "59CDBE193A9B015E",
+          "type": "item",
+          "item": {
+            "id": "ars_nouveau:water_essence",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "71204F1994EDA11A"
+      ]
+    },
+    {
+      "id": "3A8A3149393E0BFD",
+      "icon": {
+        "id": "skycore:flight_gem",
+        "count": 1
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "52CA3521A4CE59A5",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0758C162B36F5F9E",
+        "3FF10F9FA631D645"
+      ]
+    }
+  ]
+}

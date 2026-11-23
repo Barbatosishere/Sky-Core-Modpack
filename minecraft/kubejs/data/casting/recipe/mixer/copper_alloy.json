@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "casting:molten_copper_alloy_bucket"
+    }
+  ],
+  "type": "casting:mixing",
+  "inputs": [
+    {
+      "amount": 500,
+      "id": "casting:molten_silicon"
+    },
+    {
+      "amount": 90,
+      "id": "casting:molten_copper"
+    }
+  ],
+  "output": {
+    "amount": 90,
+    "id": "casting:molten_copper_alloy"
+  }
+}

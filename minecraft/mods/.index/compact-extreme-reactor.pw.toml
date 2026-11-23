@@ -1,0 +1,18 @@
+filename = 'compactextremereactor-1.0.0-NeoForge-1.21.1.jar'
+name = 'Compact Extreme Reactor'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'compactextremereactor-1.0.0-NeoForge-1.21.1.jar'
+
+[download]
+hash = '394bb4e77c9d905913e2aa4eb891ce002894105e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8855322
+project-id = 1690681

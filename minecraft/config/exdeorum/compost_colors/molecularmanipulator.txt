@@ -1,0 +1,22 @@
+// Compost colors for molecularmanipulator. You may add your own colors, change existing ones, or remove colors that aren't needed.
+black_hole, #d4b4a4
+building_access_terminal, #fffeff
+creative_star_signal_disk, #abd3e4
+folded_building_package, #dad7f8
+ghost_matter, #7ff0cd
+miniature_supernova, #97ffff
+primordial_crystal_core, #7d86b2
+star_chart_calibrator, #f5edff
+star_chart_circuit_board, #ed4d0
+star_chart_processor, #255f66
+star_marrow_alloy_ingot, #7cc9c9
+star_marrow_crystal, #589b9e
+star_marrow_crystal_bud_large, #6eb5b8
+star_marrow_crystal_bud_medium, #69aeb1
+star_marrow_crystal_bud_small, #68afb1
+star_marrow_crystal_cluster, #7fcccc
+star_marrow_crystal_dust, #65aeaf
+star_marrow_seed, #4d987d
+star_signal_storage_cell, #73b2b2
+star_signal_storage_component, #c5d4e4
+white_hole, #ffffff

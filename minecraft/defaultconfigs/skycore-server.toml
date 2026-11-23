@@ -1,0 +1,17 @@
+# Reference template from the entropy contract; NeoForge 21.1.265 uses config/ and optional world serverconfig/ overrides.
+# Keep naturalDimensions empty until backup, QA and per-team initialization.
+[entropy]
+naturalDimensions = []
+expandedRadiusChunks = 1
+mechanicalRadiusChunks = 0
+fuelTicksPerItem = 1200
+maxStoredFuelTicks = 76800
+explosionIntervalTicks = 1200
+explosionStrength = 4.0
+maxExplosionsPerServerTick = 1
+maxCandidateChecksPerServerTick = 64
+maxEntityChecksPerServerTick = 128
+maxPlantChecksPerServerTick = 256
+playerWarningTicks = 100
+playerDamageIntervalTicks = 20
+playerDamage = 1.0

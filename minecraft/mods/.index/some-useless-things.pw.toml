@@ -1,0 +1,33 @@
+filename = "useless_mod-1.21.1-2.4.6.9.jar"
+name = "Useless Mod"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "Useless Mod 1.21.1-2.4.6.9"
+
+[download]
+hash = "cea179bc28e307a89453da917268a0d124f8463b"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9713010
+project-id = 1401600
+
+[[x-prismlauncher-dependencies]]
+addonId = "986251"
+type = "OPTIONAL"
+
+[[x-prismlauncher-dependencies]]
+addonId = "328085"
+type = "OPTIONAL"
+
+[[x-prismlauncher-dependencies]]
+addonId = "1566414"
+type = "OPTIONAL"
+
+[[x-prismlauncher-dependencies]]
+addonId = "224125"
+type = "OPTIONAL"

@@ -1,0 +1,25 @@
+filename = "productivebeesgenesis-1.2.6.jar"
+name = "Productive Bees Genesis"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "productivebeesgenesis-1.2.6.jar"
+
+[download]
+hash = "411b68a47d01876971ec098bf4cf584c2f9536d1"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9730741
+project-id = 1655067
+
+[[x-prismlauncher-dependencies]]
+addonId = "268560"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "377897"
+type = "REQUIRED"

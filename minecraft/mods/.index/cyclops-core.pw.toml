@@ -1,0 +1,17 @@
+filename = "cyclopscore-1.21.1-neoforge-1.30.2.jar"
+name = "Cyclops Core"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "cyclopscore-1.21.1-neoforge-1.30.2.jar"
+
+[download]
+hash = "89da06e6004d7fa4fc6cc0a068ad58f6d7d96954"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9626282
+project-id = 232758

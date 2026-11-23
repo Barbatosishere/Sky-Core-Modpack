@@ -1,0 +1,25 @@
+filename = 'SkyGUIs-21.1.10.jar'
+name = 'Sky GUIs'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'SkyGUIs-21.1.10.jar'
+
+[download]
+hash = 'a5e60249c850c17cb2902ec218aa146296b2969b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8799977
+project-id = 557696
+
+[[x-prismlauncher-dependencies]]
+addonId = '446691'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '412525'
+type = 'REQUIRED'

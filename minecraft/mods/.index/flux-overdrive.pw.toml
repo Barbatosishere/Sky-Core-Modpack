@@ -1,0 +1,21 @@
+filename = 'flux_overdrive-1.0.4-1.21.1.jar'
+name = 'Flux Overdrive'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'flux_overdrive-1.0.4-1.21.1.jar'
+
+[download]
+hash = '7e9f2d84cce25e4e7f1bb4ae7c8d20f1970abd67'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8502760
+project-id = 1533365
+
+[[x-prismlauncher-dependencies]]
+addonId = '248020'
+type = 'REQUIRED'

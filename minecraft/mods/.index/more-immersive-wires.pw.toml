@@ -1,0 +1,37 @@
+filename = 'more-immersive-wires-1.21.1-1.1.9.jar'
+name = 'More Immersive Wires'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'More Immersive Wires 1.21.1-1.1.9'
+
+[download]
+hash = '4f1a986222e5cc516d8d3ccc23371ae1c2a7d691'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7658494
+project-id = 850891
+
+[[x-prismlauncher-dependencies]]
+addonId = '236307'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '231951'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '243076'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '282001'
+type = 'OPTIONAL'

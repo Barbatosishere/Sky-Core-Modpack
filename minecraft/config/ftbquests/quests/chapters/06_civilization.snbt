@@ -1,0 +1,170 @@
+{
+  "id": "6824577A56DE4C7F",
+  "filename": "06_civilization",
+  "order_index": 5,
+  "icon": {
+    "id": "minecraft:written_book",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "463988EC75A1D87D",
+      "icon": {
+        "id": "minecraft:golden_carrot",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": -5.0,
+      "tasks": [
+        {
+          "id": "2C0BA02AD4F1DEFF",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "0A9EDA0EBF59B35A",
+      "icon": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": -3.0,
+      "tasks": [
+        {
+          "id": "6B507599522C9F12",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "53370073952F52E3",
+      "icon": {
+        "id": "minecraft:experience_bottle",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": -1.0,
+      "tasks": [
+        {
+          "id": "6F4516E6B55A550D",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "36712C96366B97EA",
+      "icon": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": 1.0,
+      "tasks": [
+        {
+          "id": "3F2FBA25F1B3F023",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "73030C057A0B0BB9",
+      "icon": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": 3.0,
+      "tasks": [
+        {
+          "id": "57F65BD53BF2EC12",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "02938CE6DEEF0F5E",
+      "icon": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "x": 3.0,
+      "y": 5.0,
+      "tasks": [
+        {
+          "id": "75963F24DB437214",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ]
+    },
+    {
+      "id": "53105F296E83D027",
+      "icon": {
+        "id": "skycore:civilization_codex",
+        "count": 1
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "23D9B889F7E1BED4",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "463988EC75A1D87D",
+        "0A9EDA0EBF59B35A",
+        "53370073952F52E3",
+        "36712C96366B97EA",
+        "73030C057A0B0BB9",
+        "02938CE6DEEF0F5E"
+      ]
+    },
+    {
+      "id": "4C3D13333AADCE9F",
+      "icon": {
+        "id": "minecraft:emerald",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "5447541694F0AFD9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "200F8930189605F6"
+      ],
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+filename = 'ae2ltpp-1.2.4-beta2.jar'
+name = 'AE2LT Packaged Pattern Provider'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'AE2LT Packaged Pattern Provider 1.2.4-beta2 (neoforge 1.21.1)'
+
+[download]
+hash = 'a36b036083f39437b2658e3fc7d9a4cad931cf46'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9453226
+project-id = 1572723
+
+[[x-prismlauncher-dependencies]]
+addonId = '1631756'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1527395'
+type = 'REQUIRED'

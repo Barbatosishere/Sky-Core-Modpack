@@ -1,0 +1,21 @@
+filename = 'ifmup-1.0.3-mc1.21.1-neoforge.jar'
+name = 'Industrial Foregoing：More Upgrade Plugins'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ifmup-1.0.3-mc1.21.1-neoforge.jar'
+
+[download]
+hash = 'f252edd8a6f02b74b2527baa3d99293b79b1ba58'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8936676
+project-id = 1512810
+
+[[x-prismlauncher-dependencies]]
+addonId = '266515'
+type = 'REQUIRED'

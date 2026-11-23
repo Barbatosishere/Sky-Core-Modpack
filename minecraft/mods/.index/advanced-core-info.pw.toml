@@ -1,0 +1,25 @@
+filename = 'AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar'
+name = 'AdvancedCoreInfo'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar'
+
+[download]
+hash = '81974fbd6bb03193be8310b31b6879d0fe4169e4'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9212278
+project-id = 1661923
+
+[[x-prismlauncher-dependencies]]
+addonId = '1661937'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1205426'
+type = 'OPTIONAL'

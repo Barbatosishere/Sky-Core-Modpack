@@ -1,0 +1,44 @@
+#
+#经验护符提升的经验倍率
+# Default: 2.0
+# Range: 1.0 ~ 3.4028234663852886E38
+expAmuletMultiplier = 2.0
+#Basic reflex damage of BreezeShield
+#风息盾的基础反伤
+# Default: 2.0
+# Range: 1.0 ~ 3.4028234663852886E38
+BreezeShieldBaseDamage = 2.0
+#
+#The reflected damage increased by BreezeShield for each level of Wind Burst enchantment
+#每级风爆附魔可以提升多少反伤
+# Default: 1.0
+# Range: 1.0 ~ 3.4028234663852886E38
+BreezeShieldBoostDamage = 1.0
+#
+#
+#图腾护手的最大容量
+# Default: 20
+# Range: 16 ~ 256
+TotemGauntletCapacity = 20
+#
+#
+#图腾护手不消耗图腾的概率
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+TotemGauntletChance = 0.25
+#
+#The cooldown of Transcendium Apple, measured in seconds
+#超限合金苹果的冷却时间，单位为秒
+# Default: 0
+# Range: > 0
+TranscendiumAppleBaseCooldown = 0
+#
+#The maximum level of Fragile effect that can be converted from the Frozen effect
+#冻结效果最高能转化为多少级的脆弱效果
+# Default: 3
+# Range: 1 ~ 200
+FragileLevelFromFrozen = 3
+#
+#Whether to allow budding amethyst to be stimulated by anvil strikes to grow amethyst clusters
+#是否允许通过铁砧砸击紫水晶母岩催生紫水晶
+AnvilHitBuddingAmethyst = true

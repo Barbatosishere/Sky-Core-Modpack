@@ -1,0 +1,252 @@
+{
+  "id": "1E36A60A97683E20",
+  "filename": "01_sky_and_tree",
+  "order_index": 0,
+  "icon": {
+    "id": "minecraft:oak_sapling",
+    "count": 1
+  },
+  "default_quest_shape": "square",
+  "quests": [
+    {
+      "id": "20CF95A78FE8FCAA",
+      "icon": {
+        "id": "minecraft:andesite",
+        "count": 1
+      },
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "5EF19E0A59C122F2",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "dependencies": []
+    },
+    {
+      "id": "3D0703CD8A8689CF",
+      "icon": {
+        "id": "minecraft:coal",
+        "count": 1
+      },
+      "x": 2.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "20BCCA7D9F3BCFF7",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "20CF95A78FE8FCAA"
+      ]
+    },
+    {
+      "id": "0702B96F57224570",
+      "icon": {
+        "id": "minecraft:granite",
+        "count": 1
+      },
+      "x": 4.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "6069CAEC01F3D1AB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:granite",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "6D9B2F517CDC345D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:diorite",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "6037DB133BED6D45",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false
+        },
+        {
+          "id": "3FE6B2D3299ED15F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:dirt",
+            "count": 1
+          },
+          "count": 4,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3D0703CD8A8689CF"
+      ]
+    },
+    {
+      "id": "0B15C2ADB01C882B",
+      "icon": {
+        "id": "minecraft:quartz",
+        "count": 1
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "7ADC0C940D1AA584",
+          "type": "item",
+          "item": {
+            "id": "minecraft:quartz",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0702B96F57224570"
+      ]
+    },
+    {
+      "id": "5E353993A48DC592",
+      "icon": {
+        "id": "minecraft:redstone",
+        "count": 1
+      },
+      "x": 8.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "5B55B5A792D06BF0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "0B15C2ADB01C882B"
+      ]
+    },
+    {
+      "id": "019F4318A051D22F",
+      "icon": {
+        "id": "minecraft:oak_sapling",
+        "count": 1
+      },
+      "x": 10.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "1CFBB4DB3A357129",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "5E353993A48DC592"
+      ]
+    },
+    {
+      "id": "36A18D1B83EC1C4A",
+      "icon": {
+        "id": "minecraft:campfire",
+        "count": 1
+      },
+      "x": 12.0,
+      "y": 2.0,
+      "tasks": [
+        {
+          "id": "5381F5DD477BEDD7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3D0703CD8A8689CF"
+      ],
+      "optional": true
+    },
+    {
+      "id": "6A2A296896207CE5",
+      "icon": {
+        "id": "minecraft:lodestone",
+        "count": 1
+      },
+      "x": 14.0,
+      "y": 2.0,
+      "tasks": [
+        {
+          "id": "5208FB93CB38B7CC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "20CF95A78FE8FCAA"
+      ],
+      "optional": true
+    },
+    {
+      "id": "67C4446ED7656A6A",
+      "icon": {
+        "id": "minecraft:blaze_powder",
+        "count": 1
+      },
+      "x": 16.0,
+      "y": 2.0,
+      "tasks": [
+        {
+          "id": "7CA1B5BDA8E08F0A",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3D0703CD8A8689CF"
+      ],
+      "optional": true
+    },
+    {
+      "id": "35F4848A092BDD0B",
+      "icon": {
+        "id": "minecraft:beacon",
+        "count": 1
+      },
+      "x": 18.0,
+      "y": 2.0,
+      "tasks": [
+        {
+          "id": "1FD3E43463643248",
+          "type": "custom"
+        }
+      ],
+      "rewards": [],
+      "dependencies": [
+        "3D0703CD8A8689CF"
+      ],
+      "optional": true
+    }
+  ]
+}

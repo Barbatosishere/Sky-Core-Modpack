@@ -1,0 +1,21 @@
+filename = "quest_enhance-1.21.1-neoforge-3.16.jar"
+name = "Quest Enhance"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "1.21.1-neoforge-Quest Enhance-3.16"
+
+[download]
+hash = "33e3612bd50fae0090a37a83fd122b166264137c"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9747884
+project-id = 1610171
+
+[[x-prismlauncher-dependencies]]
+addonId = "289412"
+type = "REQUIRED"

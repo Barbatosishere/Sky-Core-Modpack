@@ -1,0 +1,18 @@
+filename = 'SophisticatedSorter-neoforge-1.21.1-1.1.1.jar'
+name = 'Sophisticated Sorter'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'SophisticatedSorter-neoforge-1.21.1 1.1.1'
+
+[download]
+hash = '63d27306481f1b50c61e71fe9371bf3df4b09ca0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8879826
+project-id = 1375092

@@ -1,0 +1,568 @@
+{
+  "registry": [
+    "skycore:world_restorer",
+    "skycore:flight_gem",
+    "skycore:cloud_core",
+    "skycore:frost_core",
+    "skycore:storm_core",
+    "skycore:moss_culture",
+    "skycore:life_medium",
+    "skycore:cognition_core",
+    "skycore:cognitive_substrate",
+    "skycore:villager_embryo",
+    "skycore:civilization_codex"
+  ],
+  "recipes": [
+    {
+      "id": "skypack:journey/world_restorer",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "ISI",
+          "CQC",
+          "ISI"
+        ],
+        "key": {
+          "I": {
+            "item": "create:iron_sheet"
+          },
+          "S": {
+            "item": "ars_nouveau:source_gem"
+          },
+          "C": {
+            "item": "create:andesite_casing"
+          },
+          "Q": {
+            "item": "ae2:certus_quartz_crystal"
+          }
+        },
+        "result": {
+          "id": "skycore:world_restorer",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/flight_gem",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "ACA",
+          "SQS",
+          "ACA"
+        ],
+        "key": {
+          "A": {
+            "item": "create:andesite_alloy"
+          },
+          "C": {
+            "item": "ae2:charged_certus_quartz_crystal"
+          },
+          "S": {
+            "item": "ars_nouveau:air_essence"
+          },
+          "Q": {
+            "item": "ars_nouveau:source_gem"
+          }
+        },
+        "result": {
+          "id": "skycore:flight_gem",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/cloud_core",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "GAG",
+          "WCW",
+          "GAG"
+        ],
+        "key": {
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "A": {
+            "item": "ars_nouveau:air_essence"
+          },
+          "W": {
+            "item": "ars_nouveau:water_essence"
+          },
+          "C": {
+            "item": "skycore:condensate"
+          }
+        },
+        "result": {
+          "id": "skycore:cloud_core",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/frost_core",
+      "json": {
+        "type": "skycore:stone_processing",
+        "inputs": [
+          {
+            "ingredient": {
+              "item": "skycore:cloud_core"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "ars_nouveau:water_essence"
+            },
+            "count": 2
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:amethyst_shard"
+            },
+            "count": 4
+          },
+          {
+            "ingredient": {
+              "item": "ars_nouveau:air_essence"
+            },
+            "count": 1
+          }
+        ],
+        "fuel": {
+          "ingredient": {
+            "item": "skycore:primordial_fuel"
+          },
+          "count": 1
+        },
+        "results": [
+          {
+            "id": "skycore:frost_core",
+            "count": 1
+          }
+        ],
+        "duration_ticks": 200,
+        "required_milestone": "skycore:ch03/rain_restored"
+      }
+    },
+    {
+      "id": "skypack:journey/storm_core",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "LFL",
+          "QCQ",
+          "LFL"
+        ],
+        "key": {
+          "L": {
+            "item": "minecraft:lightning_rod"
+          },
+          "F": {
+            "item": "ars_nouveau:fire_essence"
+          },
+          "Q": {
+            "item": "ae2:charged_certus_quartz_crystal"
+          },
+          "C": {
+            "item": "skycore:cloud_core"
+          }
+        },
+        "result": {
+          "id": "skycore:storm_core",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/moss_culture",
+      "json": {
+        "type": "skycore:stone_processing",
+        "inputs": [
+          {
+            "ingredient": {
+              "item": "skycore:mineral_soil"
+            },
+            "count": 2
+          },
+          {
+            "ingredient": {
+              "item": "skycore:condensate"
+            },
+            "count": 2
+          },
+          {
+            "ingredient": {
+              "item": "ars_nouveau:earth_essence"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "ars_nouveau:water_essence"
+            },
+            "count": 1
+          }
+        ],
+        "fuel": {
+          "ingredient": {
+            "item": "skycore:primordial_fuel"
+          },
+          "count": 1
+        },
+        "results": [
+          {
+            "id": "skycore:moss_culture",
+            "count": 1
+          }
+        ],
+        "duration_ticks": 200,
+        "required_milestone": "skycore:ch03/storm_restored"
+      }
+    },
+    {
+      "id": "skypack:journey/life_medium",
+      "json": {
+        "type": "skycore:stone_processing",
+        "inputs": [
+          {
+            "ingredient": {
+              "item": "minecraft:moss_block"
+            },
+            "count": 2
+          },
+          {
+            "ingredient": {
+              "item": "mekanism:bio_fuel"
+            },
+            "count": 4
+          },
+          {
+            "ingredient": {
+              "item": "mekanism:alloy_infused"
+            },
+            "count": 2
+          },
+          {
+            "ingredient": {
+              "item": "ars_nouveau:source_gem"
+            },
+            "count": 1
+          }
+        ],
+        "fuel": {
+          "ingredient": {
+            "item": "skycore:primordial_fuel"
+          },
+          "count": 1
+        },
+        "results": [
+          {
+            "id": "skycore:life_medium",
+            "count": 2
+          }
+        ],
+        "duration_ticks": 400,
+        "required_milestone": "skycore:ch03/first_moss"
+      }
+    },
+    {
+      "id": "skypack:journey/cognition_core",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "EBE",
+          "PLP",
+          "SLS"
+        ],
+        "key": {
+          "E": {
+            "item": "mekanism:elite_control_circuit"
+          },
+          "B": {
+            "item": "occultism:golden_sacrificial_bowl"
+          },
+          "P": {
+            "item": "ae2:engineering_processor"
+          },
+          "L": {
+            "item": "skycore:life_medium"
+          },
+          "S": {
+            "item": "occultism:spirit_attuned_gem"
+          }
+        },
+        "result": {
+          "id": "skycore:cognition_core",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/villager_embryo",
+      "json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [
+          "LSL",
+          "BCB",
+          "LSL"
+        ],
+        "key": {
+          "L": {
+            "item": "skycore:life_medium"
+          },
+          "S": {
+            "item": "ars_nouveau:source_gem"
+          },
+          "B": {
+            "item": "mekanism:bio_fuel"
+          },
+          "C": {
+            "item": "skycore:cognitive_substrate"
+          }
+        },
+        "result": {
+          "id": "skycore:villager_embryo",
+          "count": 2
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/civilization_codex",
+      "json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "item": "minecraft:book"
+          },
+          {
+            "item": "minecraft:golden_carrot"
+          },
+          {
+            "item": "minecraft:name_tag"
+          },
+          {
+            "item": "minecraft:experience_bottle"
+          },
+          {
+            "item": "minecraft:diamond_chestplate"
+          },
+          {
+            "item": "minecraft:diamond_pickaxe"
+          },
+          {
+            "item": "minecraft:diamond_sword"
+          }
+        ],
+        "result": {
+          "id": "skycore:civilization_codex",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": "skypack:journey/crop_foundation",
+      "json": {
+        "type": "skycore:stone_processing",
+        "inputs": [
+          {
+            "ingredient": {
+              "item": "minecraft:amethyst_shard"
+            },
+            "count": 4
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:moss_block"
+            },
+            "count": 4
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:redstone"
+            },
+            "count": 4
+          },
+          {
+            "ingredient": {
+              "item": "skycore:life_medium"
+            },
+            "count": 1
+          }
+        ],
+        "fuel": {
+          "ingredient": {
+            "item": "skycore:primordial_fuel"
+          },
+          "count": 1
+        },
+        "results": [
+          {
+            "id": "mysticalagriculture:prosperity_shard",
+            "count": 8
+          },
+          {
+            "id": "mysticalagriculture:inferium_essence",
+            "count": 4
+          }
+        ],
+        "duration_ticks": 200,
+        "required_milestone": "skycore:ch04/ecosystem_created"
+      }
+    },
+    {
+      "id": "skypack:journey/trade_emeralds",
+      "json": {
+        "type": "skycore:stone_processing",
+        "inputs": [
+          {
+            "ingredient": {
+              "item": "ars_nouveau:source_gem"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:gold_ingot"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:moss_block"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:diamond"
+            },
+            "count": 1
+          }
+        ],
+        "fuel": {
+          "ingredient": {
+            "item": "skycore:primordial_fuel"
+          },
+          "count": 1
+        },
+        "results": [
+          {
+            "id": "minecraft:emerald",
+            "count": 8
+          }
+        ],
+        "duration_ticks": 200,
+        "required_milestone": "skycore:ch05/first_villager"
+      }
+    },
+    {
+      "id": "skypack:journey/kelp",
+      "json": {
+        "type": "create:mixing",
+        "ingredients": [
+          {
+            "item": "skycore:life_medium"
+          },
+          {
+            "item": "minecraft:moss_block"
+          },
+          {
+            "type": "neoforge:single",
+            "fluid": "minecraft:water",
+            "amount": 250
+          }
+        ],
+        "results": [
+          {
+            "id": "minecraft:kelp",
+            "count": 4
+          }
+        ],
+        "processing_time": 100
+      }
+    },
+    {
+      "id": "skypack:journey/datura_seeds",
+      "json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "item": "skycore:life_medium"
+          },
+          {
+            "item": "minecraft:moss_block"
+          },
+          {
+            "item": "minecraft:wheat_seeds"
+          },
+          {
+            "item": "ars_nouveau:source_gem"
+          }
+        ],
+        "result": {
+          "id": "occultism:datura_seeds",
+          "count": 2
+        }
+      }
+    }
+  ],
+  "information": {
+    "skycore:world_restorer": [
+      "世界复苏仪：在本队天空岛露天放置，顶部输入仪式核心，侧面输入世界燃料，底部输出。也可手持材料右键逐个投入，空手右键取产物。",
+      "每项仪式需200刻（10秒）；依赖、露天、燃料或输出空间不足时暂停。成功产生真实效果后记录本队里程碑。",
+      "机器南侧保留露天空间与坚实地面，苔藓和生物在南侧出现；凝霜把东侧相邻区块变为雪原。",
+      "世界燃料每份供养1200在线刻，容量76800刻；所有本队复苏仪共用供养。空手潜行右键切换设施，/skycore world status查看燃料和断供时间。",
+      "全队离线暂停。在线断供10分钟转晴并减缓自然作物生长，30分钟停止自然生长和繁殖，60分钟停止村民补货。恢复供料解除衰退。逆熵庇护独立投料。"
+    ],
+    "skycore:flight_gem": [
+      "在本队天空岛手持右键，获得8秒浮空和30秒缓降，冷却10秒，不消耗。",
+      "本队种出第一棵树后，用宝石实际离地上升4格才记录首次飞行；持有、合成或获赠不算完成。"
+    ],
+    "skycore:cloud_core": [
+      "首次飞行后投入世界复苏仪，恢复本队天空岛降雨；另产4凝露。"
+    ],
+    "skycore:frost_core": [
+      "恢复降雨后投入世界复苏仪，将机器所在区块东侧的相邻区块变为雪原。",
+      "该寒区在本队降雨期间产生雪，其他温暖区仍降雨；另产8雪块和2冰。"
+    ],
+    "skycore:storm_core": [
+      "恢复降雨后投入世界复苏仪，在南侧产生一次安全受控闪电，并恢复本队天空岛雷暴。",
+      "成功后开放本队下界：/skycore world nether。另产8红石和4铜锭。"
+    ],
+    "skycore:moss_culture": [
+      "本队完成凝霜和雷暴后，投入世界复苏仪。南侧两格的地面变成苔藓；输出8苔藓块与4骨粉。"
+    ],
+    "skycore:life_medium": [
+      "苔藓、Mek生物燃料和注入合金在石质工作台制备。",
+      "本队完成苔藓仪式后投入世界复苏仪，南侧出现牛、鸡、羊各两只，并输出8小麦种子和2甘蔗。",
+      "也用于下界精华/繁荣碎片启动、海带、曼德拉种子、认知与村民制造。"
+    ],
+    "skycore:cognition_core": [
+      "在成熟Mek电路、AE处理器和Occultism灵魂协调宝石支持下制作。",
+      "本队完成生态仪式后投入世界复苏仪，输出认知基底并开放本队末地：/skycore world end。"
+    ],
+    "skycore:cognitive_substrate": [
+      "本队世界复苏仪实际完成认知仪式的产物；可与培养基合成人造村民胚胎。",
+      "持有或获赠不替代本队认知完成记录。"
+    ],
+    "skycore:villager_embryo": [
+      "本队完成认知后投入世界复苏仪，在南侧地面创造1名本队村民，并输出4绿宝石。",
+      "用职业站赋职：堆肥桶/讲台/酿造台/高炉/锻造台/砂轮。交易后职业锁定，需要六名村民。",
+      "每名有对应职业的本队村民提供一种文明交易；用石质工作台的绿宝石配方持续取得货币。"
+    ],
+    "skycore:civilization_codex": [
+      "本队真实与自己创造的农民、图书管理员、牧师、盔甲匠、工具匠、武器匠交易后，投入世界复苏仪归档。",
+      "六类贸易商品参与合成；从其他渠道取得同名商品不会替代六项真实交易记录。"
+    ]
+  }
+}

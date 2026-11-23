@@ -1,0 +1,25 @@
+filename = 'Multiblocked2-1.21-1.21.1-21.1.3-all.jar'
+name = 'Multiblocked2'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Multiblocked2-1.21.1-21.1.3-neoforge'
+
+[download]
+hash = '9a78493aca40cc2014ae13c6c73e1fa3bca765d0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9489377
+project-id = 1104057
+
+[[x-prismlauncher-dependencies]]
+addonId = '1579792'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '871522'
+type = 'OPTIONAL'

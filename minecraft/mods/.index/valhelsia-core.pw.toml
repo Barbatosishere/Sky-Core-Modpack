@@ -1,0 +1,18 @@
+filename = 'valhelsia_core-neoforge-1.21.1-1.1.6.jar'
+name = 'Valhelsia Core'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NeoForge] Valhelsia Core - 1.1.6'
+
+[download]
+hash = 'c2c2f5fbd7d8b7b1156f9aec6753474d33a5255a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9616554
+project-id = 416935

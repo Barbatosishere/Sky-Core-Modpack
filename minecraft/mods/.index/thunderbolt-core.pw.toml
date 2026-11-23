@@ -1,0 +1,21 @@
+filename = 'thunderbolt-2.0.3.jar'
+name = 'Thunderbolt Core'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Thunderbolt Core 2.0.3 (neoforge 1.21.1)'
+
+[download]
+hash = 'e608b3096572f50ba416a6266965061ac853d891'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9363797
+project-id = 1631756
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'REQUIRED'

@@ -1,0 +1,33 @@
+filename = "appliedenhancements-1.1.7.jar"
+name = "Applied Enhancements"
+side = "server"
+x-prismlauncher-loaders = [ "neoforge" ]
+x-prismlauncher-mc-versions = ["1.21.1"]
+x-prismlauncher-release-type = "release"
+x-prismlauncher-version-number = "appliedenhancements-1.1.7.jar"
+
+[download]
+hash = "bb1fa95a7573675c3713f2f12f5b574fc626473c"
+hash-format = "sha1"
+mode = "metadata:curseforge"
+url = ""
+
+[update.curseforge]
+file-id = 9732878
+project-id = 1665696
+
+[[x-prismlauncher-dependencies]]
+addonId = "238222"
+type = "OPTIONAL"
+
+[[x-prismlauncher-dependencies]]
+addonId = "223794"
+type = "REQUIRED"
+
+[[x-prismlauncher-dependencies]]
+addonId = "892005"
+type = "OPTIONAL"
+
+[[x-prismlauncher-dependencies]]
+addonId = "459929"
+type = "OPTIONAL"

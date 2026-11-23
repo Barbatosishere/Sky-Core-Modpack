@@ -1,0 +1,33 @@
+filename = 'SkyblockBuilder-21.1.37.jar'
+name = 'Skyblock Builder'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'SkyblockBuilder-21.1.37.jar'
+
+[download]
+hash = 'b4d24d886fabd577fd4a52c06add7d5300998f9e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8988845
+project-id = 446691
+
+[[x-prismlauncher-dependencies]]
+addonId = '460925'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '568341'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '412525'
+type = 'REQUIRED'

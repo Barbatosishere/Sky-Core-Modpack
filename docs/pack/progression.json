@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "namespace": "skypack",
+  "title": "天空、生命与文明",
+  "chapters": [
+    {
+      "key": "01_sky_and_tree",
+      "title": "天空与树",
+      "subtitle": "天空中的浮岛与生命的故事",
+      "icon": "minecraft:oak_sapling",
+      "quests": [
+        {
+          "key": "begin",
+          "title": "一块岩石，一个世界",
+          "icon": "minecraft:andesite",
+          "description": [
+            "输入 /skycore world enter，首次进入本队独立天空岛；同队共用，最多64队。已有世界和原进度保留，不自动迁移。",
+            "新队天空岛提供石平台、本队岩核和一次性开局逆熵机；空主手右键岩核，每秒取得一批碎石与矿质残渣。",
+            "已经领过开局逆熵机的队伍不会再领一台；原机器保留原处，可用恢复配方在天空岛另建。",
+            "任务记录旅程，气候、生态和维度权限由核心确认；/skycore world home返回本队岛。",
+            "自然熵增默认关闭。管理员启用前需完成QA与各队庇护配置；未受庇护区会伤害玩家并摧毁生态。"
+          ],
+          "checkmark": true
+        },
+        {
+          "key": "world_fuel",
+          "title": "石质工作台与首批矿物",
+          "icon": "minecraft:coal",
+          "deps": [
+            "begin"
+          ],
+          "milestone": "world_fuel",
+          "description": [
+            "在背包中用四份残渣合成原初燃料，用四份碎石按 2×2 合成石质工作台。由本队成员放置工作台。",
+            "四个输入槽各放 1 份碎石，热源槽放 1 份原初燃料。处理 200 刻后获得石英与红石各 1 份。",
+            "本队完成首批矿物处理后记录此任务。原初燃料继续用于工作台加热，真正的世界燃料配方见「借光为世界续燃」。"
+          ]
+        },
+        {
+          "key": "rocks_and_soil",
+          "title": "岩层与土壤",
+          "icon": "minecraft:granite",
+          "deps": [
+            "world_fuel"
+          ],
+          "items": [
+            [
+              "minecraft:granite",
+              16
+            ],
+            [
+              "minecraft:diorite",
+              16
+            ],
+            [
+              "minecraft:andesite",
+              16
+            ],
+            [
+              "minecraft:dirt",
+              4
+            ]
+          ],
+          "description": [
+            "碎石可在背包中制成圆石。先用圆石和石英做闪长岩，再用原版配方制备花岗岩和安山岩。",
+            "用石英、红石和原初燃料合成凝露，再用碎石、残渣和凝露制成矿质土。",
+            "把一部分矿质土转为普通泥土，另留两份给首树。当前物品目标开启后，把所需岩石和泥土放进本队成员的背包即可检测，提交不会消耗物品。"
+          ]
+        },
+        {
+          "key": "quartz",
+          "title": "岩石的结晶",
+          "icon": "minecraft:quartz",
+          "deps": [
+            "rocks_and_soil"
+          ],
+          "items": [
+            [
+              "minecraft:quartz",
+              8
+            ]
+          ],
+          "description": [
+            "用石质工作台重复首批矿物配方。每批同时产出 1 石英和 1 红石。",
+            "岩层与土壤完成后，背包中准备 8 份石英。红石一起留着，下一项会检测。"
+          ]
+        },
+        {
+          "key": "redstone",
+          "title": "辐光照耀",
+          "icon": "minecraft:redstone",
+          "deps": [
+            "quartz"
+          ],
+          "items": [
+            [
+              "minecraft:redstone",
+              8
+            ]
+          ],
+          "description": [
+            "「岩石的结晶」完成后，背包中准备 8 份红石。首树还要用红石和石英制作凝露与生命胚种。"
+          ]
+        },
+        {
+          "key": "first_tree",
+          "title": "生命萌芽",
+          "icon": "minecraft:oak_sapling",
+          "deps": [
+            "redstone"
+          ],
+          "milestone": "first_tree",
+          "description": [
+            "在工作台投入矿质土、凝露、石英、红石各一份和一份原初燃料，处理 20 秒制成生命胚种。",
+            "放置另一份矿质土，主手胚种、副手凝露右键播种。上方留出居中的 3×5×3 空间，保持本队在线并等待 60 秒。",
+            "树长成后由核心记入本队进度。若任务仍锁定，先检查前面的岩石、石英和红石物品目标。",
+            "用木材和凝露在石质工作台加工营养果实。保留树苗续种，用剪刀留一些树叶，下一章可加工为线和纸。"
+          ]
+        },
+        {
+          "key": "recovery",
+          "title": "让世界重新呼吸",
+          "icon": "minecraft:campfire",
+          "deps": [
+            "world_fuel"
+          ],
+          "optional": true,
+          "checkmark": true,
+          "description": [
+            "逆熵机无燃料时仍保护所在16×16区块全高度；已有建筑和生命应留在保护区内。供世界燃料后默认覆盖以机器所在区块为中心的3×3区块。",
+            "燃料耗尽只收缩本机扩展范围；多个保护取并集，其他机器覆盖仍有效。强制移除只撤销该机器的保护。",
+            "逆熵机正常采掘、爆炸和活塞不能移除。若被管理员强制移除，在背包按“碎石、原初燃料／残渣、碎石”2×2重建；原初燃料由4残渣制成。无需木、水、电或生命。",
+            "世界复苏仪另有独立供养：在线断供10分钟转晴并减缓自然作物生长，30分钟停止自然生长与繁殖，60分钟停止村民补货。恢复燃料后解除；建筑、已有生命和永久里程碑保留。",
+            "全队离线时，供养计时与原生态衰退计时暂停，覆盖保留；机器区块卸载不替代全队离线。"
+          ]
+        },
+        {
+          "key": "entropy_shelter_guide",
+          "title": "守住这一方庇护",
+          "icon": "minecraft:lodestone",
+          "deps": [
+            "begin"
+          ],
+          "optional": true,
+          "checkmark": true,
+          "description": [
+            "本队首次 /skycore world enter 自动初始化一次开局庇护；已有开局庇护的队伍使用恢复配方。管理员也可 /skycore shelter initialize <玩家> <维度> <x> <y> <z>；同队仅一次免费初始化。",
+            "无燃料保护所在区块全高度；供燃料默认扩为以机器所在区块为中心的3×3区块。F3+G显示区块边界；用/skycore shelter status查看本队状态。",
+            "逆熵优先于自然和机械熵增，保护取并集。自然熵增默认不在任何维度启用，管理员完成QA和各队初始化后才显式启用开局维度。",
+            "未庇护区动植物即死，玩家先预警5秒，再每秒受1点生命伤害；离开停止，重新进入重新预警。预警结束后也有熵增爆炸伤害。",
+            "自然与机械熵增共用各维度默认1200 tick一次爆炸机会（正常20 TPS时60秒），强度4；具体以服务器配置为准。",
+            "机械熵增机默认关闭，仅本队成员空手潜行右键切换，默认影响所在区块；全队离线暂停机械熵增执行。抗熵石耐熵增爆炸但不提供区域庇护。"
+          ]
+        },
+        {
+          "key": "entropy_world_fuel_produced",
+          "title": "借光为世界续燃",
+          "icon": "minecraft:blaze_powder",
+          "deps": [
+            "world_fuel"
+          ],
+          "optional": true,
+          "entropy_evidence": "entropy_world_fuel_produced",
+          "description": [
+            "这项任务记录本队实际制造世界燃料。可以在石质工作台完成双产物配方，也可以用本队归属的粗制燃料完成露天精炼。",
+            "输入：残渣×4、碎石×4、石英×1、红石×1；热源原初燃料×1。处理200 tick，同时得到世界燃料×1、抗熵石×1。",
+            "两种输出必须都放得下。一侧堵塞时整批暂停，不扣原料或热源、不发生产证据；腾出两个输出槽后继续。",
+            "另一条路线（需要 Sky Core 0.1.4）：收集器每60秒产1份世界活性，漏斗导出后用9份合成嬗变粉末。投掷器将粉末抛到露天环境，累计夜间3分10秒成为活性嬗变剂。",
+            "手持熔炉右键本队机械逆熵力场，消耗1熔炉获得世界燃料合成炉，力场保留。合成炉需露天：顶部只进世界活性，侧面只进嬗变剂，底部输出粗制燃料、抗熵石和残渣，各1份。任一输出堵塞整批停机。",
+            "残渣仅在露天流动水中洗涤，每个累计30刻（1.5秒）变成1粉末，水流不消耗，水源不生效；整堆依次处理。动力搅拌机也可用1残渣＋100mB水制1粉末，无需加热，原水桶洗涤配方移除。",
+            "粗制燃料需要累计 4800 个有效晴昼刻。进度按反向阳光探测器输出为 0 的条件累积，无需放置探测器。遇到雨、雷暴、夜晚或遮挡时等待下一段有效时段。每份成品有 5% 概率额外产出残渣。",
+            "加工材料不会因普通掉落物时限消失；装进容器、区块卸载及错过时段时暂停，进度随材料保存。可用探测器和红石锁住漏斗、控制投掷器，分类收集成品并让未完成原料回流。",
+            "产线材料免疫火、岩浆和爆炸；落入虚空时返回抛出位置并悬停，物品数量和加工进度保留。",
+            "原初燃料继续作为加工热源。持有或获赠世界燃料不会完成本队生产任务。新核心不可用时保留任务状态，等待后续同步。"
+          ]
+        },
+        {
+          "key": "entropy_world_fuel_supplied",
+          "title": "让庇护越过边界",
+          "icon": "minecraft:beacon",
+          "deps": [
+            "world_fuel"
+          ],
+          "optional": true,
+          "entropy_evidence": "entropy_world_fuel_supplied",
+          "description": [
+            "本队成员手持世界燃料右键本队逆熵机，每次真实接收1份，扣除物品并增加燃料时间后记录本队永久供养证据。",
+            "默认每份维持1200个有效服务端tick，储存上限76800 tick；容量不足拒收且不扣物品。供料后默认扩为以机器所在区块为中心的3×3区块。",
+            "只按本队至少1人在线的服务端tick消耗，多人不加倍；全队离线暂停并保留覆盖。卸载机器区块仍按在线时间计时，重启不补算停服时间。",
+            "供养与生产证据独立：合法收到的世界燃料也可投料。本任务不要求先完成生产支线，不检查背包或旧代理任务。",
+            "其他队不能向本队机器投料；燃料耗尽仅收缩本机扩展区，保护并集和所在区块基础保护保留。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "02_stargazing",
+      "title": "仰望星空",
+      "subtitle": "再一次，仰望星空",
+      "icon": "create:andesite_alloy",
+      "quests": [
+        {
+          "key": "andesite_age",
+          "title": "安山时代",
+          "icon": "create:andesite_alloy",
+          "deps": [
+            "first_tree"
+          ],
+          "items": [
+            [
+              "create:andesite_alloy",
+              16
+            ],
+            [
+              "create:mechanical_press",
+              1
+            ],
+            [
+              "minecraft:netherrack",
+              16
+            ]
+          ],
+          "description": [
+            "在工作台用两份花岗岩、闪长岩或安山岩，搭配石英和红石，分别制成粗铁、粗铜或粗锌。先烧出第一批金属，再启动 Create 动力。",
+            "两份安山岩加铁锭和石英，手工产 2 安山合金，动力搅拌产 4。为压制器准备转轴动力和工作台面。",
+            "闪长岩、石英、红石和木炭每组可合成 4 下界岩。在工作台重复四组即可收齐任务所需的 16 份。"
+          ]
+        },
+        {
+          "key": "mineral_processing",
+          "title": "奇点中的矿石",
+          "icon": "create:crushing_wheel",
+          "deps": [
+            "andesite_age"
+          ],
+          "items": [
+            [
+              "minecraft:iron_ingot",
+              32
+            ],
+            [
+              "minecraft:copper_ingot",
+              32
+            ],
+            [
+              "create:zinc_ingot",
+              16
+            ],
+            [
+              "minecraft:gold_ingot",
+              8
+            ],
+            [
+              "minecraft:diamond",
+              2
+            ]
+          ],
+          "description": [
+            "让三种岩石进入动力加工线，持续生产矿物。",
+            "压制石英获得紫晶，压缩碳与晶体获得金刚石。",
+            "矿物会不断被后续章节消耗，保留可扩展的输送和储存空间。"
+          ]
+        },
+        {
+          "key": "ae_arrival",
+          "position": [4, -1],
+          "title": "天外陨星",
+          "icon": "ae2:certus_quartz_crystal",
+          "deps": [
+            "mineral_processing"
+          ],
+          "items": [
+            [
+              "ae2:certus_quartz_crystal",
+              16
+            ],
+            [
+              "ae2:silicon",
+              16
+            ],
+            [
+              "ae2:inscriber",
+              1
+            ],
+            [
+              "ae2:vibration_chamber",
+              1
+            ]
+          ],
+          "description": [
+            "用压制器加工动力盆内的 2 石英和 1 红石，得到 2 赛特斯晶体。把成品放到压制器下方的工作台面上，可压成充能赛特斯。",
+            "把一部分普通赛特斯放进磨粉机，再烧炼赛特斯粉制硅。额外留 16 份普通赛特斯给任务目标。",
+            "四种压印模板可以在工作台制作，不依赖陨石探索或另一台压印器。",
+            "先用震动仓供能，建立集中存储；完整自动合成将在电力工业成熟后开放。"
+          ]
+        },
+        {
+          "key": "new_magic",
+          "position": [4, 1],
+          "title": "新一代魔法艺术",
+          "icon": "ars_nouveau:source_gem",
+          "deps": [
+            "mineral_processing"
+          ],
+          "items": [
+            [
+              "ars_nouveau:imbuement_chamber",
+              1
+            ],
+            [
+              "ars_nouveau:source_gem",
+              16
+            ],
+            [
+              "ars_nouveau:source_jar",
+              1
+            ],
+            [
+              "ars_nouveau:air_essence",
+              4
+            ],
+            [
+              "ars_nouveau:earth_essence",
+              4
+            ],
+            [
+              "ars_nouveau:fire_essence",
+              4
+            ],
+            [
+              "ars_nouveau:water_essence",
+              4
+            ]
+          ],
+          "description": [
+            "用机械材料制作第一座灌注室，将紫晶转化为魔法宝石，再培育至高木。",
+            "四种精华都可在动力搅拌机制作，每批产 2 份。风之精华需要 AE 支线的充能赛特斯和线，火之精华需要人工下界岩和木炭，土与水的材料在 JEI 查看。",
+            "树叶可加工为线与纸，再用魔法宝石装订书本，制作入门法术书。",
+            "前期使用燃料型魔源通道；魔源浆果将在生命大爆发之后培育。"
+          ]
+        },
+        {
+          "key": "first_flight",
+          "position": [6, 0],
+          "title": "飞行技术",
+          "icon": "skycore:flight_gem",
+          "deps": [
+            "ae_arrival",
+            "new_magic"
+          ],
+          "milestone": "first_flight",
+          "description": [
+            "结合安山合金、充能赛特斯与风之精华合成飞行宝石，JEI查看配方。",
+            "在本队天空岛主手右键，获得8秒浮空与30秒缓降，冷却10秒且不消耗。",
+            "本队种出第一棵树后，使用宝石实际离地上升至少4格，核心才记录首次飞行；持有或合成不完成任务。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "03_split_the_sky",
+      "title": "撕裂天空",
+      "subtitle": "为世界带来电闪雷鸣与风霜雨雪",
+      "icon": "minecraft:lightning_rod",
+      "quests": [
+        {
+          "key": "first_rain",
+          "title": "云与雨",
+          "icon": "skycore:cloud_core",
+          "deps": [
+            "first_flight"
+          ],
+          "milestone": "first_rain",
+          "description": [
+            "用玻璃、风之精华、水之精华和凝露合成云核。把云核和世界燃料投入本队露天世界复苏仪。",
+            "本队首次飞行后，仪式累计 200 刻，实际降雨时记录本队里程碑并产出 4 凝露。保留凝露给后续仪式。",
+            "没有产物时，打开本章「复苏仪开机检查」，逐项检查供燃料、头顶遮挡与输出空间。"
+          ]
+        },
+        {
+          "key": "first_snow",
+          "position": [2, -1],
+          "title": "霜雪千年",
+          "icon": "skycore:frost_core",
+          "deps": [
+            "first_rain"
+          ],
+          "milestone": "first_snow",
+          "description": [
+            "恢复降雨后，在石质工作台制凝霜核心，投入露天世界复苏仪。",
+            "仪式把机器所在区块东侧相邻区块改为雪原，降雨时在该寒区降雪；温暖区仍降雨。",
+            "另产8雪块与2冰。先在东侧寒区铺设平台，避免物品掉入虚空。"
+          ]
+        },
+        {
+          "key": "first_thunder",
+          "position": [2, 1],
+          "title": "过·载",
+          "icon": "skycore:storm_core",
+          "deps": [
+            "first_rain"
+          ],
+          "milestone": "first_thunder",
+          "description": [
+            "用避雷针、火之精华、充能晶体与云核合成雷暴核心，投入露天世界复苏仪。",
+            "机器南侧两格留出空地与地面，成功产生一次安全受控闪电，恢复本队雷暴并产8红石、4铜锭。",
+            "本队下界此时开放，使用 /skycore world nether 进入，/skycore world home 返回。"
+          ]
+        },
+        {
+          "key": "first_moss",
+          "position": [4, 0],
+          "title": "原初的生命",
+          "icon": "skycore:moss_culture",
+          "deps": [
+            "first_snow",
+            "first_thunder"
+          ],
+          "milestone": "first_moss",
+          "items": [
+            [
+              "minecraft:moss_block",
+              8
+            ]
+          ],
+          "description": [
+            "本队完成凝霜与雷暴后，把矿质土、凝露和土/水精华在石质工作台制成苔藓培养物。",
+            "投入露天世界复苏仪，南侧两格的坚实地面变成真实苔藓，并产8苔藓和4骨粉。",
+            "苔藓用于初始锇矿物、冶金灌注机与培养基。先让任务检测到 8 份苔藓块，再留一块用骨粉扩繁。"
+          ]
+        },
+        {
+          "key": "world_restorer_guide",
+          "title": "复苏仪开机检查",
+          "icon": "skycore:world_restorer",
+          "position": [0, 2],
+          "deps": ["first_flight"],
+          "optional": true,
+          "checkmark": true,
+          "description": [
+            "在本队天空岛露天放置世界复苏仪。预先铺好机器南侧两格的地面，并给闪电、苔藓和生物预留两格高的空气。",
+            "原初燃料给石质工作台加热。给复苏仪用的世界燃料可先用首章「借光为世界续燃」里的工作台配方制作。",
+            "漏斗从顶部送仪式核心，侧面送世界燃料，底部收产物。手持材料右键可投入 1 份，空手右键取产物。",
+            "用 /skycore world status 检查本队共用燃料池。每份燃料供养 1200 在线刻。停工时检查本队前置、燃料、露天、南侧空间与输出是否放得下。",
+            "持续供养的雨或雷暴持续 1200 刻，随后转晴 34800 刻。可在晴窗继续露天精炼粗制燃料。逆熵机的庇护需要单独投料。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "04_wetware",
+      "title": "湿件",
+      "subtitle": "科技与生命的碰撞",
+      "icon": "mekanism:metallurgic_infuser",
+      "quests": [
+        {
+          "key": "electric_industry",
+          "title": "电力机器",
+          "icon": "mekanism:metallurgic_infuser",
+          "deps": [
+            "first_moss"
+          ],
+          "items": [
+            [
+              "mekanism:metallurgic_infuser",
+              1
+            ],
+            [
+              "mekanism:ingot_osmium",
+              16
+            ],
+            [
+              "mekanism:alloy_infused",
+              16
+            ],
+            [
+              "mekanism:basic_control_circuit",
+              8
+            ]
+          ],
+          "description": [
+            "先扩繁苔藓，再在 JEI 查粗锇的空岛配方，烧炼成锇锭。准备魔法宝石和 Create 精密构件制作冶金灌注机。",
+            "给冶金灌注机供电，用红石作灌注材料加工铁锭和锇锭，获得注入合金与基础控制电路。基础控制电路也用于 AE 合成单元。",
+            "保留一些注入合金用于培养基和种子。用粉碎机加工植物材料制备 Mek 生物燃料。"
+          ]
+        },
+        {
+          "key": "first_ecosystem",
+          "title": "生命大爆发",
+          "icon": "skycore:life_medium",
+          "deps": [
+            "electric_industry"
+          ],
+          "milestone": "first_ecosystem",
+          "description": [
+            "用苔藓、Mek生物燃料、注入合金和源质宝石在石质工作台制造培养基。",
+            "投入露天世界复苏仪，南侧保留两格高空气与安全地面，创造牛、鸡、羊各两只。",
+            "另产8小麦种子与2甘蔗。围栏、农田与繁殖可建立持续食物供应。",
+            "培养基还能用于繁荣碎片、下界精华、海带与Occultism种子的启动配方，JEI查看。"
+          ]
+        },
+        {
+          "key": "resource_crops",
+          "position": [4, -1],
+          "title": "矿石作物",
+          "icon": "mysticalagriculture:inferium_seeds",
+          "deps": [
+            "first_ecosystem"
+          ],
+          "items": [
+            [
+              "mysticalagriculture:inferium_seeds",
+              1
+            ],
+            [
+              "mysticalagriculture:iron_seeds",
+              1
+            ]
+          ],
+          "description": [
+            "用已经生产的资源样本与生命材料制造矿物种子。",
+            "作物负责提高产量，资源的首次取得仍来自此前生产线。",
+            "初始下界精华种子需要电力工业的注入合金。",
+            "本队生态恢复后，石质工作台用紫晶、苔藓、红石、培养基启动繁荣碎片与下界精华；原初燃料为热源。"
+          ]
+        },
+        {
+          "key": "magical_growth",
+          "position": [4, 1],
+          "title": "生长的魔力",
+          "icon": "ars_nouveau:sourceberry_bush",
+          "deps": [
+            "first_ecosystem"
+          ],
+          "items": [
+            [
+              "ars_nouveau:sourceberry_bush",
+              8
+            ],
+            [
+              "ars_nouveau:agronomic_sourcelink",
+              1
+            ]
+          ],
+          "description": [
+            "蓝色至高木树苗、生物燃料、源质宝石和苔藓可合成每组 2 丛魔源浆果。先备齐任务所需的 8 丛，再种植。",
+            "在农田或浆果旁放置农业魔源通道，并准备魔源罐储存魔源。世界断供导致自然生长暂停时，为复苏仪补充世界燃料。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "05_wisdom",
+      "title": "智慧",
+      "subtitle": "在天空下，在生命中",
+      "icon": "occultism:dictionary_of_spirits",
+      "quests": [
+        {
+          "key": "otherworld",
+          "title": "来自异界",
+          "icon": "occultism:dictionary_of_spirits",
+          "deps": [
+            "resource_crops",
+            "magical_growth"
+          ],
+          "items": [
+            [
+              "occultism:dictionary_of_spirits",
+              1
+            ],
+            [
+              "occultism:golden_sacrificial_bowl",
+              1
+            ]
+          ],
+          "description": [
+            "准备灵魂辞典和金质祭碗。金质祭碗需要 Mek 精英控制电路，可先用 JEI 倒查电路需要的灌注材料。",
+            "用培养基、苔藓、小麦种子与源质宝石合成 Occultism 的起步种子。按灵魂辞典完成原生仪式，取得下一任务所需的灵魂协调宝石。"
+          ]
+        },
+        {
+          "key": "cognitive_substrate",
+          "title": "交换灵魂",
+          "icon": "skycore:cognition_core",
+          "deps": [
+            "otherworld"
+          ],
+          "milestone": "cognitive_substrate",
+          "description": [
+            "完成生态仪式后，结合Occultism灵魂协调宝石与金质祭碗、Mek精英电路、AE工程处理器和培养基，制作认知核心。",
+            "把认知核心投入露天世界复苏仪，真实产出认知基底后记录本队里程碑。",
+            "本队末地开放：/skycore world end。持有或获赠基底不能代替本队仪式。"
+          ]
+        },
+        {
+          "key": "first_villager",
+          "title": "人造人",
+          "icon": "skycore:villager_embryo",
+          "deps": [
+            "cognitive_substrate"
+          ],
+          "milestone": "first_villager",
+          "description": [
+            "用认知基底与培养基等材料合成人造村民胚胎，投入露天世界复苏仪。",
+            "南侧留出安全地面与两格高空气，创造一名带本队归属的真实村民，并产4绿宝石。",
+            "每次仪式创造一名村民。后传的「六种职业，一座集市」提供六位村民的职业站、交易预算和备货方法。"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "06_civilization",
+      "title": "后传",
+      "subtitle": "文明的历程",
+      "icon": "minecraft:written_book",
+      "quests": [
+        {
+          "key": "trade_farmer",
+          "position": [3, -5],
+          "title": "文明的餐桌",
+          "icon": "minecraft:golden_carrot",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_farmer",
+          "description": [
+            "与本队创造的农民完成金胡萝卜交易。",
+            "凭证来自真实交易；其他来源的同名物品不会建立文明记录。",
+            "放置堆肥桶并等待村民认领职业；对应文明交易单次需3绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "trade_librarian",
+          "position": [3, -3],
+          "title": "文明的文字",
+          "icon": "minecraft:name_tag",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_librarian",
+          "description": [
+            "与本队创造的图书管理员完成命名牌交易。",
+            "建立知识与命名的传统。",
+            "放置讲台并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "trade_cleric",
+          "position": [3, -1],
+          "title": "文明的记忆",
+          "icon": "minecraft:experience_bottle",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_cleric",
+          "description": [
+            "与本队创造的牧师完成附魔之瓶交易。",
+            "让积累的经验进入文明档案。",
+            "放置酿造台并等待村民认领职业；对应文明交易单次需8绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "trade_armorer",
+          "position": [3, 1],
+          "title": "文明的守护",
+          "icon": "minecraft:diamond_chestplate",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_armorer",
+          "description": [
+            "与本队创造的盔甲匠完成钻石胸甲交易。",
+            "放置高炉并等待村民认领职业；对应文明交易单次需24绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "trade_toolsmith",
+          "position": [3, 3],
+          "title": "文明的工具",
+          "icon": "minecraft:diamond_pickaxe",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_toolsmith",
+          "description": [
+            "与本队创造的工具匠完成钻石镐交易。",
+            "放置锻造台并等待村民认领职业；对应文明交易单次需16绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "trade_weaponsmith",
+          "position": [3, 5],
+          "title": "文明的边界",
+          "icon": "minecraft:diamond_sword",
+          "deps": [
+            "first_villager"
+          ],
+          "milestone": "trade_weaponsmith",
+          "description": [
+            "与本队创造的武器匠完成钻石剑交易。",
+            "放置砂轮并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ]
+        },
+        {
+          "key": "sky_civilization",
+          "position": [6, 0],
+          "title": "收录文明：天空",
+          "icon": "skycore:civilization_codex",
+          "deps": [
+            "trade_farmer",
+            "trade_librarian",
+            "trade_cleric",
+            "trade_armorer",
+            "trade_toolsmith",
+            "trade_weaponsmith"
+          ],
+          "milestone": "sky_civilization",
+          "description": [
+            "先完成本队创造的六种职业村民的真实交易，再用六种贸易商品与书合成文明档案。",
+            "把文明档案投入本队露天世界复苏仪，成功归档后完成主线；只取得商品不会补发贸易记录。",
+            "继续供养世界；断供和离线不会清除文明记录。"
+          ]
+        },
+        {
+          "key": "civilization_market_guide",
+          "title": "六种职业，一座集市",
+          "icon": "minecraft:emerald",
+          "position": [0, 0],
+          "deps": ["first_villager"],
+          "optional": true,
+          "checkmark": true,
+          "description": [
+            "用本队复苏仪分六次创造村民。逐个隔开并在能接触的位置摆放职业站。交易后职业会锁定，先核对职业再交易。",
+            "堆肥桶 → 农民 → 金胡萝卜（3）；讲台 → 图书管理员 → 命名牌（12）；酿造台 → 牧师 → 附魔之瓶（8）。",
+            "高炉 → 盔甲匠 → 钻石胸甲（24）；锻造台 → 工具匠 → 钻石镐（16）；砂轮 → 武器匠 → 钻石剑（12）。",
+            "任务指定的六笔交易合计 75 绿宝石。六次创造共给 24，余下 51 可在石质工作台用源质宝石、黄金、苔藓和钻石补齐。",
+            "取出每笔交易的结果并留一份给文明档案，再准备一本书。文明档案合成后，把它投入本队复苏仪完成归档。"
+          ]
+        }
+      ]
+    }
+  ]
+}
