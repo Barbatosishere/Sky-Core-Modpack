@@ -13,7 +13,7 @@ Sky Core 固定为 `0.2.1`。[Sky Core 下载](https://github.com/Barbatosishere
 
 AnvilCraft 固定为 `1.6.0-rc.1`。[CurseForge 文件 9556690](https://www.curseforge.com/minecraft/mc-mods/anvilcraft/files/9556690)
 
-`compactmekanismmachinesplus-0.4.0.jar` 的上游下载地址尚未确认，可从原实例复用。其 SHA-256 为 `6868b6dcdc25089207867bf905e7ef509cdd5c8cf3cd7bcd65db681e9db6325b`。
+Compact Mekanism Machines Plus 固定为 `0.4.0`。[CurseForge 文件 7005423](https://www.curseforge.com/minecraft/mc-mods/compact-mekanism-machines-plus/files/7005423)
 
 ## 维护任务
 
