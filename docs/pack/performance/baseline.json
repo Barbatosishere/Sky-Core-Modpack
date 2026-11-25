@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-11-25",
+  "source_commit": "03465a349b1e631b91945b01e17e18e7db6b1fcd",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "prism": "11.1.1",
+  "java": "Microsoft OpenJDK 21.0.7+6-LTS",
+  "java_home_under_appdata": "PrismLauncher/java/java-runtime-delta",
+  "java_files": {
+    "bin/java.exe": "0afb1170b83c156dfdb7f54bb34c9b058064175c329a5d80b782bcc9dbaa2164",
+    "bin/javaw.exe": "1ba6a4fb32a6a3d5c925fe837ae6717e2f75743a71e013e668e6dadb909245ba",
+    "lib/modules": "4e710cf94415c69c94462f82ba31d80aa17150481d5cdb9ddd6eefd36504496a"
+  },
+  "host": {
+    "os_build": "10.0.26200.0",
+    "cpu": "Intel Core i5-13400",
+    "logical_processors_visible": 16
+  },
+  "core": {
+    "file": "skycore-0.2.1-neoforge-1.21.1.jar",
+    "sha256": "9c982b2dc5a0184e1efddff9bc558c49c14fc5fcd72ae21432b6334ba3ff793a"
+  },
+  "mods_manifest": "six-chapter-release-preflight-20261124/mods-by-side.csv",
+  "payload_manifest": "six-chapter-release-preflight-20261124/pack-payload.sha256",
+  "pack_zip": "six-chapter-step4-20261124/review1/pack-03465a3-en-us.zip",
+  "client_game": "minecraft",
+  "archive_runs": [
+    "six-chapter-step4-20261124/review2",
+    "six-chapter-step4-20261124/migration-retest/run-2"
+  ],
+  "world_index": "six-chapter-step4-20261124/review2/world-index.json",
+  "world": "six-chapter-step4-20261124/review2/runtime/worlds/final-new",
+  "world_excludes": ["session.lock"],
+  "counts": {"client_jars": 286, "server_jars": 265, "payload_files": 726, "world_files": 1549, "archive_server_runtime_deltas": 24},
+  "prism_window": [1280, 800],
+  "client_jvm": ["-Xms256m", "-Xmx5888m"],
+  "server_jvm": ["-Xms2G", "-Xmx5G"],
+  "gc_jvm_arg": "-Xlog:gc*,safepoint:file=gc.log:uptimemillis,level,tags",
+  "warmup_seconds": 120,
+  "sample_seconds": 300,
+  "files": {
+    "mmc-pack.json": "b2334f3665a2448481a4740209416a05c490c05b670b90c9d272b99c8d7186d4",
+    "minecraft/options.txt": "ac44ee60cd5fb81d98d1b2ca1ea715b2006d12bcf66dd39bd3e048ce52951975",
+    "minecraft/resourcepacks/JDTE-Legacy-Textures.zip": "4a0c2d68c8eb403b5eb5d3030ae3b6d7719df8696dbb30a0fe0f6ed20a68b2fe",
+    "minecraft/resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip": "3eb7603e00fbb0cbdba2e4f317cbd8e81ebb3e0d2dd7e304a63d34db3a2534fc",
+    "six-chapter-release-preflight-20261124/mods-by-side.csv": "7369f26ba3465e0772e65e60d22251c841a4679c9b22ad999436e5207b0c0334",
+    "six-chapter-release-preflight-20261124/pack-payload.sha256": "cb4d750aa0edaccba9e850a5689051f64990e9cc09f55e926680bcf09d7196c2",
+    "six-chapter-step4-20261124/review1/pack-03465a3-en-us.zip": "7b9437a3d8cf258d519279ae4fa9d52bec516856ce5a0cfd53af975d9707a416",
+    "six-chapter-step4-20261124/review2/world-index.json": "2a20dea83d178399fa1c5a613b72a7feb613b9a55e1ebb83578c83eaf61a24f3",
+    "six-chapter-step4-20261124/review2/deployment.json": "f84d27ac25168cf647df4decb9cce3a475b7557a313d22678fbfb88b7c400130",
+    "six-chapter-step4-20261124/migration-retest/run-2/deployment.json": "19e4f1fbcc42dc29bd88ee55e5770ad237594b8a9213c50fca58f9dede999362",
+    "six-chapter-step4-20261124/review2/runtime/server/libraries/net/neoforged/neoforge/21.1.265/win_args.txt": "94020ff65c46672da1a6bdeccb68a4b2e2459652efb32da59ccc0959425080bf",
+    "six-chapter-step4-20261124/review2/runtime/server/libraries/net/neoforged/neoforge/21.1.265/neoforge-21.1.265-server.jar": "1e2d1236b58e4a975382a365fc6b91e2f2583a18fb3c4119700e17724b5f6331"
+  }
+}
