@@ -701,7 +701,9 @@
       "name": "Compact Mekanism Machines Plus",
       "side": "both",
       "source": {
-        "provider": "manual"
+        "provider": "curseforge",
+        "file-id": 7005423,
+        "project-id": 1329766
       },
       "sha256": "6868b6dcdc25089207867bf905e7ef509cdd5c8cf3cd7bcd65db681e9db6325b"
     },
