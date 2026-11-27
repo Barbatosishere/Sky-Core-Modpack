@@ -15,3 +15,31 @@ __pycache__/
 /minecraft/servers.dat*
 /minecraft/usercache.json
 /minecraft/usernamecache.json
+
+# Local QA / release-preflight work directories (large runtime artifacts)
+/perf-qa-*/
+/six-chapter-*/
+
+# Game runtime output: caches, extracted packs, per-world/client state
+/minecraft/.mixin.out/
+/minecraft/dynamic-resource-pack-cache/
+/minecraft/local/
+/minecraft/tlm_custom_pack/
+/minecraft/config/spark/
+/minecraft/config/jei/world/
+/minecraft/config/ars_nouveau/search_index/
+/minecraft/config/skyblockbuilder/data/
+
+# Personal / session data (may contain chat keys or API endpoints)
+/minecraft/command_history.txt
+/minecraft/TrashSlotSaveState.json
+/minecraft/patchouli_data.json
+/minecraft/observable_announce
+/minecraft/config/NoChatReports/
+/minecraft/config/touhou_little_maid/
+/minecraft/config/brandon3055/contributors.json*
+/minecraft/config/useless_mod-update-check.properties
+
+# KubeJS local dev settings (web_server.json holds an auth token)
+/minecraft/kubejs/config/web_server.json
+/minecraft/kubejs/config/probe-settings.json
