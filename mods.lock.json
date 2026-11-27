@@ -2764,14 +2764,14 @@
       "sha256": "8e05c70558bd6152353488bd7b642b19393c3d5a13dc8ec4a4f839d73d746cde"
     },
     {
-      "file": "skycore-0.2.1-neoforge-1.21.1.jar",
+      "file": "skycore-0.2.2-neoforge-1.21.1.jar",
       "name": "Sky Core",
       "side": "both",
       "source": {
         "provider": "github",
-        "url": "https://github.com/Barbatosishere/sky-core/releases/download/v0.2.1/skycore-0.2.1-neoforge-1.21.1.jar"
+        "url": "https://github.com/Barbatosishere/sky-core/releases/download/v0.2.2/skycore-0.2.2-neoforge-1.21.1.jar"
       },
-      "sha256": "5d0f32ffa21991797d8b60c504432dc9f547f4d0ff599ac678da8f73d9a1e2a5"
+      "sha256": "1d676d20ba6f427914603ce307a9caeaa0019d656ca9a36a29d1998afa645862"
     },
     {
       "file": "SkyGUIs-21.1.10.jar",

@@ -6,12 +6,14 @@
     {
       "key": "01_sky_and_tree",
       "title": "天空与树",
+      "title_en": "Sky and Tree",
       "subtitle": "天空中的浮岛与生命的故事",
       "icon": "minecraft:oak_sapling",
       "quests": [
         {
           "key": "begin",
           "title": "一块岩石，一个世界",
+          "title_en": "One Rock, One World",
           "icon": "minecraft:andesite",
           "description": [
             "输入 /skycore world enter，首次进入本队独立天空岛；同队共用，最多64队。已有世界和原进度保留，不自动迁移。",
@@ -20,11 +22,19 @@
             "任务记录旅程，气候、生态和维度权限由核心确认；/skycore world home返回本队岛。",
             "自然熵增默认关闭。管理员启用前需完成QA与各队庇护配置；未受庇护区会伤害玩家并摧毁生态。"
           ],
+          "description_en": [
+            "Run /skycore world enter to reach your team's own sky island for the first time. Each team shares one island, with up to 64 teams. Existing worlds and earlier progress are kept and are not migrated automatically.",
+            "A new team island comes with a stone platform, your team's Rock Core and a one-time starter shelter. Right-click the Rock Core with an empty main hand to get a batch of Stone Fragments and Mineral Residue every second.",
+            "A team that has already claimed a starter shelter will not get another. The original machine stays where it is; use the recovery recipe to build another one on the sky island.",
+            "Quests record your journey; climate, ecology and dimension access are confirmed by Sky Core. Use /skycore world home to return to your team's island.",
+            "Natural entropy is off by default. Before an admin enables it, QA and each team's shelter setup must be completed; unsheltered areas damage players and destroy the ecosystem."
+          ],
           "checkmark": true
         },
         {
           "key": "world_fuel",
           "title": "石质工作台与首批矿物",
+          "title_en": "The Stone Workbench and First Minerals",
           "icon": "minecraft:coal",
           "deps": [
             "begin"
@@ -34,11 +44,17 @@
             "在背包中用四份残渣合成原初燃料，用四份碎石按 2×2 合成石质工作台。由本队成员放置工作台。",
             "四个输入槽各放 1 份碎石，热源槽放 1 份原初燃料。处理 200 刻后获得石英与红石各 1 份。",
             "本队完成首批矿物处理后记录此任务。原初燃料继续用于工作台加热，真正的世界燃料配方见「借光为世界续燃」。"
+          ],
+          "description_en": [
+            "In your inventory, craft Primordial Fuel from four Mineral Residue, and a Stone Workbench from four Stone Fragments in a 2×2 grid. A member of your team must place the workbench.",
+            "Put 1 Stone Fragment in each of the four input slots and 1 Primordial Fuel in the heat slot. After 200 ticks of processing you get 1 quartz and 1 redstone.",
+            "This quest is recorded once your team completes its first mineral batch. Primordial Fuel stays in use as workbench heat; the real World Fuel recipe is in \"Borrow the Light to Fuel the World\"."
           ]
         },
         {
           "key": "rocks_and_soil",
           "title": "岩层与土壤",
+          "title_en": "Stone and Soil",
           "icon": "minecraft:granite",
           "deps": [
             "world_fuel"
@@ -65,11 +81,17 @@
             "碎石可在背包中制成圆石。先用圆石和石英做闪长岩，再用原版配方制备花岗岩和安山岩。",
             "用石英、红石和原初燃料合成凝露，再用碎石、残渣和凝露制成矿质土。",
             "把一部分矿质土转为普通泥土，另留两份给首树。当前物品目标开启后，把所需岩石和泥土放进本队成员的背包即可检测，提交不会消耗物品。"
+          ],
+          "description_en": [
+            "Stone Fragments can be crafted into Cobblestone in your inventory. First make Diorite from Cobblestone and quartz, then make Granite and Andesite with the vanilla recipes.",
+            "Craft Condensate from quartz, redstone and Primordial Fuel, then make Mineral Soil from Stone Fragments, Mineral Residue and Condensate.",
+            "Turn some Mineral Soil into regular Dirt, and keep two for the first tree. Once these item tasks are active, keeping the required stone and Dirt in a team member's inventory is enough for detection; submission does not consume items."
           ]
         },
         {
           "key": "quartz",
           "title": "岩石的结晶",
+          "title_en": "Crystals of Stone",
           "icon": "minecraft:quartz",
           "deps": [
             "rocks_and_soil"
@@ -83,11 +105,16 @@
           "description": [
             "用石质工作台重复首批矿物配方。每批同时产出 1 石英和 1 红石。",
             "岩层与土壤完成后，背包中准备 8 份石英。红石一起留着，下一项会检测。"
+          ],
+          "description_en": [
+            "Repeat the first mineral recipe in the Stone Workbench. Each batch yields 1 quartz and 1 redstone at once.",
+            "After \"Stone and Soil\" is complete, have 8 quartz in your inventory. Keep the redstone too; the next quest checks for it."
           ]
         },
         {
           "key": "redstone",
           "title": "辐光照耀",
+          "title_en": "Radiant Glow",
           "icon": "minecraft:redstone",
           "deps": [
             "quartz"
@@ -100,11 +127,15 @@
           ],
           "description": [
             "「岩石的结晶」完成后，背包中准备 8 份红石。首树还要用红石和石英制作凝露与生命胚种。"
+          ],
+          "description_en": [
+            "Once \"Crystals of Stone\" is complete, have 8 redstone in your inventory. The first tree also needs redstone and quartz to make Condensate and the Life Embryo."
           ]
         },
         {
           "key": "first_tree",
           "title": "生命萌芽",
+          "title_en": "Life Takes Root",
           "icon": "minecraft:oak_sapling",
           "deps": [
             "redstone"
@@ -114,12 +145,19 @@
             "在工作台投入矿质土、凝露、石英、红石各一份和一份原初燃料，处理 20 秒制成生命胚种。",
             "放置另一份矿质土，主手胚种、副手凝露右键播种。上方留出居中的 3×5×3 空间，保持本队在线并等待 60 秒。",
             "树长成后由核心记入本队进度。若任务仍锁定，先检查前面的岩石、石英和红石物品目标。",
-            "用木材和凝露在石质工作台加工营养果实。保留树苗续种，用剪刀留一些树叶，下一章可加工为线和纸。"
+            "用橡木原木和凝露在石质工作台加工营养果实。保留树苗续种，用剪刀留一些树叶，下一章可加工为线和纸。"
+          ],
+          "description_en": [
+            "In the workbench, put in one each of Mineral Soil, Condensate, quartz and redstone plus one Primordial Fuel, and process for 20 seconds to make a Life Embryo.",
+            "Place another Mineral Soil, then right-click it with the Life Embryo in your main hand and Condensate in your off hand to plant. Leave a centered 3×5×3 space clear above, keep your team online and wait 60 seconds.",
+            "Once the tree has grown, Sky Core records it in your team's progress. If the quest is still locked, first check the earlier stone, quartz and redstone item tasks.",
+            "Process Oak Logs and Condensate in the Stone Workbench into Apples. Keep Saplings to replant, and use Shears to keep some Leaves; in the next chapter they can be processed into String and Paper."
           ]
         },
         {
           "key": "recovery",
           "title": "让世界重新呼吸",
+          "title_en": "Let the World Breathe Again",
           "icon": "minecraft:campfire",
           "deps": [
             "world_fuel"
@@ -132,11 +170,19 @@
             "逆熵机正常采掘、爆炸和活塞不能移除。若被管理员强制移除，在背包按“碎石、原初燃料／残渣、碎石”2×2重建；原初燃料由4残渣制成。无需木、水、电或生命。",
             "世界复苏仪另有独立供养：在线断供10分钟转晴并减缓自然作物生长，30分钟停止自然生长与繁殖，60分钟停止村民补货。恢复燃料后解除；建筑、已有生命和永久里程碑保留。",
             "全队离线时，供养计时与原生态衰退计时暂停，覆盖保留；机器区块卸载不替代全队离线。"
+          ],
+          "description_en": [
+            "With no fuel, an anti-entropy field still protects its own 16×16 chunk at full height; keep existing buildings and life inside the protected area. Once fed World Fuel, by default it covers a 3×3 chunk area centered on the machine's chunk.",
+            "Running out of fuel only shrinks this machine's extended area; protection areas combine, and other machines' coverage stays in effect. Force-removing a machine revokes only that machine's protection.",
+            "An anti-entropy field cannot be removed by normal mining, explosions or pistons. If an admin force-removes it, rebuild it in your inventory with a 2×2 pattern of \"Stone Fragment, Primordial Fuel / Mineral Residue, Stone Fragment\"; Primordial Fuel is made from 4 Mineral Residue. No wood, water, power or life needed.",
+            "The World Restorer has its own separate fuel supply: after 10 minutes unfunded while online, the weather clears and natural crop growth slows; after 30 minutes, natural growth and breeding stop; after 60 minutes, villagers stop restocking. Restoring fuel lifts these effects; buildings, existing life and permanent milestones are kept.",
+            "While your whole team is offline, the fuel timer and the native ecosystem decay timer pause, and coverage is kept; an unloaded machine chunk does not count as the whole team being offline."
           ]
         },
         {
           "key": "entropy_shelter_guide",
           "title": "守住这一方庇护",
+          "title_en": "Hold Your Shelter",
           "icon": "minecraft:lodestone",
           "deps": [
             "begin"
@@ -150,11 +196,20 @@
             "未庇护区动植物即死，玩家先预警5秒，再每秒受1点生命伤害；离开停止，重新进入重新预警。预警结束后也有熵增爆炸伤害。",
             "自然与机械熵增共用各维度默认1200 tick一次爆炸机会（正常20 TPS时60秒），强度4；具体以服务器配置为准。",
             "机械熵增机默认关闭，仅本队成员空手潜行右键切换，默认影响所在区块；全队离线暂停机械熵增执行。抗熵石耐熵增爆炸但不提供区域庇护。"
+          ],
+          "description_en": [
+            "Your team's first /skycore world enter automatically sets up a starter shelter once; teams that already have a starter shelter use the recovery recipe. Admins can also use /skycore shelter initialize <player> <dimension> <x> <y> <z>; each team gets only one free initialization.",
+            "With no fuel, protection covers its own chunk at full height; with fuel, it expands by default to a 3×3 chunk area centered on the machine's chunk. F3+G shows chunk borders; use /skycore shelter status to check your team's status.",
+            "Anti-entropy takes priority over natural and mechanical entropy, and protection areas combine. Natural entropy is not enabled in any dimension by default; admins explicitly enable it in the starting dimension only after QA and every team's initialization are complete.",
+            "In unsheltered areas, animals and plants die instantly; players first get a 5-second warning, then take 1 damage per second. Leaving stops it; re-entering restarts the warning. After the warning ends, entropy explosions can also deal damage.",
+            "Natural and mechanical entropy share one explosion chance per dimension, every 1200 ticks by default (60 seconds at a normal 20 TPS), with power 4; actual values depend on the server config.",
+            "The Mechanical Entropy Field is off by default; only team members can toggle it by sneak-right-clicking with an empty hand. By default it affects its own chunk; mechanical entropy pauses while the whole team is offline. Anti-Entropy Stone resists entropy explosions but does not provide area shelter."
           ]
         },
         {
           "key": "entropy_world_fuel_produced",
           "title": "借光为世界续燃",
+          "title_en": "Borrow the Light to Fuel the World",
           "icon": "minecraft:blaze_powder",
           "deps": [
             "world_fuel"
@@ -165,18 +220,31 @@
             "这项任务记录本队实际制造世界燃料。可以在石质工作台完成双产物配方，也可以用本队归属的粗制燃料完成露天精炼。",
             "输入：残渣×4、碎石×4、石英×1、红石×1；热源原初燃料×1。处理200 tick，同时得到世界燃料×1、抗熵石×1。",
             "两种输出必须都放得下。一侧堵塞时整批暂停，不扣原料或热源、不发生产证据；腾出两个输出槽后继续。",
-            "另一条路线（需要 Sky Core 0.1.4）：收集器每60秒产1份世界活性，漏斗导出后用9份合成嬗变粉末。投掷器将粉末抛到露天环境，累计夜间3分10秒成为活性嬗变剂。",
+            "另一条路线：收集器每60秒产1份世界活性，漏斗导出后用9份合成嬗变粉末。投掷器将粉末抛到露天环境，连续夜间3分10秒成为活性嬗变剂。",
             "手持熔炉右键本队机械逆熵力场，消耗1熔炉获得世界燃料合成炉，力场保留。合成炉需露天：顶部只进世界活性，侧面只进嬗变剂，底部输出粗制燃料、抗熵石和残渣，各1份。任一输出堵塞整批停机。",
-            "残渣仅在露天流动水中洗涤，每个累计30刻（1.5秒）变成1粉末，水流不消耗，水源不生效；整堆依次处理。动力搅拌机也可用1残渣＋100mB水制1粉末，无需加热，原水桶洗涤配方移除。",
-            "粗制燃料需要累计 4800 个有效晴昼刻。进度按反向阳光探测器输出为 0 的条件累积，无需放置探测器。遇到雨、雷暴、夜晚或遮挡时等待下一段有效时段。每份成品有 5% 概率额外产出残渣。",
-            "加工材料不会因普通掉落物时限消失；装进容器、区块卸载及错过时段时暂停，进度随材料保存。可用探测器和红石锁住漏斗、控制投掷器，分类收集成品并让未完成原料回流。",
-            "产线材料免疫火、岩浆和爆炸；落入虚空时返回抛出位置并悬停，物品数量和加工进度保留。",
+            "残渣仅在露天流动水中洗涤，每个需连续加工30刻（1.5秒）。水流不消耗，水源不生效。动力搅拌机也可用1残渣＋100mB水制1粉末，无需加热。",
+            "粗制燃料需连续满足 4800 刻的晴昼与露天光照条件。遇到雨、雷暴、夜晚或遮挡时，进度清零。每份成品有 5% 概率额外产出残渣。",
+            "加工材料照常按原版掉落物规则消失，通常为5分钟。拾取后重新抛出时，加工从零开始。转化产物获得新的掉落物寿命。可用探测器和红石控制投掷时机。",
+            "产线材料免疫火、岩浆和爆炸。落入虚空时返回抛出位置并悬停，加工进度清零。",
             "原初燃料继续作为加工热源。持有或获赠世界燃料不会完成本队生产任务。新核心不可用时保留任务状态，等待后续同步。"
+          ],
+          "description_en": [
+            "This quest records your team actually making World Fuel. You can complete the dual-output recipe in the Stone Workbench, or finish open-sky refining with team-owned Crude World Fuel.",
+            "Inputs: Mineral Residue ×4, Stone Fragment ×4, quartz ×1, redstone ×1; heat source: Primordial Fuel ×1. Processing takes 200 ticks and yields World Fuel ×1 and Anti-Entropy Stone ×1 at the same time.",
+            "Both outputs must fit. If either side is blocked, the whole batch pauses without consuming inputs or heat and without granting a production record; it resumes once both output slots are cleared.",
+            "Another route: the collector produces 1 World Activity every 60 seconds; export it with a Hopper and craft 9 into Transmutation Powder. Use a Dropper to throw the powder into the open sky; after 3 minutes 10 seconds of continuous night it becomes Active Transmutation Agent.",
+            "Right-click your team's Mechanical Anti-Entropy Field holding a Furnace to consume 1 Furnace and get a World Fuel Synthesizer; the field stays. The synthesizer needs open sky: the top accepts only World Activity, the sides only transmutation agent, and the bottom outputs Crude World Fuel, Anti-Entropy Stone and Transmutation Residue, 1 each. If any output is blocked, the whole batch stops.",
+            "Transmutation Residue is washed only in flowing water under open sky; each one needs 30 ticks (1.5 seconds) of continuous processing. Flowing water is not consumed; water source blocks do not work. A Mechanical Mixer can also make 1 powder from 1 Transmutation Residue + 100mB water, no heating needed.",
+            "Crude World Fuel needs 4800 continuous ticks of clear daytime and open-sky light. Rain, a thunderstorm, night or any cover resets progress to zero. Each finished item has a 5% chance to yield an extra Transmutation Residue.",
+            "Processing materials despawn under vanilla dropped-item rules, usually after 5 minutes. If picked up and thrown again, processing restarts from zero. Converted products get a fresh item lifetime. Use detectors and redstone to time the throws.",
+            "Production line materials are immune to fire, lava and explosions. If they fall into the void, they return to where they were thrown and hover there, and processing progress resets to zero.",
+            "Primordial Fuel stays in use as a processing heat source. Holding or being given World Fuel does not complete your team's production quest. If the new core is unavailable, the quest state is kept until a later sync."
           ]
         },
         {
           "key": "entropy_world_fuel_supplied",
           "title": "让庇护越过边界",
+          "title_en": "Beyond the Shelter's Edge",
           "icon": "minecraft:beacon",
           "deps": [
             "world_fuel"
@@ -189,6 +257,13 @@
             "只按本队至少1人在线的服务端tick消耗，多人不加倍；全队离线暂停并保留覆盖。卸载机器区块仍按在线时间计时，重启不补算停服时间。",
             "供养与生产证据独立：合法收到的世界燃料也可投料。本任务不要求先完成生产支线，不检查背包或旧代理任务。",
             "其他队不能向本队机器投料；燃料耗尽仅收缩本机扩展区，保护并集和所在区块基础保护保留。"
+          ],
+          "description_en": [
+            "Each time a team member right-clicks your team's anti-entropy field holding World Fuel, it actually accepts 1; once the item is deducted and fuel time is added, your team's permanent fuel record is logged.",
+            "By default each one lasts 1200 effective server ticks, with a storage cap of 76800 ticks; if capacity is insufficient, it is refused and no item is deducted. Once fueled, coverage expands by default to a 3×3 chunk area centered on the machine's chunk.",
+            "Fuel is consumed only for server ticks with at least 1 team member online, and more players online do not double it; while the whole team is offline it pauses and coverage is kept. An unloaded machine chunk still counts down by online time, and a restart does not make up for server downtime.",
+            "Fuel supply and production records are independent: legitimately obtained World Fuel can also be fed. This quest does not require the production side quest first, and does not check inventories or old proxy quests.",
+            "Other teams cannot feed fuel into your team's machines; running out of fuel only shrinks this machine's extended area, while the protection union and the base protection of the machine's own chunk remain."
           ]
         }
       ]
@@ -196,12 +271,14 @@
     {
       "key": "02_stargazing",
       "title": "仰望星空",
+      "title_en": "Stargazing",
       "subtitle": "再一次，仰望星空",
       "icon": "create:andesite_alloy",
       "quests": [
         {
           "key": "andesite_age",
           "title": "安山时代",
+          "title_en": "The Andesite Age",
           "icon": "create:andesite_alloy",
           "deps": [
             "first_tree"
@@ -224,11 +301,17 @@
             "在工作台用两份花岗岩、闪长岩或安山岩，搭配石英和红石，分别制成粗铁、粗铜或粗锌。先烧出第一批金属，再启动 Create 动力。",
             "两份安山岩加铁锭和石英，手工产 2 安山合金，动力搅拌产 4。为压制器准备转轴动力和工作台面。",
             "闪长岩、石英、红石和木炭每组可合成 4 下界岩。在工作台重复四组即可收齐任务所需的 16 份。"
+          ],
+          "description_en": [
+            "At a crafting table, combine two Granite, Diorite or Andesite with quartz and redstone to make Raw Iron, Raw Copper or Raw Zinc respectively. Smelt your first metals, then get Create rotational power running.",
+            "Two Andesite plus an Iron Ingot and quartz make 2 Andesite Alloy by hand, or 4 by mixing. Set up Shaft power and a Depot for the Mechanical Press.",
+            "Diorite, quartz, redstone and Charcoal craft into 4 Netherrack per set. Repeat four sets at the crafting table to collect the 16 the quest requires."
           ]
         },
         {
           "key": "mineral_processing",
           "title": "奇点中的矿石",
+          "title_en": "Ore from the Singularity",
           "icon": "create:crushing_wheel",
           "deps": [
             "andesite_age"
@@ -259,12 +342,18 @@
             "让三种岩石进入动力加工线，持续生产矿物。",
             "压制石英获得紫晶，压缩碳与晶体获得金刚石。",
             "矿物会不断被后续章节消耗，保留可扩展的输送和储存空间。"
+          ],
+          "description_en": [
+            "Feed the three rock types into a Create processing line to keep producing minerals.",
+            "Press quartz to get Amethyst Shards, and compact charcoal with quartz to get Diamonds.",
+            "Later chapters keep consuming minerals, so leave room to expand your transport and storage."
           ]
         },
         {
           "key": "ae_arrival",
           "position": [4, -1],
           "title": "天外陨星",
+          "title_en": "Meteor from Beyond",
           "icon": "ae2:certus_quartz_crystal",
           "deps": [
             "mineral_processing"
@@ -292,12 +381,19 @@
             "把一部分普通赛特斯放进磨粉机，再烧炼赛特斯粉制硅。额外留 16 份普通赛特斯给任务目标。",
             "四种压印模板可以在工作台制作，不依赖陨石探索或另一台压印器。",
             "先用震动仓供能，建立集中存储；完整自动合成将在电力工业成熟后开放。"
+          ],
+          "description_en": [
+            "Use the Mechanical Press on 2 quartz and 1 redstone in a Basin to get 2 Certus Quartz Crystals. Place the crystals on a Depot under the Mechanical Press to press them into Charged Certus Quartz Crystals.",
+            "Put some of the regular Certus Quartz Crystals into a Millstone, then smelt the Certus Quartz Dust into Silicon. Keep an extra 16 regular Certus Quartz Crystals for the quest goal.",
+            "All four Inscriber Presses can be made at the crafting table, with no need for meteorite exploration or another Inscriber.",
+            "Start with a Vibration Chamber for power and set up an ME storage network; full autocrafting opens up once your electrical industry matures."
           ]
         },
         {
           "key": "new_magic",
           "position": [4, 1],
           "title": "新一代魔法艺术",
+          "title_en": "Ars Nouveau",
           "icon": "ars_nouveau:source_gem",
           "deps": [
             "mineral_processing"
@@ -337,12 +433,19 @@
             "四种精华都可在动力搅拌机制作，每批产 2 份。风之精华需要 AE 支线的充能赛特斯和线，火之精华需要人工下界岩和木炭，土与水的材料在 JEI 查看。",
             "树叶可加工为线与纸，再用魔法宝石装订书本，制作入门法术书。",
             "前期使用燃料型魔源通道；魔源浆果将在生命大爆发之后培育。"
+          ],
+          "description_en": [
+            "Build your first Imbuement Chamber from mechanical materials, turn Amethyst Shards into Source Gems, then grow Archwood.",
+            "All four essences can be made in a Mechanical Mixer, 2 per batch. Air Essence needs Charged Certus Quartz Crystal from the AE branch and String, Fire Essence needs synthetic Netherrack and Charcoal; check JEI for the Earth and Water materials.",
+            "Leaves can be processed into String and Paper; then bind a Book with a Source Gem to make the Novice Spell Book.",
+            "Use a Volcanic Sourcelink early on; Sourceberry Bushes will be grown after The Explosion of Life."
           ]
         },
         {
           "key": "first_flight",
           "position": [6, 0],
           "title": "飞行技术",
+          "title_en": "The Art of Flight",
           "icon": "skycore:flight_gem",
           "deps": [
             "ae_arrival",
@@ -353,6 +456,11 @@
             "结合安山合金、充能赛特斯与风之精华合成飞行宝石，JEI查看配方。",
             "在本队天空岛主手右键，获得8秒浮空与30秒缓降，冷却10秒且不消耗。",
             "本队种出第一棵树后，使用宝石实际离地上升至少4格，核心才记录首次飞行；持有或合成不完成任务。"
+          ],
+          "description_en": [
+            "Combine Andesite Alloy, Charged Certus Quartz Crystal and Air Essence to craft the Flight Gem; check JEI for the recipe.",
+            "Hold it in your main hand and right-click on your team's sky island to get 8 seconds of levitation and 30 seconds of slow falling. It has a 10-second cooldown and is not consumed.",
+            "Once your team has grown its first tree, use the gem to actually rise at least 4 blocks off the ground before the core records your first flight; holding or crafting it does not complete the quest."
           ]
         }
       ]
@@ -360,12 +468,14 @@
     {
       "key": "03_split_the_sky",
       "title": "撕裂天空",
+      "title_en": "Split the Sky",
       "subtitle": "为世界带来电闪雷鸣与风霜雨雪",
       "icon": "minecraft:lightning_rod",
       "quests": [
         {
           "key": "first_rain",
           "title": "云与雨",
+          "title_en": "Clouds and Rain",
           "icon": "skycore:cloud_core",
           "deps": [
             "first_flight"
@@ -375,12 +485,18 @@
             "用玻璃、风之精华、水之精华和凝露合成云核。把云核和世界燃料投入本队露天世界复苏仪。",
             "本队首次飞行后，仪式累计 200 刻，实际降雨时记录本队里程碑并产出 4 凝露。保留凝露给后续仪式。",
             "没有产物时，打开本章「复苏仪开机检查」，逐项检查供燃料、头顶遮挡与输出空间。"
+          ],
+          "description_en": [
+            "Craft a Cloud Core from Glass, Air Essence, Water Essence and Condensate. Feed the Cloud Core and World Fuel into your team's open-sky World Restorer.",
+            "After your team's first flight, once the ritual has run for a total of 200 ticks and rain actually falls, your team's milestone is recorded and 4 Condensate are produced. Keep the Condensate for later rituals.",
+            "If nothing is produced, open \"World Restorer Startup Check\" in this chapter and check fuel supply, overhead cover and output space one by one."
           ]
         },
         {
           "key": "first_snow",
           "position": [2, -1],
           "title": "霜雪千年",
+          "title_en": "A Thousand Years of Frost",
           "icon": "skycore:frost_core",
           "deps": [
             "first_rain"
@@ -390,12 +506,18 @@
             "恢复降雨后，在石质工作台制凝霜核心，投入露天世界复苏仪。",
             "仪式把机器所在区块东侧相邻区块改为雪原，降雨时在该寒区降雪；温暖区仍降雨。",
             "另产8雪块与2冰。先在东侧寒区铺设平台，避免物品掉入虚空。"
+          ],
+          "description_en": [
+            "Once rain is restored, make a Frost Core at the Stone Workbench and feed it into the open-sky World Restorer.",
+            "The ritual turns the chunk directly east of the machine's chunk into Snowy Plains, so snow falls in that cold zone when it rains; warm zones still get rain.",
+            "It also produces 8 Snow Blocks and 2 Ice. Build a platform in the eastern cold zone first so items don't fall into the void."
           ]
         },
         {
           "key": "first_thunder",
           "position": [2, 1],
           "title": "过·载",
+          "title_en": "Over·Load",
           "icon": "skycore:storm_core",
           "deps": [
             "first_rain"
@@ -405,12 +527,18 @@
             "用避雷针、火之精华、充能晶体与云核合成雷暴核心，投入露天世界复苏仪。",
             "机器南侧两格留出空地与地面，成功产生一次安全受控闪电，恢复本队雷暴并产8红石、4铜锭。",
             "本队下界此时开放，使用 /skycore world nether 进入，/skycore world home 返回。"
+          ],
+          "description_en": [
+            "Craft a Storm Core from a Lightning Rod, Fire Essence, Charged Certus Quartz Crystal and a Cloud Core, then feed it into the open-sky World Restorer.",
+            "Keep the spot two blocks south of the machine clear, with ground under it. One safe, controlled lightning strike restores your team's thunderstorms and produces 8 Redstone Dust and 4 Copper Ingots.",
+            "Your team's Nether is now open: use /skycore world nether to enter and /skycore world home to return."
           ]
         },
         {
           "key": "first_moss",
           "position": [4, 0],
           "title": "原初的生命",
+          "title_en": "Primordial Life",
           "icon": "skycore:moss_culture",
           "deps": [
             "first_snow",
@@ -427,11 +555,17 @@
             "本队完成凝霜与雷暴后，把矿质土、凝露和土/水精华在石质工作台制成苔藓培养物。",
             "投入露天世界复苏仪，南侧两格的坚实地面变成真实苔藓，并产8苔藓和4骨粉。",
             "苔藓用于初始锇矿物、冶金灌注机与培养基。先让任务检测到 8 份苔藓块，再留一块用骨粉扩繁。"
+          ],
+          "description_en": [
+            "Once your team has restored frost and thunderstorms, make a Primordial Moss Culture at the Stone Workbench from Mineral Soil, Condensate and Earth/Water Essence.",
+            "Feed it into the open-sky World Restorer: the solid ground two blocks south turns into real moss, and it produces 8 Moss Blocks and 4 Bone Meal.",
+            "Moss is used for your first Raw Osmium, the Metallurgic Infuser and Life Medium. Let the quest detect 8 Moss Blocks first, then keep one to spread with Bone Meal."
           ]
         },
         {
           "key": "world_restorer_guide",
           "title": "复苏仪开机检查",
+          "title_en": "World Restorer Startup Check",
           "icon": "skycore:world_restorer",
           "position": [0, 2],
           "deps": ["first_flight"],
@@ -443,6 +577,13 @@
             "漏斗从顶部送仪式核心，侧面送世界燃料，底部收产物。手持材料右键可投入 1 份，空手右键取产物。",
             "用 /skycore world status 检查本队共用燃料池。每份燃料供养 1200 在线刻。停工时检查本队前置、燃料、露天、南侧空间与输出是否放得下。",
             "持续供养的雨或雷暴持续 1200 刻，随后转晴 34800 刻。可在晴窗继续露天精炼粗制燃料。逆熵机的庇护需要单独投料。"
+          ],
+          "description_en": [
+            "Place the World Restorer under open sky on your team's sky island. Lay the ground two blocks south of the machine in advance, and leave two blocks of air above it for lightning, moss and creatures.",
+            "Primordial Fuel heats the Stone Workbench. World Fuel for the World Restorer can first be made with the workbench recipe from \"Borrow the Light to Fuel the World\" in the first chapter.",
+            "Hoppers feed the ritual core from the top and World Fuel from the side, and collect output from the bottom. Right-click while holding a material to feed in 1; right-click empty-handed to take the output.",
+            "Use /skycore world status to check your team's shared fuel pool. Each World Fuel powers 1200 online ticks. If it stops, check your team's prerequisites, fuel, open sky, the space to the south, and whether the output has room.",
+            "A continuously fueled rain or thunderstorm lasts 1200 ticks, then clears for 34800 ticks. You can keep doing open-sky refining of Crude World Fuel during the clear-weather window. The anti-entropy field's shelter must be fueled separately."
           ]
         }
       ]
@@ -450,12 +591,14 @@
     {
       "key": "04_wetware",
       "title": "湿件",
+      "title_en": "Wetware",
       "subtitle": "科技与生命的碰撞",
       "icon": "mekanism:metallurgic_infuser",
       "quests": [
         {
           "key": "electric_industry",
           "title": "电力机器",
+          "title_en": "Electric Machines",
           "icon": "mekanism:metallurgic_infuser",
           "deps": [
             "first_moss"
@@ -482,11 +625,17 @@
             "先扩繁苔藓，再在 JEI 查粗锇的空岛配方，烧炼成锇锭。准备魔法宝石和 Create 精密构件制作冶金灌注机。",
             "给冶金灌注机供电，用红石作灌注材料加工铁锭和锇锭，获得注入合金与基础控制电路。基础控制电路也用于 AE 合成单元。",
             "保留一些注入合金用于培养基和种子。用粉碎机加工植物材料制备 Mek 生物燃料。"
+          ],
+          "description_en": [
+            "First propagate your moss, then look up the sky island recipe for Raw Osmium in JEI and smelt it into Osmium Ingots. Prepare Source Gems and Create Precision Mechanisms to craft the Metallurgic Infuser.",
+            "Power the Metallurgic Infuser and process Iron Ingots and Osmium Ingots with redstone as the infusion material to get Infused Alloy and Basic Control Circuits. Basic Control Circuits are also used for AE Crafting Units.",
+            "Save some Infused Alloy for Life Medium and seeds. Process plant materials in a Crusher to make Mekanism Bio Fuel."
           ]
         },
         {
           "key": "first_ecosystem",
           "title": "生命大爆发",
+          "title_en": "The Explosion of Life",
           "icon": "skycore:life_medium",
           "deps": [
             "electric_industry"
@@ -497,12 +646,19 @@
             "投入露天世界复苏仪，南侧保留两格高空气与安全地面，创造牛、鸡、羊各两只。",
             "另产8小麦种子与2甘蔗。围栏、农田与繁殖可建立持续食物供应。",
             "培养基还能用于繁荣碎片、下界精华、海带与Occultism种子的启动配方，JEI查看。"
+          ],
+          "description_en": [
+            "Make Life Medium at the Stone Workbench from moss, Mekanism Bio Fuel, Infused Alloy and Source Gems.",
+            "Feed it into a World Restorer under open sky, keeping a two-block-tall air space and safe ground on its south side, to create two each of Cow, Chicken and Sheep.",
+            "It also produces 8 Wheat Seeds and 2 Sugar Cane. Fences, Farmland and breeding let you build a lasting food supply.",
+            "Life Medium is also used in the starter recipes for Prosperity Shards, Inferium Essence, Kelp and Demon's Dream Seeds; check JEI."
           ]
         },
         {
           "key": "resource_crops",
           "position": [4, -1],
           "title": "矿石作物",
+          "title_en": "Ore Crops",
           "icon": "mysticalagriculture:inferium_seeds",
           "deps": [
             "first_ecosystem"
@@ -522,12 +678,19 @@
             "作物负责提高产量，资源的首次取得仍来自此前生产线。",
             "初始下界精华种子需要电力工业的注入合金。",
             "本队生态恢复后，石质工作台用紫晶、苔藓、红石、培养基启动繁荣碎片与下界精华；原初燃料为热源。"
+          ],
+          "description_en": [
+            "Make resource seeds from the resource samples you have already produced and life materials.",
+            "Crops raise your output; the first supply of each resource still comes from your earlier production lines.",
+            "Your first Inferium Seeds require Infused Alloy from the electrical industry.",
+            "Once your team's ecosystem is restored, use Amethyst Shards, moss, redstone and Life Medium at the Stone Workbench to begin producing Prosperity Shards and Inferium Essence, with Primordial Fuel as the heat source."
           ]
         },
         {
           "key": "magical_growth",
           "position": [4, 1],
           "title": "生长的魔力",
+          "title_en": "The Magic of Growth",
           "icon": "ars_nouveau:sourceberry_bush",
           "deps": [
             "first_ecosystem"
@@ -545,6 +708,10 @@
           "description": [
             "蓝色至高木树苗、生物燃料、源质宝石和苔藓可合成每组 2 丛魔源浆果。先备齐任务所需的 8 丛，再种植。",
             "在农田或浆果旁放置农业魔源通道，并准备魔源罐储存魔源。世界断供导致自然生长暂停时，为复苏仪补充世界燃料。"
+          ],
+          "description_en": [
+            "Combine a Cascading Archwood Sapling, Bio Fuel, a Source Gem and moss to craft 2 Sourceberry Bushes per craft. Gather the 8 bushes the quest requires before planting.",
+            "Place an Agronomic Sourcelink next to farmland or the berries, and prepare a Source Jar to store Source. If the world goes unfunded and natural growth pauses, refuel the World Restorer with World Fuel."
           ]
         }
       ]
@@ -552,12 +719,14 @@
     {
       "key": "05_wisdom",
       "title": "智慧",
+      "title_en": "Wisdom",
       "subtitle": "在天空下，在生命中",
       "icon": "occultism:dictionary_of_spirits",
       "quests": [
         {
           "key": "otherworld",
           "title": "来自异界",
+          "title_en": "From the Otherworld",
           "icon": "occultism:dictionary_of_spirits",
           "deps": [
             "resource_crops",
@@ -576,25 +745,36 @@
           "description": [
             "准备灵魂辞典和金质祭碗。金质祭碗需要 Mek 精英控制电路，可先用 JEI 倒查电路需要的灌注材料。",
             "用培养基、苔藓、小麦种子与源质宝石合成 Occultism 的起步种子。按灵魂辞典完成原生仪式，取得下一任务所需的灵魂协调宝石。"
+          ],
+          "description_en": [
+            "Prepare the Dictionary of Spirits and the Golden Ritual Bowl. The Golden Ritual Bowl requires a Mekanism Elite Control Circuit; use JEI to trace back the infusion materials the circuit needs first.",
+            "Craft Occultism's starter seeds, Demon's Dream Seeds, from Life Medium, a Moss Block, Wheat Seeds and a Source Gem. Follow the Dictionary of Spirits to complete the native ritual and obtain the Spirit Attuned Gem needed for the next quest."
           ]
         },
         {
           "key": "cognitive_substrate",
           "title": "交换灵魂",
+          "title_en": "Soul Exchange",
           "icon": "skycore:cognition_core",
           "deps": [
             "otherworld"
           ],
           "milestone": "cognitive_substrate",
           "description": [
-            "完成生态仪式后，结合Occultism灵魂协调宝石与金质祭碗、Mek精英电路、AE工程处理器和培养基，制作认知核心。",
-            "把认知核心投入露天世界复苏仪，真实产出认知基底后记录本队里程碑。",
+            "完成生态仪式后，结合Occultism灵魂协调宝石与金质祭碗、Mek精英电路、AE工程处理器和培养基，制作灵魂契约核心。",
+            "把灵魂契约核心投入露天世界复苏仪，真实产出认知基底后记录本队里程碑。",
             "本队末地开放：/skycore world end。持有或获赠基底不能代替本队仪式。"
+          ],
+          "description_en": [
+            "After completing the ecosystem ritual, combine Occultism's Spirit Attuned Gem with the Golden Ritual Bowl, a Mekanism Elite Control Circuit, an AE2 Engineering Processor and Life Medium to craft a Soul Contract Core.",
+            "Feed the Soul Contract Core into a World Restorer under open sky; once it actually produces Cognitive Substrate, your team's milestone is recorded.",
+            "This unlocks your team's End: /skycore world end. Holding or being given Cognitive Substrate does not replace your team's own ritual."
           ]
         },
         {
           "key": "first_villager",
           "title": "人造人",
+          "title_en": "Artificial Human",
           "icon": "skycore:villager_embryo",
           "deps": [
             "cognitive_substrate"
@@ -604,6 +784,11 @@
             "用认知基底与培养基等材料合成人造村民胚胎，投入露天世界复苏仪。",
             "南侧留出安全地面与两格高空气，创造一名带本队归属的真实村民，并产4绿宝石。",
             "每次仪式创造一名村民。后传的「六种职业，一座集市」提供六位村民的职业站、交易预算和备货方法。"
+          ],
+          "description_en": [
+            "Craft an Artificial Villager Embryo from Cognitive Substrate, Life Medium and other materials, then feed it into a World Restorer under open sky.",
+            "Leave safe ground with two blocks of air above it on the south side to create a real, team-owned villager and produce 4 Emeralds.",
+            "Each ritual creates one villager. \"Six Professions, One Market\" in the Epilogue covers the job site blocks, trade budgets and stocking-up methods for all six villagers."
           ]
         }
       ]
@@ -611,6 +796,7 @@
     {
       "key": "06_civilization",
       "title": "后传",
+      "title_en": "Epilogue",
       "subtitle": "文明的历程",
       "icon": "minecraft:written_book",
       "quests": [
@@ -618,6 +804,7 @@
           "key": "trade_farmer",
           "position": [3, -5],
           "title": "文明的餐桌",
+          "title_en": "The Table of Civilization",
           "icon": "minecraft:golden_carrot",
           "deps": [
             "first_villager"
@@ -627,12 +814,18 @@
             "与本队创造的农民完成金胡萝卜交易。",
             "凭证来自真实交易；其他来源的同名物品不会建立文明记录。",
             "放置堆肥桶并等待村民认领职业；对应文明交易单次需3绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Golden Carrot trade with a Farmer created by your team.",
+            "The proof must come from a real trade; the same item from any other source will not create a civilization record.",
+            "Place a Composter and wait for the villager to claim the profession; this civilization trade costs 3 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "trade_librarian",
           "position": [3, -3],
           "title": "文明的文字",
+          "title_en": "The Script of Civilization",
           "icon": "minecraft:name_tag",
           "deps": [
             "first_villager"
@@ -642,12 +835,18 @@
             "与本队创造的图书管理员完成命名牌交易。",
             "建立知识与命名的传统。",
             "放置讲台并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Name Tag trade with a Librarian created by your team.",
+            "Establish a tradition of knowledge and naming.",
+            "Place a Lectern and wait for the villager to claim the profession; this civilization trade costs 12 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "trade_cleric",
           "position": [3, -1],
           "title": "文明的记忆",
+          "title_en": "The Memory of Civilization",
           "icon": "minecraft:experience_bottle",
           "deps": [
             "first_villager"
@@ -657,12 +856,18 @@
             "与本队创造的牧师完成附魔之瓶交易。",
             "让积累的经验进入文明档案。",
             "放置酿造台并等待村民认领职业；对应文明交易单次需8绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Bottle o' Enchanting trade with a Cleric created by your team.",
+            "Let accumulated experience enter the Civilization Codex.",
+            "Place a Brewing Stand and wait for the villager to claim the profession; this civilization trade costs 8 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "trade_armorer",
           "position": [3, 1],
           "title": "文明的守护",
+          "title_en": "The Shield of Civilization",
           "icon": "minecraft:diamond_chestplate",
           "deps": [
             "first_villager"
@@ -671,12 +876,17 @@
           "description": [
             "与本队创造的盔甲匠完成钻石胸甲交易。",
             "放置高炉并等待村民认领职业；对应文明交易单次需24绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Diamond Chestplate trade with an Armorer created by your team.",
+            "Place a Blast Furnace and wait for the villager to claim the profession; this civilization trade costs 24 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "trade_toolsmith",
           "position": [3, 3],
           "title": "文明的工具",
+          "title_en": "The Tools of Civilization",
           "icon": "minecraft:diamond_pickaxe",
           "deps": [
             "first_villager"
@@ -685,12 +895,17 @@
           "description": [
             "与本队创造的工具匠完成钻石镐交易。",
             "放置锻造台并等待村民认领职业；对应文明交易单次需16绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Diamond Pickaxe trade with a Toolsmith created by your team.",
+            "Place a Smithing Table and wait for the villager to claim the profession; this civilization trade costs 16 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "trade_weaponsmith",
           "position": [3, 5],
           "title": "文明的边界",
+          "title_en": "The Borders of Civilization",
           "icon": "minecraft:diamond_sword",
           "deps": [
             "first_villager"
@@ -699,12 +914,17 @@
           "description": [
             "与本队创造的武器匠完成钻石剑交易。",
             "放置砂轮并等待村民认领职业；对应文明交易单次需12绿宝石。真实取出交易结果后记录，其他队村民不算。"
+          ],
+          "description_en": [
+            "Complete a Diamond Sword trade with a Weaponsmith created by your team.",
+            "Place a Grindstone and wait for the villager to claim the profession; this civilization trade costs 12 Emeralds per use. It is recorded once you actually take the trade result out; villagers from other teams do not count."
           ]
         },
         {
           "key": "sky_civilization",
           "position": [6, 0],
           "title": "收录文明：天空",
+          "title_en": "Archive Civilization: Sky",
           "icon": "skycore:civilization_codex",
           "deps": [
             "trade_farmer",
@@ -719,11 +939,17 @@
             "先完成本队创造的六种职业村民的真实交易，再用六种贸易商品与书合成文明档案。",
             "把文明档案投入本队露天世界复苏仪，成功归档后完成主线；只取得商品不会补发贸易记录。",
             "继续供养世界；断供和离线不会清除文明记录。"
+          ],
+          "description_en": [
+            "First complete real trades with all six professions of villagers created by your team, then craft the Civilization Codex from the six trade goods and a Book.",
+            "Feed the Civilization Codex into your team's World Restorer under open sky; once it is archived successfully, the main storyline is complete. Merely obtaining the goods will not retroactively grant trade records.",
+            "Keep fueling the world; being unfunded or offline will not clear civilization records."
           ]
         },
         {
           "key": "civilization_market_guide",
           "title": "六种职业，一座集市",
+          "title_en": "Six Professions, One Market",
           "icon": "minecraft:emerald",
           "position": [0, 0],
           "deps": ["first_villager"],
@@ -735,6 +961,13 @@
             "高炉 → 盔甲匠 → 钻石胸甲（24）；锻造台 → 工具匠 → 钻石镐（16）；砂轮 → 武器匠 → 钻石剑（12）。",
             "任务指定的六笔交易合计 75 绿宝石。六次创造共给 24，余下 51 可在石质工作台用源质宝石、黄金、苔藓和钻石补齐。",
             "取出每笔交易的结果并留一份给文明档案，再准备一本书。文明档案合成后，把它投入本队复苏仪完成归档。"
+          ],
+          "description_en": [
+            "Use your team's World Restorer to create a villager six separate times. Keep each one apart and place its job site block where it can reach it. Trading locks the profession, so check the profession before you trade.",
+            "Composter → Farmer → Golden Carrot (3); Lectern → Librarian → Name Tag (12); Brewing Stand → Cleric → Bottle o' Enchanting (8).",
+            "Blast Furnace → Armorer → Diamond Chestplate (24); Smithing Table → Toolsmith → Diamond Pickaxe (16); Grindstone → Weaponsmith → Diamond Sword (12).",
+            "The six trades required by the quests total 75 Emeralds. The six creations give 24 in total; make up the remaining 51 at the Stone Workbench with Source Gems, Gold Ingots, Moss Blocks and Diamonds.",
+            "Take out the result of each trade and keep one for the Civilization Codex, then prepare a Book. Once the Civilization Codex is crafted, feed it into your team's World Restorer to archive it."
           ]
         }
       ]

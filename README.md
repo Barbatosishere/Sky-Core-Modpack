@@ -9,7 +9,7 @@
 3. 根据 `mods.lock.json` 安装 286 个固定版本的模组。CurseForge 条目提供 `project-id` 和 `file-id`，Modrinth 和 GitHub 条目提供下载地址。`minecraft/mods/.index/` 保存对应的 Prism 来源记录。
 4. 将 JAR 放入实例的 `mods/`，按 `mods.lock.json` 中的 SHA-256 核对。已有整合包实例可以复用校验匹配的文件。
 
-Sky Core 固定为 `0.2.1`。[Sky Core 下载](https://github.com/Barbatosishere/sky-core/releases/tag/v0.2.1)
+Sky Core 固定为 `0.2.2`。[Sky Core 下载](https://github.com/Barbatosishere/sky-core/releases/tag/v0.2.2)
 
 AnvilCraft 固定为 `1.6.0-rc.1`。[CurseForge 文件 9556690](https://www.curseforge.com/minecraft/mc-mods/anvilcraft/files/9556690)
 

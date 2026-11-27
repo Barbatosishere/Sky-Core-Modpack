@@ -19,10 +19,25 @@ function register(core, create, missing) {
 test('fuel recipes remain inactive with absent or outdated core registrations', () => {
   assert.deepEqual(register(false, true), []);
   assert.deepEqual(register(true, true, 'skycore:world_fuel_synthesizer'), []);
+  assert.deepEqual(register(true, true, 'skycore:anti_entropy_stone'), []);
 });
 
-test('without Create retain collector and powder crafting but skip mixing', () => {
-  assert.deepEqual(register(true, false).map(record => record.id), ['skypack:world_fuel/collector', 'skypack:world_fuel/powder']);
+test('without Create retain vanilla recipes and skip mixing', () => {
+  const recipes = register(true, false);
+  assert.deepEqual(recipes.slice(0, 2).map(record => record.id), ['skypack:world_fuel/collector', 'skypack:world_fuel/powder']);
+  const stonecutting = recipes.slice(2);
+  const colors = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
+    'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black'];
+  const fullStacks = [...colors.map(color => `${color}_concrete`), 'stone_bricks', 'smooth_stone'];
+  const lights = ['ochre_froglight', 'verdant_froglight', 'pearlescent_froglight'];
+  assert.deepEqual(stonecutting.map(({recipe}) => recipe.result).sort((left, right) => left.id.localeCompare(right.id)), [
+    ...fullStacks.map(block => ({id: `minecraft:${block}`, count: 64})),
+    ...lights.map(block => ({id: `minecraft:${block}`, count: 16}))
+  ].sort((left, right) => left.id.localeCompare(right.id)));
+  for (const {recipe} of stonecutting) {
+    assert.equal(recipe.type, 'minecraft:stonecutting');
+    assert.deepEqual(recipe.ingredient, {item: 'skycore:anti_entropy_stone'});
+  }
 });
 
 test('residue washing uses one residue and exactly 100 mB water with no bucket shortcut', () => {

@@ -1,0 +1,105 @@
+{
+  "version": "0.2.2",
+  "sha256": "1d676d20ba6f427914603ce307a9caeaa0019d656ca9a36a29d1998afa645862",
+  "bytes": 297250,
+  "installed_at_utc": "2026-11-27T11:54:49+00:00",
+  "backup_archive_sha256": "7119d1cf238d9ceeda80c47c3179b466b03c326f9101823205bd7f50153939f1",
+  "backup_file_count": 2946,
+  "backup_bytes": 512477945,
+  "backup_verified_each_entry": true,
+  "existing_saves_verified_unchanged": 170,
+  "other_mods_modified": false,
+  "active_mod_count": 286,
+  "schema_version": 5,
+  "status": "0_2_2_installed_continuous_world_fuel",
+  "source": "E:/mods/Sky Core/dist/v0.2.2/skycore-0.2.2-neoforge-1.21.1.jar",
+  "file": "minecraft/mods/skycore-0.2.2-neoforge-1.21.1.jar",
+  "upgrade_0_2_2": {
+    "previous_version": "0.2.1",
+    "previous_jar_archive": "minecraft/mods-disabled/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_backup": "D:/MC/skycore-build/upgrade-0.2.2-20261127/instance-backup/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_sha256": "9c982b2dc5a0184e1efddff9bc558c49c14fc5fcd72ae21432b6334ba3ff793a",
+    "previous_jar_bytes": 300268,
+    "previous_receipt_sha256_mismatch": {
+      "receipt_recorded": "d9b6542b4938976e1bbe4240412ab7bd38f5734b831350a6869d31d58dcb0fee",
+      "actually_installed": "9c982b2dc5a0184e1efddff9bc558c49c14fc5fcd72ae21432b6334ba3ff793a",
+      "note": "The 11-23 14:51 local rebuild was installed without updating this receipt."
+    },
+    "previous_installation_receipt": "D:/MC/skycore-build/upgrade-0.2.2-20261127/instance-backup/skycore-installation.json",
+    "previous_mods_lock": "D:/MC/skycore-build/upgrade-0.2.2-20261127/instance-backup/mods.lock.json",
+    "source_commit": "081b8ca",
+    "source_tag": "v0.2.2",
+    "gametest_log": "D:/MC/skycore-build/upgrade-0.2.2-20261127/gametest-build-0.2.2.log",
+    "gametest_result": "29/29 required tests passed",
+    "ledger_schema_changed": false,
+    "registry_removals": [
+      "skycore:world_activity_collector (menu type only; not persisted in worlds)"
+    ],
+    "scope": "Continuous world-fuel timing on the item entity (reset on interruption, pickup, or void rescue; vanilla 5-minute despawn); daylight requires sky light 15 and sun above horizon; collector menu removed, Jade progress and push-down output; entropy explosions skip skycore:entropy_blastproof",
+    "rollback": "Stop the client and server JVMs. Move minecraft/mods/skycore-0.2.2-neoforge-1.21.1.jar out of mods, move skycore-0.2.1-neoforge-1.21.1.jar back from mods-disabled (verify SHA-256 9c982b2d...), and restore skycore-installation.json and mods.lock.json from previous_installation_receipt and previous_mods_lock."
+  },
+  "anti_entropy_stonecutting_update": {
+    "previous_jar_backup": "D:/MC/skycore-build/anti-entropy-stonecutting/instance-backup/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_sha256": "11b22c71adbb01a3abcb93cd05e5c29058018c51e1c0b4e98c54f407f103e450",
+    "previous_installation_receipt": "D:/MC/skycore-build/anti-entropy-stonecutting/instance-backup/skycore-installation.json",
+    "gametest_log": "D:/MC/skycore-build/anti-entropy-stonecutting/gametest/logs/latest.log",
+    "stonecutting_probe_log": "D:/MC/skycore-build/anti-entropy-stonecutting/kubejs-probe/logs/latest.log"
+  },
+  "collector_jade_update": {
+    "previous_jar_backup": "D:/MC/skycore-build/collector-jade-output/instance-backup/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_sha256": "de939ed00f26b075f15034f7b27b4557a372459f0eceb008f92c747ef3aedd62",
+    "previous_installation_receipt": "D:/MC/skycore-build/collector-jade-output/instance-backup/skycore-installation.json",
+    "gametest_log": "D:/MC/skycore-build/collector-jade-output/gametest-no-jade/logs/latest.log",
+    "jade_probe_log": "D:/MC/skycore-build/collector-jade-output/gametest-jade-probe/logs/latest.log"
+  },
+  "ground_conversion_update": {
+    "previous_jar_backup": "D:/MC/skycore-build/ground-conversion/instance-backup/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_sha256": "78dc3711c1c0ad6ae2181c52953466475ca56a036237a03f46231d62145ac965",
+    "previous_installation_receipt": "D:/MC/skycore-build/ground-conversion/instance-backup/skycore-installation.json",
+    "gametest_log": "D:/MC/skycore-build/ground-conversion/gametest/logs/latest.log",
+    "production_expiry_log": "D:/MC/skycore-build/ground-conversion/production/console.log"
+  },
+  "collector_menu_update": {
+    "previous_jar_backup": "D:/MC/skycore-build/collector-slot-removal/backup/skycore-0.2.1-neoforge-1.21.1.jar",
+    "previous_jar_sha256": "5d0f32ffa21991797d8b60c504432dc9f547f4d0ff599ac678da8f73d9a1e2a5",
+    "gametest_log": "D:/MC/skycore-build/collector-slot-removal/gametest/logs/latest.log"
+  },
+  "backup": "D:/MC/skycore-build/pack-review-fixes/instance-backup",
+  "backup_archive": "D:/MC/skycore-build/pack-review-fixes/instance-backup/instance.zip",
+  "backup_manifest": "D:/MC/skycore-build/pack-review-fixes/instance-backup/manifest.json",
+  "backup_verification": "D:/MC/skycore-build/pack-review-fixes/instance-backup/verified.json",
+  "previous_installation_receipt": "D:/MC/skycore-build/pack-review-fixes/instance-backup/previous-installation.json",
+  "previous_version": "0.2.0",
+  "legacy_core_archive": "minecraft/mods-disabled/skycore-0.2.0-neoforge-1.21.1.jar",
+  "legacy_core_sha256": "9ca61d7836447ed7aec5fda7e1957a3d14cc81e6afa7fec396d33b0807e5ebc8",
+  "verification_report": "docs/pack/review-fix-verification.json",
+  "upstream_verification": "D:/MC/skycore-build/pack-review-fixes/release/verification.json",
+  "natural_entropy_enabled": false,
+  "full_pack_release_acceptance": false,
+  "formal_world_started_after_upgrade": false,
+  "isolated_tested_ledger_upgrade": {
+    "from_schema": 1,
+    "to_schema": 2
+  },
+  "scope": "Two-team vanilla portal gates and routing, clear-day fuel refinement, ledger fault preservation and old-ledger migration",
+  "not_accepted": [
+    "20-40 player / ten-team long-duration performance",
+    "All third-party recipe bypasses, logistics, transfer devices and load tickets",
+    "Full one-hour real-time crop/breeding/restock decline matrix and modded growth accelerators",
+    "Full modpack release acceptance"
+  ],
+  "rollback": "Stop the client and server JVMs. Verify instance.zip against backup_archive_sha256 and backup_manifest. Archive the current affected saves and remove the 0.2.1 JAR from active mods. Restore the full matching pre-upgrade world directories with their ledgers and the 0.2.0 active JAR from instance.zip. Restore the corresponding docs and receipt from the backup when rolling back the full instance. Start 0.2.0 only with the restored schema 1 ledger.",
+  "historical_verification_report": "docs/pack/mainline-verification.json",
+  "previous_review": {
+    "task_id": "6835646f-03a9-4546-a0da-3f542ba73bd6",
+    "message_id": "4b63ecab-c296-4101-9186-d9eeeefab2e3",
+    "verdict": "reject",
+    "issues": [
+      "Journey账本读取失败后被重建为空表，可重新分配既有世界槽并重建开局区。",
+      "旧主世界原版门户绕过雷暴/认知门槛，进入共享维度。",
+      "恒雨阻止反向阳光探测器输出0，使粗制燃料昼间精炼停工。"
+    ],
+    "repair_owner": "Sky Core",
+    "pack_integration_owner": "整合包目录"
+  }
+}
