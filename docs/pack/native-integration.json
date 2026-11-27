@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "status": "server_content_projection_passed",
+  "evidence_directory": "D:/MC/skycore-build/pack-integration/20261115T191444812720Z",
+  "entrypoint": "python tools/run_server_integration.py",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "java": 21,
+  "skycore": {
+    "version": "0.1.0",
+    "file": "minecraft/mods/skycore-0.1.0-neoforge-1.21.1.jar",
+    "sha256": "4f1813259d32b5f9919a100a4a50e7091a58586a64944e1c4c29889befe7b67d"
+  },
+  "scope": "Original release JARs and hash-verified config/KubeJS snapshot; server-content projection, not a graphical client or normal dedicated JVM restart test",
+  "active_top_level_jars": 286,
+  "qa_runtime_top_level_jars": 265,
+  "qa_only_excluded_client_jars": [
+    "BetterPingDisplay-1.21.1-1.1.jar",
+    "Controlling-neoforge-1.21.1-19.0.5.jar",
+    "I18nUpdateMod-3.7.0-all.jar",
+    "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "athena-neoforge-1.21.1-4.0.6.jar",
+    "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+    "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+    "createbetterfps-1.21.1-1.1.5.jar",
+    "createjeicompat-1.0.3.jar",
+    "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "fusion-1.3.16-neoforge-mc1.21.1.jar",
+    "iris-flywheel-compat-NeoForge-2.4.0.jar",
+    "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "jecharacters-1.21.1-neoforge-4.5.30.jar",
+    "jeimultiblocks-1.21.1-1.0.6.jar",
+    "mafglib-0.4.3+mc1.21.1.jar",
+    "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+    "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "tweakerge-0.4.3+mc1.21.1.jar"
+  ],
+  "kubejs_server_scripts": {
+    "loaded": 4,
+    "errors": 0,
+    "warnings": 0
+  },
+  "pack_recipes": {
+    "main_progression": 48,
+    "compatibility_replacements": 16,
+    "loaded": 64,
+    "failed": 0
+  },
+  "ftb_quests": {
+    "chapters": 6,
+    "quests": 30,
+    "milestone_task_type": "custom"
+  },
+  "node_regression_tests": {
+    "passed": 9,
+    "source": "tools/milestone_bridge.test.cjs"
+  },
+  "native_gametest": {
+    "passed": 2,
+    "required": 2,
+    "markers": [
+      "SKYPACK_INTEGRATION_DATA_PASS recipes=64",
+      "SKYPACK_INTEGRATION_TEAM_PASS"
+    ],
+    "behavior": [
+      "native recipe and SNBT/custom-task loading",
+      "real FTB party UUID and two-team isolation",
+      "linear prerequisites and recovery of legacy pending 1/1 state",
+      "native FTB mergeData imports foreign progress and unchanged core snapshot purges it",
+      "purges task/quest/chapter completion flags without changing ordinary task progress/completion",
+      "FTB writes do not grant core authority"
+    ],
+    "fixtures": "QA-only controlled Core milestones plus ordinary FTB tutorial/item task progress; real rock-to-tree action evidence was tested separately by Core",
+    "qa_adaptations": [
+      "limit discovery to this QA suite; unrelated bundled tests require absent optional test mods",
+      "GameTestServer dedicated flag and offline profile cache for native login listeners",
+      "NeoForge configureMockConnection supplies registered payload negotiation before login"
+    ]
+  },
+  "original_runtime_files_monitored": [
+    "minecraft/mods",
+    "minecraft/config",
+    "minecraft/kubejs"
+  ],
+  "original_runtime_changed_files": [],
+  "original_mod_preservation": {
+    "active_unchanged": 284,
+    "archived_unchanged": 3,
+    "missing_or_changed": []
+  },
+  "saves_in_original_instance": [],
+  "qa_classes_installed_in_original_mods": false,
+  "remaining_log_issues": [
+    "AnvilCraft 1.6 declares a missing KubeJS plugin class",
+    "BetterLib empty language resource causes a caught exception",
+    "some optional upstream recipes, loot, tags and Curios slots are missing",
+    "BBLCompat pigment tags are empty; diagnostics remain but no custom-ingredient scan crash"
+  ],
+  "not_verified": [
+    "graphical client startup and menus",
+    "manual first-chapter gameplay in the chosen team/platform",
+    "normal dedicated-server JVM restart and multi-player load",
+    "all six chapters playable",
+    "future 64-slot worlds/ecology/portals/trade enforcement"
+  ],
+  "pack_script_sha256": {
+    "minecraft/kubejs/server_scripts/skypack/00_core_chapter_1.js": "aa7ab94f1939c6b8644fb41ac4c5feb9c925669cd1c1101b9d93ef0cfcbc6f14",
+    "minecraft/kubejs/server_scripts/skypack/05_compatibility.js": "30341a0263a199d3c81ffe2dcfbdba76533b3421fa9d3b629f4ccb853d5c2262",
+    "minecraft/kubejs/server_scripts/skypack/10_progression_recipes.js": "5c6ce256fc88e42db3bfe8e65e8c7849582f9d6e5e4902e1f6264e9bca3d9b35",
+    "minecraft/kubejs/server_scripts/skypack/20_milestone_bridge.js": "1d51ef2ee75b4952af4dcf94cea1a6dfbb16fa822e9b0e0a887465e758c54c3f"
+  },
+  "follow_up_client_verification": "docs/pack/client-integration.json",
+  "scope_note": "The not_verified list describes this earlier server-only run. Production-client startup, first-chapter gameplay and integrated-server JVM restart were subsequently verified in client-integration.json."
+}

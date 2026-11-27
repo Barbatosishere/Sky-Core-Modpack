@@ -1,0 +1,744 @@
+{
+  "description": "Pre-entropy step 3 legacy IDs, dependencies and task definitions; retained for compatibility checks.",
+  "chapters": [
+    {
+      "id": "1E36A60A97683E20",
+      "filename": "01_sky_and_tree",
+      "quests": [
+        {
+          "id": "20CF95A78FE8FCAA",
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "5EF19E0A59C122F2",
+              "type": "checkmark"
+            }
+          ]
+        },
+        {
+          "id": "3D0703CD8A8689CF",
+          "dependencies": [
+            "20CF95A78FE8FCAA"
+          ],
+          "tasks": [
+            {
+              "id": "20BCCA7D9F3BCFF7",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "0702B96F57224570",
+          "dependencies": [
+            "3D0703CD8A8689CF"
+          ],
+          "tasks": [
+            {
+              "id": "6069CAEC01F3D1AB",
+              "type": "item",
+              "item": {
+                "id": "minecraft:granite",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "6D9B2F517CDC345D",
+              "type": "item",
+              "item": {
+                "id": "minecraft:diorite",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "6037DB133BED6D45",
+              "type": "item",
+              "item": {
+                "id": "minecraft:andesite",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "3FE6B2D3299ED15F",
+              "type": "item",
+              "item": {
+                "id": "minecraft:dirt",
+                "count": 1
+              },
+              "count": 4,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "0B15C2ADB01C882B",
+          "dependencies": [
+            "0702B96F57224570"
+          ],
+          "tasks": [
+            {
+              "id": "7ADC0C940D1AA584",
+              "type": "item",
+              "item": {
+                "id": "minecraft:quartz",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "5E353993A48DC592",
+          "dependencies": [
+            "0B15C2ADB01C882B"
+          ],
+          "tasks": [
+            {
+              "id": "5B55B5A792D06BF0",
+              "type": "item",
+              "item": {
+                "id": "minecraft:redstone",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "019F4318A051D22F",
+          "dependencies": [
+            "5E353993A48DC592"
+          ],
+          "tasks": [
+            {
+              "id": "1CFBB4DB3A357129",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "36A18D1B83EC1C4A",
+          "dependencies": [
+            "3D0703CD8A8689CF"
+          ],
+          "tasks": [
+            {
+              "id": "5381F5DD477BEDD7",
+              "type": "checkmark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2783304D1A5BD9D4",
+      "filename": "02_stargazing",
+      "quests": [
+        {
+          "id": "59359887EB39DAD9",
+          "dependencies": [
+            "019F4318A051D22F"
+          ],
+          "tasks": [
+            {
+              "id": "103634599594E647",
+              "type": "item",
+              "item": {
+                "id": "create:andesite_alloy",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "6DEBB7612C10806D",
+              "type": "item",
+              "item": {
+                "id": "create:mechanical_press",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "1C0570428A9082A9",
+              "type": "item",
+              "item": {
+                "id": "minecraft:netherrack",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "71204F1994EDA11A",
+          "dependencies": [
+            "59359887EB39DAD9"
+          ],
+          "tasks": [
+            {
+              "id": "7F92CDDFA67DDF0B",
+              "type": "item",
+              "item": {
+                "id": "minecraft:iron_ingot",
+                "count": 1
+              },
+              "count": 32,
+              "consume_items": false
+            },
+            {
+              "id": "1B3FC3F774DDEA94",
+              "type": "item",
+              "item": {
+                "id": "minecraft:copper_ingot",
+                "count": 1
+              },
+              "count": 32,
+              "consume_items": false
+            },
+            {
+              "id": "089F24C3AC1D5A68",
+              "type": "item",
+              "item": {
+                "id": "create:zinc_ingot",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "3DBFA805456A2E45",
+              "type": "item",
+              "item": {
+                "id": "minecraft:gold_ingot",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            },
+            {
+              "id": "4915D69E9ECD4EB4",
+              "type": "item",
+              "item": {
+                "id": "minecraft:diamond",
+                "count": 1
+              },
+              "count": 2,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "0758C162B36F5F9E",
+          "dependencies": [
+            "71204F1994EDA11A"
+          ],
+          "tasks": [
+            {
+              "id": "3413181F0982E4A4",
+              "type": "item",
+              "item": {
+                "id": "ae2:certus_quartz_crystal",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "152E28F318E904DF",
+              "type": "item",
+              "item": {
+                "id": "ae2:silicon",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "157A3C75A297C97E",
+              "type": "item",
+              "item": {
+                "id": "ae2:inscriber",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "3AECBB2754390C7B",
+              "type": "item",
+              "item": {
+                "id": "ae2:vibration_chamber",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "3FF10F9FA631D645",
+          "dependencies": [
+            "71204F1994EDA11A"
+          ],
+          "tasks": [
+            {
+              "id": "31FCCDBF28D69B96",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:imbuement_chamber",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "55A22CCCF7E4E8EC",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:source_gem",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "4FC083F638BB27FE",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:source_jar",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "1348F3E002EB1EE3",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:air_essence",
+                "count": 1
+              },
+              "count": 4,
+              "consume_items": false
+            },
+            {
+              "id": "78BC350DFEDF7B25",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:earth_essence",
+                "count": 1
+              },
+              "count": 4,
+              "consume_items": false
+            },
+            {
+              "id": "192906EF3E71F56A",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:fire_essence",
+                "count": 1
+              },
+              "count": 4,
+              "consume_items": false
+            },
+            {
+              "id": "59CDBE193A9B015E",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:water_essence",
+                "count": 1
+              },
+              "count": 4,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "3A8A3149393E0BFD",
+          "dependencies": [
+            "0758C162B36F5F9E",
+            "3FF10F9FA631D645"
+          ],
+          "tasks": [
+            {
+              "id": "52CA3521A4CE59A5",
+              "type": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1858515059930E65",
+      "filename": "03_split_the_sky",
+      "quests": [
+        {
+          "id": "0FE61A17571DB154",
+          "dependencies": [
+            "3A8A3149393E0BFD"
+          ],
+          "tasks": [
+            {
+              "id": "41FA7529683B57B0",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "1E747912128735FA",
+          "dependencies": [
+            "0FE61A17571DB154"
+          ],
+          "tasks": [
+            {
+              "id": "676AB8128C52ADBE",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "642E01A3A73F5C08",
+          "dependencies": [
+            "0FE61A17571DB154"
+          ],
+          "tasks": [
+            {
+              "id": "0F5C6BA1ACC7035A",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "02D84C8D50008022",
+          "dependencies": [
+            "1E747912128735FA",
+            "642E01A3A73F5C08"
+          ],
+          "tasks": [
+            {
+              "id": "42DE983424C368EA",
+              "type": "item",
+              "item": {
+                "id": "minecraft:moss_block",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            },
+            {
+              "id": "1ABDBD62941CF7C3",
+              "type": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "630C925C87E21324",
+      "filename": "04_wetware",
+      "quests": [
+        {
+          "id": "17A2EC1F7DDC13F5",
+          "dependencies": [
+            "02D84C8D50008022"
+          ],
+          "tasks": [
+            {
+              "id": "30C11F336CEB8CF7",
+              "type": "item",
+              "item": {
+                "id": "mekanism:metallurgic_infuser",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "55A3C57EE6A036AE",
+              "type": "item",
+              "item": {
+                "id": "mekanism:ingot_osmium",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "5E5DC90099A57E3E",
+              "type": "item",
+              "item": {
+                "id": "mekanism:alloy_infused",
+                "count": 1
+              },
+              "count": 16,
+              "consume_items": false
+            },
+            {
+              "id": "6521E24BA938819C",
+              "type": "item",
+              "item": {
+                "id": "mekanism:basic_control_circuit",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "0809D7A4232E5018",
+          "dependencies": [
+            "17A2EC1F7DDC13F5"
+          ],
+          "tasks": [
+            {
+              "id": "6DFC1EBFF3911E98",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "233546B68CFD6BB4",
+          "dependencies": [
+            "0809D7A4232E5018"
+          ],
+          "tasks": [
+            {
+              "id": "5F988A6D4A15462F",
+              "type": "item",
+              "item": {
+                "id": "mysticalagriculture:inferium_seeds",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "0CA5255B07030D20",
+              "type": "item",
+              "item": {
+                "id": "mysticalagriculture:iron_seeds",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "053F4DAE701735F5",
+          "dependencies": [
+            "0809D7A4232E5018"
+          ],
+          "tasks": [
+            {
+              "id": "115D41FAAF523C2B",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:sourceberry_bush",
+                "count": 1
+              },
+              "count": 8,
+              "consume_items": false
+            },
+            {
+              "id": "4E3B3DF62B4710F1",
+              "type": "item",
+              "item": {
+                "id": "ars_nouveau:agronomic_sourcelink",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4402C9F93E0A6036",
+      "filename": "05_wisdom",
+      "quests": [
+        {
+          "id": "1860609A273160DF",
+          "dependencies": [
+            "233546B68CFD6BB4",
+            "053F4DAE701735F5"
+          ],
+          "tasks": [
+            {
+              "id": "787821966FAF37CE",
+              "type": "item",
+              "item": {
+                "id": "occultism:dictionary_of_spirits",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            },
+            {
+              "id": "4D3BE45D042F8281",
+              "type": "item",
+              "item": {
+                "id": "occultism:golden_sacrificial_bowl",
+                "count": 1
+              },
+              "count": 1,
+              "consume_items": false
+            }
+          ]
+        },
+        {
+          "id": "4CDA023C35D49326",
+          "dependencies": [
+            "1860609A273160DF"
+          ],
+          "tasks": [
+            {
+              "id": "58BBDED579754E45",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "200F8930189605F6",
+          "dependencies": [
+            "4CDA023C35D49326"
+          ],
+          "tasks": [
+            {
+              "id": "7B12BF2A0B1BFB00",
+              "type": "custom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6824577A56DE4C7F",
+      "filename": "06_civilization",
+      "quests": [
+        {
+          "id": "463988EC75A1D87D",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "2C0BA02AD4F1DEFF",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "0A9EDA0EBF59B35A",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "6B507599522C9F12",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "53370073952F52E3",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "6F4516E6B55A550D",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "36712C96366B97EA",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "3F2FBA25F1B3F023",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "73030C057A0B0BB9",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "57F65BD53BF2EC12",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "02938CE6DEEF0F5E",
+          "dependencies": [
+            "200F8930189605F6"
+          ],
+          "tasks": [
+            {
+              "id": "75963F24DB437214",
+              "type": "custom"
+            }
+          ]
+        },
+        {
+          "id": "53105F296E83D027",
+          "dependencies": [
+            "463988EC75A1D87D",
+            "0A9EDA0EBF59B35A",
+            "53370073952F52E3",
+            "36712C96366B97EA",
+            "73030C057A0B0BB9",
+            "02938CE6DEEF0F5E"
+          ],
+          "tasks": [
+            {
+              "id": "23D9B889F7E1BED4",
+              "type": "custom"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy_mapping": {
+    "world_fuel": "skycore:ch01/minerals_refined",
+    "first_tree": "skycore:ch01/first_tree",
+    "first_flight": null,
+    "first_rain": null,
+    "first_snow": null,
+    "first_thunder": "skycore:ch03/storm_restored",
+    "first_moss": null,
+    "first_ecosystem": null,
+    "cognitive_substrate": "skycore:ch05/cognition_substrate",
+    "first_villager": null,
+    "trade_farmer": null,
+    "trade_librarian": null,
+    "trade_cleric": null,
+    "trade_armorer": null,
+    "trade_toolsmith": null,
+    "trade_weaponsmith": null,
+    "sky_civilization": null
+  },
+  "chapter_contract_sha256": "cef2cde4269000e2708d9940fc5ba908783dea6a7b82f86b98d967f83f26ea17",
+  "chapter_recipes_sha256": "aa7ab94f1939c6b8644fb41ac4c5feb9c925669cd1c1101b9d93ef0cfcbc6f14"
+}

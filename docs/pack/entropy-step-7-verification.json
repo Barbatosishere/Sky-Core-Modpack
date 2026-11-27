@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "step": 7,
+  "status": "pack_integration_passed_readonly_review_pending",
+  "recorded_utc": "2026-11-18T01:55:00.991756+00:00",
+  "full_pack_release_acceptance": false,
+  "instance": "D:\\MC\\PrismLauncher_minecraft\\1.21.1(1)",
+  "core": {
+    "version": "0.1.1",
+    "sha256": "db8a9ea155ca458e20aa2be99abf7c1d16d65b7b3dc9ee5bba03d88dc9e1da69",
+    "bytes": 142232,
+    "source_files_changed": [],
+    "upstream_checks": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": [
+        {
+          "name": "dev.skycore.entropy.EntropyExplosionScheduleTest",
+          "timestamp": "2026-11-17T14:22:14.814Z",
+          "tests": "3"
+        },
+        {
+          "name": "dev.skycore.entropy.EntropyRulesTest",
+          "timestamp": "2026-11-17T14:22:14.854Z",
+          "tests": "5"
+        },
+        {
+          "name": "dev.skycore.logic.IngredientAllocatorTest",
+          "timestamp": "2026-11-17T14:22:14.873Z",
+          "tests": "4"
+        }
+      ]
+    },
+    "upstream_gametest_seed": {
+      "passed": 20,
+      "failed": 0
+    },
+    "upstream_gametest_verify": {
+      "passed": 20,
+      "failed": 0
+    },
+    "upstream_tests_rerun_this_step": false
+  },
+  "backup": {
+    "backup": "D:/MC/skycore-build/pack-entropy-step7-backup/20261118T001719884565Z",
+    "backup_archive_sha256": "618e8e91265f55e1e144576e3aa2bd3b654744352ecdd2a5b83bcc390fb19e17",
+    "backup_file_count": 2836,
+    "backup_verified_each_entry": true,
+    "legacy_core_archive": "minecraft/mods-disabled/skycore-0.1.0-neoforge-1.21.1.jar"
+  },
+  "server_projection": {
+    "active_client_jars": 286,
+    "server_release_jars": 265,
+    "qa_only_excluded_client_jars": [
+      "BetterPingDisplay-1.21.1-1.1.jar",
+      "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "I18nUpdateMod-3.7.0-all.jar",
+      "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+      "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "createbetterfps-1.21.1-1.1.5.jar",
+      "createjeicompat-1.0.3.jar",
+      "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jecharacters-1.21.1-neoforge-4.5.30.jar",
+      "jeimultiblocks-1.21.1-1.0.6.jar",
+      "mafglib-0.4.3+mc1.21.1.jar",
+      "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "tweakerge-0.4.3+mc1.21.1.jar"
+    ],
+    "official_production_launch": true,
+    "ordinary_server_no_qa_mod_agent_or_mixin": true,
+    "ordinary_server_readonly_qa_script": true
+  },
+  "native_suites": [
+    {
+      "directory": "D:\\MC\\skycore-build\\pack-integration\\20261118T002433706162Z",
+      "tests_passed": 5,
+      "result": {
+        "exit_code": 0,
+        "passed": true,
+        "original_changed_files": [],
+        "entropy_runtime_acceptance": false,
+        "required_markers": [
+          "SKYPACK_INTEGRATION_DATA_PASS",
+          "SKYPACK_INTEGRATION_TEAM_PASS",
+          "SKYPACK_ENTROPY_PRODUCTION_PASS",
+          "SKYPACK_ENTROPY_RANGES_PASS",
+          "SKYPACK_ENTROPY_CLOCK_PASS"
+        ],
+        "observed_markers": [
+          "SKYPACK_INTEGRATION_DATA_PASS",
+          "SKYPACK_INTEGRATION_TEAM_PASS",
+          "SKYPACK_ENTROPY_PRODUCTION_PASS",
+          "SKYPACK_ENTROPY_RANGES_PASS",
+          "SKYPACK_ENTROPY_CLOCK_PASS"
+        ],
+        "mode": "entropy_production_ranges_clock_and_real_ftb",
+        "excluded_client_jars": [
+          "BetterPingDisplay-1.21.1-1.1.jar",
+          "Controlling-neoforge-1.21.1-19.0.5.jar",
+          "I18nUpdateMod-3.7.0-all.jar",
+          "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+          "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "Searchables-neoforge-1.21.1-1.0.2.jar",
+          "athena-neoforge-1.21.1-4.0.6.jar",
+          "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+          "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+          "createbetterfps-1.21.1-1.1.5.jar",
+          "createjeicompat-1.0.3.jar",
+          "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+          "fusion-1.3.16-neoforge-mc1.21.1.jar",
+          "iris-flywheel-compat-NeoForge-2.4.0.jar",
+          "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+          "jecharacters-1.21.1-neoforge-4.5.30.jar",
+          "jeimultiblocks-1.21.1-1.0.6.jar",
+          "mafglib-0.4.3+mc1.21.1.jar",
+          "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+          "sodium-neoforge-0.8.13+mc1.21.1.jar",
+          "tweakerge-0.4.3+mc1.21.1.jar"
+        ],
+        "fixture_core_state": "controlled QA state for projection; real chain tested separately"
+      }
+    },
+    {
+      "directory": "D:\\MC\\skycore-build\\pack-integration\\20261118T014936750418Z",
+      "tests_passed": 2,
+      "result": {
+        "exit_code": 0,
+        "passed": true,
+        "original_changed_files": [],
+        "entropy_runtime_acceptance": false,
+        "required_markers": [
+          "SKYPACK_ENTROPY_BLAST_PASS",
+          "SKYPACK_ENTROPY_BUDGET_PASS"
+        ],
+        "observed_markers": [
+          "SKYPACK_ENTROPY_BLAST_PASS",
+          "SKYPACK_ENTROPY_BUDGET_PASS"
+        ],
+        "mode": "entropy_blast_and_default_multidimension_budget",
+        "excluded_client_jars": [
+          "BetterPingDisplay-1.21.1-1.1.jar",
+          "Controlling-neoforge-1.21.1-19.0.5.jar",
+          "I18nUpdateMod-3.7.0-all.jar",
+          "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+          "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+          "Searchables-neoforge-1.21.1-1.0.2.jar",
+          "athena-neoforge-1.21.1-4.0.6.jar",
+          "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+          "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+          "createbetterfps-1.21.1-1.1.5.jar",
+          "createjeicompat-1.0.3.jar",
+          "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+          "fusion-1.3.16-neoforge-mc1.21.1.jar",
+          "iris-flywheel-compat-NeoForge-2.4.0.jar",
+          "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+          "jecharacters-1.21.1-neoforge-4.5.30.jar",
+          "jeimultiblocks-1.21.1-1.0.6.jar",
+          "mafglib-0.4.3+mc1.21.1.jar",
+          "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+          "sodium-neoforge-0.8.13+mc1.21.1.jar",
+          "tweakerge-0.4.3+mc1.21.1.jar"
+        ],
+        "fixture_core_state": "controlled QA state for projection; real chain tested separately"
+      }
+    }
+  ],
+  "client": {
+    "directory": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z",
+    "sessions": [
+      {
+        "pid": 43148,
+        "exit_code": 0,
+        "quit_method": "normal Minecraft Quit Game button",
+        "world": "external online-auth loopback dedicated QA server"
+      },
+      {
+        "pid": 43160,
+        "exit_code": 0,
+        "quit_method": "normal Disconnect, Back, Quit Game",
+        "same_original_prism_instance": true
+      }
+    ],
+    "account_mode": "authenticated",
+    "actual_ftb_team_id": "e2ad6a97-307f-4a03-ab85-214db71cea2b",
+    "all_286_top_level_jars_retained": true,
+    "capture": "Minecraft F2, HWND-targeted input",
+    "crouch_test": "native toggle-crouch setting; restored to hold before exit",
+    "review_images": "docs/pack/entropy-client-evidence/index.json"
+  },
+  "bootstrap": {
+    "harvests": 45,
+    "raw_outputs": {
+      "skycore:stone_fragment": 90,
+      "skycore:mineral_residue": 45
+    },
+    "verified_earned_inventory": {
+      "skycore:stone_fragment": 60,
+      "skycore:world_fuel": 1,
+      "skycore:anti_entropy_stone": 1,
+      "skycore:mechanical_anti_entropy_field": 1
+    },
+    "no_progress_grants": true,
+    "material_fixtures_only_after_bootstrap": true,
+    "hazard_environment_fixtures_not_consumed": true
+  },
+  "ordinary_server": {
+    "directory": "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z",
+    "world": "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\game\\worlds\\entropy-qa",
+    "normal_exit": {
+      "exit_code": 0,
+      "normal_start_save_and_stop": true,
+      "new_crash_reports": [],
+      "original_mods_changed": [],
+      "at_utc": "2026-11-18T01:22:58.260662+00:00"
+    },
+    "restart_before_fuel": 75060,
+    "restart_after_fuel": 75060,
+    "offline_freeze_ticks": 202,
+    "unloaded_spent": 139,
+    "unloaded_clock_bracket": [
+      139,
+      141
+    ],
+    "player_warning_first_damage_sample": {
+      "elapsed_ticks": 102,
+      "health": 19.0
+    },
+    "final_core_and_ftb_observations": [
+      {
+        "command": "packqa team Barbatosishere",
+        "response": "{\"legacy\":{\"schema_version\":1,\"team_id\":\"e2ad6a97-307f-4a03-ab85-214db71cea2b\",\"unlocked_chapter\":2,\"milestones\":[\"skycore:ch01/core_extracted\",\"skycore:ch01/workbench_placed\",\"skycore:ch01/minerals_refined\",\"skycore:ch01/condensate_obtained\",\"skycore:ch01/life_embryo_created\",\"skycore:ch01/first_tree\"]},\"entropy\":{\"schema_version\":1,\"team_id\":\"e2ad6a97-307f-4a03-ab85-214db71cea2b\",\"initialized\":true,\"evidence\":[\"skycore:entropy/world_fuel_produced\",\"skycore:entropy/world_fuel_supplied\"],\"machines\":[{\"machine_id\":\"bf146f43-d5be-4f26-a5b3-de9590bf0536\",\"kind\":\"entropy\",\"dimension\":\"minecraft:overworld\",\"x\":44,\"y\":100,\"z\":40,\"loaded\":true,\"enabled\":false,\"radius_chunks\":0,\"remaining_fuel_ticks\":0},{\"machine_id\":\"153385dc-eab1-4f82-b8a8-d211b195b573\",\"kind\":\"anti_entropy\",\"dimension\":\"minecraft:overworld\",\"x\":36,\"y\":100,\"z\":32,\"loaded\":true,\"enabled\":true,\"radius_chunks\":1,\"remaining_fuel_ticks\":56675}],\"ecology_implemented\":false}}\n"
+      },
+      {
+        "command": "packqa task Barbatosishere 20BCCA7D9F3BCFF7",
+        "response": "{\"task_id\":\"20BCCA7D9F3BCFF7\",\"completed\":true,\"progress\":1}\n"
+      },
+      {
+        "command": "packqa task Barbatosishere 1CFBB4DB3A357129",
+        "response": "{\"task_id\":\"1CFBB4DB3A357129\",\"completed\":true,\"progress\":1}\n"
+      },
+      {
+        "command": "packqa task Barbatosishere 7CA1B5BDA8E08F0A",
+        "response": "{\"task_id\":\"7CA1B5BDA8E08F0A\",\"completed\":true,\"progress\":1}\n"
+      },
+      {
+        "command": "packqa task Barbatosishere 1FD3E43463643248",
+        "response": "{\"task_id\":\"1FD3E43463643248\",\"completed\":true,\"progress\":1}\n"
+      },
+      {
+        "command": "packqa field 34 101 36",
+        "response": "{\"schema_version\":1,\"dimension\":\"minecraft:overworld\",\"x\":34,\"y\":101,\"z\":36,\"natural_entropy\":true,\"mechanical_entropy\":false,\"protected\":true,\"hazardous\":false,\"protecting_machine_ids\":[\"153385dc-eab1-4f82-b8a8-d211b195b573\"]}\n"
+      },
+      {
+        "command": "data get block 42 100 43",
+        "response": "42, 100, 43 has the following block data: {Progress: 0, z: 43, RecipeSignature: \"\", x: 42, OwnerTeam: [I; -491951465, 813648387, -1417338547, -1222841813], Recipe: \"\", Duration: 0, id: \"skycore:stone_workbench\", y: 100, Items: [], NeoForgeData: {molecularmanipulator_recipe_team: [I; -491951465, 813648387, -1417338547, -1222841813]}}\n"
+      },
+      {
+        "command": "data get entity Barbatosishere Health",
+        "response": "Barbatosishere has the following entity data: 16.0f\n"
+      }
+    ]
+  },
+  "original_integrity": {
+    "original_save_files_verified": 170,
+    "changed_save_files": [],
+    "new_original_save_files": [],
+    "changed_other_mods": [],
+    "passed": true,
+    "original_mod_files_verified": 570,
+    "original_mod_jars_verified": 285
+  },
+  "natural_entropy_enabled_in_original_instance": false,
+  "qa_hazards_only_in_external_world_override": true,
+  "static_checks": {
+    "checks": [
+      {
+        "i": 0,
+        "status": "fulfilled",
+        "exit_code": 0,
+        "output": "Checked 17 quest/data files\r\n"
+      },
+      {
+        "i": 1,
+        "status": "fulfilled",
+        "exit_code": 0,
+        "output": "Quests: 6 chapters, 33 quests; IDs and dependencies valid\r\nRecipes: 52 definitions (core absent); inputs and bootstrap prerequisites valid\r\nRecipes: 64 definitions (legacy core); inputs and bootstrap prerequisites valid\r\nRecipes: 67 definitions (entropy core); inputs and bootstrap prerequisites valid\r\nStatic checks passed. Native recipe execution and server behavior still require in-game validation.\r\nEntropy static checks passed: legacy IDs/tasks/gates retained; independent evidence; disabled config; renewable recovery and first-tree reachability.\r\n"
+      },
+      {
+        "i": 2,
+        "status": "fulfilled",
+        "exit_code": 0,
+        "output": "✔ absent and legacy core emit no entropy recipes; new core emits exactly the paired contract recipes (198.1736ms)\n✔ any missing entropy registration prevents partial recipe publication (284.5084ms)\n✔ absent core never resolves item registry during recipe callback (0.7923ms)\n✔ JEI information adds only existing items and remains inert without core (3.0432ms)\n✔ without the core no handlers or API classes are registered (4.1511ms)\n✔ only core records complete the matching team custom tasks (3.2794ms)\n✔ unready and malformed snapshots preserve progress; team changes do not inherit it (2.916ms)\n✔ mismatched core and FTB identities never write either team (2.2532ms)\n✔ every poll repairs copied FTB progress even when core state is unchanged (1.7489ms)\n✔ reserved milestones work; unknown or invented completion remains incomplete (1.9606ms)\n✔ unsupported snapshot schema does not reset display; valid login reconciles it (1.9931ms)\n✔ linear quest prerequisites delay submission and stale pending values are repaired (1.7353ms)\n✔ foreign quest and chapter flags are cleared without resetting ordinary tasks (2.9273ms)\n✔ old Java API keeps legacy synchronization and logs missing entropy methods once (2.2438ms)\n✔ legacy proxy and inventory cannot fabricate production or supply (1.9645ms)\n✔ production and supply are independent and only mirror matching team evidence (1.4335ms)\n✔ invalid, unavailable and failing entropy reads retain state while legacy keeps progressing (1.9174ms)\n✔ legacy failures do not prevent valid independent entropy reads (1.5848ms)\n✔ entropy UUID mismatch never mutates display; party changes repair foreign progress (1.5987ms)\n✔ entropy evidence survives blocked prerequisites and synchronizes on login/reload (2.575ms)\n✔ a same-team unready player cannot suppress a later ready member (1.4598ms)\n✔ legal chapter survives login, repeated polling and reload with optional evidence [] (4.1989ms)\n✔ legal chapter survives login, repeated polling and reload with optional evidence [\"skycore:entropy/world_fuel_produced\"] (3.1569ms)\n✔ legal chapter survives login, repeated polling and reload with optional evidence [\"skycore:entropy/world_fuel_supplied\"] (3.0571ms)\n✔ false optional parent is repaired without clearing a legal chapter; task progress=false (4.6814ms)\n✔ false optional parent is repaired without clearing a legal chapter; task progress=true (1.5384ms)\nℹ tests 26\nℹ suites 0\nℹ pass 26\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 592.2836\n"
+      },
+      {
+        "i": 3,
+        "status": "fulfilled",
+        "exit_code": 0,
+        "output": "Rhino syntax parsed: minecraft\\kubejs\\server_scripts\\skypack\\01_entropy_shelter.js\r\nRhino syntax parsed: minecraft\\kubejs\\server_scripts\\skypack\\20_milestone_bridge.js\r\nRhino syntax parsed: minecraft\\kubejs\\client_scripts\\10_entropy_information.js\r\n"
+      }
+    ],
+    "all_passed": true
+  },
+  "all_test_game_jvms_stopped": true,
+  "review": {
+    "status": "pending",
+    "member": "代码审查"
+  },
+  "limits": [
+    "No 20-40 player/10-team sustained load or complete multidimension pressure benchmark",
+    "GameTest budget fixture uses real release code/worlds with isolated candidate queues and an unregistered in-memory ledger",
+    "No sudden OS power-loss transaction guarantee",
+    "Ecology/climate, 64 team-world slots, automatic platforms, portals and trade enforcement remain future core scope",
+    "Existing upstream resource/tag/recipe diagnostics and placeholder main menu remain"
+  ],
+  "evidence_files": {
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\01-main-menu.png": {
+      "sha256": "7e894c9edb3ec9b7acdc84f5030498cecea24250d13fe05de69f4f5b547167f0",
+      "bytes": 17844
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\02-client-loaded.png": {
+      "sha256": "23746fdf14b3722fc63d04eb9100e317ec638ace59f0a4a90767659bc2f310b5",
+      "bytes": 16807
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\03-title.png": {
+      "sha256": "bf44be2b781d1468adb015be74b39309e1d85ddf4d79d0ffd4e81343a1b27849",
+      "bytes": 152501
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\04-multiplayer.png": {
+      "sha256": "0e921aa9b1ae60aabc10964610b58a25e80499a69f12b768600cf238aa31ed6e",
+      "bytes": 147498
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\06-direct.png": {
+      "sha256": "73aa3218f8461afea4485ce1660d35a5e9113f21c1ba34f093291d77af3d2320",
+      "bytes": 258027
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\08-connected.png": {
+      "sha256": "582a4d096af74020672d52377511857203d12f1e960ec65a95e2ab07e0a5e25b",
+      "bytes": 82308
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\09-server-stopped.png": {
+      "sha256": "fc91082eb031a76327c9d05239b0b0bc9fa5f80d83fbdd9668eea08cb2b11a13",
+      "bytes": 335754
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\10-auth-connection.png": {
+      "sha256": "b083d990258e1f9c9175b558a60835186e4edd3e59dbc3e6d8737033e0de534a",
+      "bytes": 346804
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\12-rock-start.png": {
+      "sha256": "b36311c9d400270993c2f61a35a2aa2b33769c1f7bbcc36ce85a6f63b61f8085",
+      "bytes": 100345
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\13-harvest-inventory.png": {
+      "sha256": "55dc459f04d209fa99faeabd1f7d8b8901a067629ea716474890fa092355b313",
+      "bytes": 131002
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\14-workbench-menu.png": {
+      "sha256": "8b3838a75ae4979b88c3ab44ee5ae6cbb19f59705636e295eec601cd5489ad8b",
+      "bytes": 125429
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\15-minerals.png": {
+      "sha256": "2fe3aa0cea36c71e10fbabc2ed239a3c1496c8e5cafc532ec0d8b84cf9053683",
+      "bytes": 132241
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\16-condensate.png": {
+      "sha256": "2391c3afa8f80796b16b815a46287fd37a5f6d35f07238038f2d00fc61cd9836",
+      "bytes": 128108
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\17-quest-book.png": {
+      "sha256": "0c5365ab9ead5c194e45e57de6770cdd0ece7d0d2f81a956cebaed6534b131aa",
+      "bytes": 536445
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\18-begin-dialog.png": {
+      "sha256": "91734736e894a18e2d8447ce251b78b9ccea47cb4ab798fe4d80138979d01c7f",
+      "bytes": 414196
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\19-germination.png": {
+      "sha256": "2c6f7c1c49d96b1541962a8ea85e8fc5548ef7c940d7c5657b88ea05779ac208",
+      "bytes": 87458
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\20-recovery-recipe.png": {
+      "sha256": "461ac7737f236eeca6b5fd29653cccbc2d25db1f13d2285bc27e26e61c69ca48",
+      "bytes": 120851
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\21-world-fuel-output.png": {
+      "sha256": "f8735495beccd726f88a041911c5e7add903109d251047bec8ce5a9c89dfbeb1",
+      "bytes": 132768
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\22-earned-fuel-supply.png": {
+      "sha256": "1fe8f3d87124ddbabe0b6e718a6bf51e5d932cc5bf32a0deb6c36886cb6c0ddd",
+      "bytes": 59715
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\23-production-quest.png": {
+      "sha256": "2ccd19aafbef9013954d3af818f9b727b5f547a10f351ea657336071ede4577d",
+      "bytes": 364615
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\24-supply-quest.png": {
+      "sha256": "dbe6780688c177541545b5e5f8d253069199d795e0cb295afc95cef2031cf014",
+      "bytes": 377540
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\25-jei-skycore.png": {
+      "sha256": "0f9104cd888f4efdfa0008b08c5138043475d1c6e8ec4ff4c57add754f6689c0",
+      "bytes": 67331
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\26-world-fuel-jei-information.png": {
+      "sha256": "af6b925058ab78e1529b334e2292614b0d672f08828a7946db04f868a4739870",
+      "bytes": 68606
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\27-full-capacity-rejected.png": {
+      "sha256": "a37ad236b896512675dfb4029f3cd6dd55f8779bb4fe74631dc826af5d71d1ad",
+      "bytes": 66289
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\28-before-disconnect.png": {
+      "sha256": "4798c817342bcfb7c33075d27642d67baa21b176a20ad700339d6bd049344a46",
+      "bytes": 199927
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\29-client-menu.png": {
+      "sha256": "ad657b7debf3bfd83e08e043d52ce4e5daefbf12d0facf9d6c66e8c43017e1af",
+      "bytes": 280973
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\30-second-jvm-title.png": {
+      "sha256": "bcb9ffba4a2324f20fccd525e7be6e714d7f870a0c55ee1ef02d97adb764db05",
+      "bytes": 280973
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\31-reconnect.png": {
+      "sha256": "019926e16b8d2083877b360950a7f61ad9618c2bc08fcbe7078353f821f610e9",
+      "bytes": 150367
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\32-restored-supply-quest.png": {
+      "sha256": "ac56d9011562708e7f8bd231e30ee4545debf4a46eec3e06b9a825c757aa81fe",
+      "bytes": 425431
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\33-player-hazards.png": {
+      "sha256": "e043be8191e3c35621e18a473e836d07657fb2857fed169c5ca7523f9779258a",
+      "bytes": 110236
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\34-mechanical-toggle.png": {
+      "sha256": "a18a8eab9ee47c75b73ceda1197aac9ec70d9b37ac86c35e78c6ea7564188436",
+      "bytes": 104000
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\35-sneak-held.png": {
+      "sha256": "11c14f93a0c4f452bdb9236e58e8e3fd2a5cab69cb155c2aba7fa6afceb5d599",
+      "bytes": 102163
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\36-real-sneak-toggle.png": {
+      "sha256": "541280c141f44729d5d4e4d0bfc640b0be4a8992d8a290c9c3e1a22ebd34dc2e",
+      "bytes": 104156
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\37-options.png": {
+      "sha256": "4bb9a6a39e4633594cf980538eeb9a98c7ca9279877e72f3121d8cdd77e3d2bf",
+      "bytes": 173718
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\38-controls.png": {
+      "sha256": "f915f182994dbb88c1ef3533263e37010046e5934e2ea5461a3988fe3dc3f1a7",
+      "bytes": 158038
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\39-toggle-sneak-active.png": {
+      "sha256": "bcf2244e3cc16d6e318d74043f0a906b1a1470415f88ac372100e784f0e1558d",
+      "bytes": 98226
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\40-restored-first-tree-quest.png": {
+      "sha256": "04acdefd60c600a0cbc79af9a930763e2e385a3941313020fbd7438f28f424b5",
+      "bytes": 408786
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\41-player-warning.png": {
+      "sha256": "949a2f38ad905feeb3faee5891ff4d9df27a9f997fea429149bc220e40a725ad",
+      "bytes": 72651
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\42-restored-live-tree.png": {
+      "sha256": "50b507ccc88c490643267954b76f571b1834d45e5dead475a17e09d364c276ae",
+      "bytes": 133428
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\43-safe-tree-final.png": {
+      "sha256": "243ab177c2647a92baf8ba19e70b71e0a5312e2477d0ad3de52440f242a1df68",
+      "bytes": 132421
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\session-1-exit.json": {
+      "sha256": "46871e4cf139f7abd70ac3141b49180c9c9ceb118976347b222c85dc13a06854",
+      "bytes": 146
+    },
+    "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\session-2-exit.json": {
+      "sha256": "9186b955983dcfcbbd29be98e0fff3a5756ed2985c7da9d8ff5c61065368b024",
+      "bytes": 123
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\exit.json": {
+      "sha256": "3b549841c1aec477e33921c4db7f221fd1ca34f9b1b0b57a9122f9af7744accd",
+      "bytes": 172
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\console-latest.log": {
+      "sha256": "827306c813c0532e552d1234e83330287d5864d75c0ab32f5389309e4fb01ed3",
+      "bytes": 980814
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\real-client-player-hazards.json": {
+      "sha256": "84443dfed4935293de3e0df34f6d515078307efad0b8f07330f882490b6bb8b8",
+      "bytes": 30334
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\real-client-unloaded-clock.json": {
+      "sha256": "82fd1ebdf785bbe79e9248238c48f823d4e01a56cade68dab97aaf49e52c1393",
+      "bytes": 23390
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\real-offline-freeze.json": {
+      "sha256": "ab4a18fb3c3f105e1f49f5726f7318da700ba8866f597b6a15daef57530a1054",
+      "bytes": 3185
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\normal-restart-after-offline.json": {
+      "sha256": "73cf85c20692be2b053f12833dfe712f3e11a7ebe7700e966b240ba211fd6199",
+      "bytes": 1334
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\original-instance-integrity.json": {
+      "sha256": "93d7891ecd32a5762c434495a2cfe9116a2a7ec7643cdabd9978dcd5eb3f4aa7",
+      "bytes": 233
+    },
+    "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\rcon-commands.jsonl": {
+      "sha256": "6c4fa9048e3a47dcea83a9dcb0f152f7e269b79ab7969841e5929076ae62c81c",
+      "bytes": 93956
+    },
+    "D:\\MC\\skycore-build\\pack-integration\\20261118T002433706162Z\\result.json": {
+      "sha256": "73418e39099579d5657577cfb72f57d951b167863c144fd17782ec55e1f0705d",
+      "bytes": 1670
+    },
+    "D:\\MC\\skycore-build\\pack-integration\\20261118T002433706162Z\\console.log": {
+      "sha256": "b9e79c2a0240d93688be018ff04ec4bccdb7bf1ad07fc71acab55a5dc08bfba9",
+      "bytes": 418997
+    },
+    "D:\\MC\\skycore-build\\pack-integration\\20261118T014936750418Z\\result.json": {
+      "sha256": "920c03625a2f52e97cf21a924897c4d5d9cb45d881028356660e9c2d50dc2ef5",
+      "bytes": 1441
+    },
+    "D:\\MC\\skycore-build\\pack-integration\\20261118T014936750418Z\\console.log": {
+      "sha256": "05ba7d65b7ec5e4c98f4d893e73a8acfa52e14b79a73a661237917962ea1b757",
+      "bytes": 424438
+    }
+  },
+  "project_files_sha256": {
+    "docs/pack/entropy-step-7-verification.md": "d3c56844acb41dd31cf0bbdf4e10de6717cde2a1afb435099c24f06438ba774e",
+    "tools/audit_mods.py": "d6e0fdb5fbb8511d44f86cd12022b68b0daa89e99bad58a25505e75a0b55ad71",
+    "tools/build_pack.py": "b1e5ce6f2c17b790f911dbec2d47bbf04d62ea927262e02f21583e4a85866073",
+    "tools/classify_client_mods.py": "2c6299b05ad2093ed82b728ac76f4f66b0b4ae2e000b4e71634a7aa1bea7cff4",
+    "tools/client_window.py": "73c0229c6704bbc8659eca92e0e7408eba0b22af513b02d06e4b717076c31576",
+    "tools/install_entropy_release.py": "72ed05b98251034e82f0e0ab48defc8143b81dda74cf5a2639f0ba6f20f49613",
+    "tools/install_skycore.py": "6aed69bd12f644dd9fc79cc74b5af2c24e6ffbcc9e6d316863208493f584d89c",
+    "tools/integration/java/dev/skypack/smoke/EntropyHazardTests.java": "88831e074db1c681cbdcf0fe9d9f105f89e9cbfa2f247c8ff82742efa4d820c8",
+    "tools/integration/java/dev/skypack/smoke/EntropyIntegrationTests.java": "deefbf060e3093e0039d00f29d09452ea52247ef67a5da6436f154b06710ef1a",
+    "tools/integration/java/dev/skypack/smoke/mixin/DedicatedGameTestMixin.java": "68af67a4a2b70926fc3ec27491f153dcfa7c019f9a9d945e4e1dd133042a2a32",
+    "tools/integration/java/dev/skypack/smoke/mixin/GameTestDiscoveryMixin.java": "afc97e25a64c119c79e6ae989466409a2eb4a2eb89e7a77139718f0a0c335438",
+    "tools/integration/java/dev/skypack/smoke/PackIntegrationTests.java": "6f53c005da862199b3af545b91298542eb6bc43b104a99546927c21c845291cb",
+    "tools/qa_server_readonly.js": "e92e557e3b738923f7906f50198f5bcb8bb55459c10988e41d7caa43180f9968",
+    "tools/repair_anvil_bridge.py": "cd7670299e119c24fe589b32e3053c93a7e189a0b7b9d9cd771760ec1f8effda",
+    "tools/run_dedicated_entropy_qa.py": "4db3636705f0875394d5c14f1ce484ca2989b965183492dd90264ba546cc7fb2",
+    "tools/run_server_integration.py": "f9a4d4293af3db6c6b51469d31266fb19ced2b97df24d543c0810ff72c5194d7",
+    "tools/server-integration.init.gradle": "1569d9063e42c22226f8a061ecaeda47ce29bb5729e33a813885d82916035988",
+    "tools/test_entropy_player.py": "076cbcbe26d4f407ad35e4414f5a681a7b498365908aac83eafccfa50fe885db",
+    "tools/test_entropy_unloaded.py": "cf157fa12e1c4b724f22b8f881e328665995da1a48c4f89d09e59f896fd6f4bd",
+    "tools/validate_entropy_pack.py": "ef17e33f6dc9be76a074923358fe67c58dc6ebba3783ad73b54919725154c6eb",
+    "tools/validate_pack.py": "f60bd321e444b53f6f660673bf31382694138061504b61e79e7775f9d9878001"
+  },
+  "loopback_qa_ports_closed": {
+    "25574": true,
+    "25575": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "0_2_1_installed_isolated_pack_regression_passed",
+  "installed_baseline": {
+    "version": "0.2.0",
+    "sha256": "9ca61d7836447ed7aec5fda7e1957a3d14cc81e6afa7fec396d33b0807e5ebc8",
+    "independent_review": "reject",
+    "historical_report": "docs/pack/mainline-verification.json",
+    "counts_are_historical_only": true
+  },
+  "repair_candidate": {
+    "version": "0.2.1",
+    "sha256": "5d0f32ffa21991797d8b60c504432dc9f547f4d0ff599ac678da8f73d9a1e2a5",
+    "bytes": 300046,
+    "source": "D:/MC/skycore-build/pack-review-fixes/release/skycore-0.2.1-neoforge-1.21.1.jar",
+    "verification": "D:/MC/skycore-build/pack-review-fixes/release/verification.json",
+    "checksums": "D:/MC/skycore-build/pack-review-fixes/release/SHA256SUMS",
+    "installed_file": "minecraft/mods/skycore-0.2.1-neoforge-1.21.1.jar"
+  },
+  "new_verification": {
+    "legacy_vanilla_portal_gates_and_two_team_routing": "passed_pack_rerun",
+    "rain_restored_then_4800_day_tick_refinement": "passed_pack_rerun",
+    "storm_restored_then_4800_day_tick_refinement": "passed_pack_rerun",
+    "corrupt_ledger_fail_closed_without_rewrite_or_region_change": "passed_upstream_probes_and_pack_hash_recheck",
+    "valid_0_2_0_ledger_restart_compatibility": "passed_pack_rerun"
+  },
+  "pack_retest": {
+    "minecraft": "1.21.1",
+    "neoforge": "21.1.265",
+    "server_jars_including_skycore_excluding_test_fixture": 265,
+    "client_connection": "negotiated_embedded_mock_players",
+    "scope": "D:/MC/skycore-build/pack-review-fixes/pack-retest-0.2.1-20261122T121904812Z/scope.json",
+    "cases": "D:/MC/skycore-build/pack-review-fixes/pack-retest-0.2.1-20261122T121904812Z/cases.json",
+    "first_exit": "D:/MC/skycore-build/pack-review-fixes/pack-retest-0.2.1-20261122T121904812Z/exit-first.json",
+    "clean_restart_exit": "D:/MC/skycore-build/pack-review-fixes/pack-retest-0.2.1-20261122T121904812Z/exit-clean-restart.json",
+    "migration_restart": "D:/MC/skycore-build/pack-review-fixes/pack-retest-0.2.1-20261122T121904812Z/pack-migration-restart.json",
+    "refinement": {
+      "batches": 2,
+      "continuous_eligible_day_ticks_per_batch": 4800,
+      "dropper_inputs_per_batch": 1,
+      "hopper_outputs_per_batch": 1
+    }
+  },
+  "ledger_fault_evidence": {
+    "upstream_results": "D:/MC/skycore-build/pack-review-fixes/core-native-0.2.1/fault-cases.json",
+    "passed_entry_refusal_probes": 6,
+    "pack_recomputed_ledger_and_existing_region_hashes": true,
+    "pack_reran_fault_servers": false
+  },
+  "core_regression": {
+    "junit_passed": 15,
+    "gametest_passed": 27,
+    "journey_passed": 5,
+    "weather_cycle_active_ticks": { "wet": 1200, "clear": 34800 },
+    "natural_daylight": {
+      "storm_ticks_observed": 1199,
+      "continuous_day_ticks": 4800,
+      "paused_offline": true,
+      "phase_and_fuel_persisted_across_restart": true
+    }
+  },
+  "pack_data_compatibility": {
+    "date": "2026-11-23",
+    "skycore_sha256": "5d0f32ffa21991797d8b60c504432dc9f547f4d0ff599ac678da8f73d9a1e2a5",
+    "guarded_loot_tables": 28,
+    "verified_formal_save_file_hashes": 170,
+    "node_tests_passed": 34,
+    "generated_files_checked": 21,
+    "entropy_and_pack_static_checks_passed": true,
+    "data_fixes": {
+      "recipe_and_tag_probe": "D:/MC/skycore-build/pack-review-fixes/pack-data-fix-20261123/data-probe-result.json",
+      "dedicated_exit": "D:/MC/skycore-build/pack-review-fixes/pack-data-fix-20261123/exit-priority-fix.json",
+      "graphical_client_log": "D:/MC/skycore-build/pack-review-fixes/pack-data-fix-20261123/client-final.log",
+      "graphical_client_exit": "D:/MC/skycore-build/pack-review-fixes/pack-data-fix-20261123/client-final-exit.json"
+    },
+    "pigments": {
+      "conditional_recipe_count": 16,
+      "active_with_stock_empty_tags": 0,
+      "active_colors_after_test_tag_reload": ["black"],
+      "original_amount_per_recipe": 64,
+      "probe": "D:/MC/skycore-build/pack-review-fixes/pack-pigment-fix-20261123/pigment-qa.json",
+      "dedicated_log": "D:/MC/skycore-build/pack-review-fixes/pack-pigment-fix-20261123/console-pigments.log",
+      "dedicated_exit": "D:/MC/skycore-build/pack-review-fixes/pack-pigment-fix-20261123/exit-pigments.json",
+      "graphical_client_log": "D:/MC/skycore-build/pack-review-fixes/pack-pigment-fix-20261123/client.log",
+      "graphical_client_exit": "D:/MC/skycore-build/pack-review-fixes/pack-pigment-fix-20261123/client-exit.json"
+    }
+  },
+  "evidence_directory": "D:/MC/skycore-build/pack-review-fixes",
+  "backup": "D:/MC/skycore-build/pack-review-fixes/instance-backup/verified.json",
+  "core_source_edits_by_pack_member": false,
+  "formal_saves_used_for_qa": false,
+  "natural_entropy_enabled": false,
+  "full_pack_release_acceptance": false,
+  "baseline_reproduction": {
+    "sha256": "9ca61d7836447ed7aec5fda7e1957a3d14cc81e6afa7fec396d33b0807e5ebc8",
+    "negative_control": true,
+    "candidate_acceptance": false,
+    "legacy_nether_locked_teams_entered_shared_dimension": true,
+    "rain_refinement_stall_observed_case_ticks": 6061,
+    "completed_fuel_batches": 0,
+    "report": "D:/MC/skycore-build/pack-review-fixes/baseline-negative-results.json",
+    "invalid_portal_frame_attempt_excluded": true
+  },
+  "preparation": {
+    "external_full_pack_runtime_prepared": true,
+    "native_portal_and_day_refinement_fixture_compiles": true,
+    "malformed_ledger_injector_prepared": true,
+    "preservation": "D:/MC/skycore-build/pack-review-fixes/preparation-preservation.json"
+  }
+}

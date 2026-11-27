@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "status": "installed_mainline_runtime_verified_with_limits",
+  "version": "0.2.0",
+  "sha256": "9ca61d7836447ed7aec5fda7e1957a3d14cc81e6afa7fec396d33b0807e5ebc8",
+  "at_utc": "2026-11-22T01:13:41.982409+00:00",
+  "junit": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "existing_gametests": {
+    "passed": 27,
+    "failed": 0
+  },
+  "journey_native_tests": [
+    {
+      "name": "worlds_gates_legacy_shelter",
+      "passed": true,
+      "seconds": 3.85
+    },
+    {
+      "name": "team_change_ejection",
+      "passed": true,
+      "seconds": 1.66
+    },
+    {
+      "name": "supply_offline_sides",
+      "passed": true,
+      "seconds": 3.57
+    },
+    {
+      "name": "physical_rituals_six_paid_trades",
+      "passed": true,
+      "seconds": 94.21
+    }
+  ],
+  "node": {
+    "passed": 34,
+    "failed": 0
+  },
+  "static": {
+    "chapters": 6,
+    "quests": 33,
+    "generated_files": 21,
+    "full_core_custom_recipes": 84
+  },
+  "verified": [
+    "64 stable team world groups / 192 dimension codecs",
+    "team world entry, Nether and End milestone gates, actual denied cross-team teleport",
+    "real FTB team change closes containers, ejects to new world and preserves separate records",
+    "native ritual preconditions, blocked outputs, open sky and committed products",
+    "actual team rain isolation, cold biome, moss, six owned animals, cognition, owned villager and six paid native merchant transactions",
+    "online fuel consumption and full-team offline pause",
+    "same QA save disk restart: civilization, world slot, cold biome and pending frost core",
+    "production official server / full client: actual chapter-one processing and tree, real gem ascent, rain/snow and FTB task synchronization",
+    "final production JAR cold restart, client reconnect and unchanged records",
+    "FTB Chunks default prohibits offline force loading"
+  ],
+  "fixture_limits": [
+    "Native full-chain tests provide chapter-one prerequisites, ritual materials and professions. They do not prove a full survival craft-through.",
+    "Real client receives QA recipe inputs and later ordinary task items; the introductory guide task is acknowledged with the FTB admin command.",
+    "Native long-chain flight test simulates the client ascent report; the independent full client also verifies real levitation and authoritative first_flight."
+  ],
+  "not_accepted": [
+    "Independent channel review: card 6835646f-03a9-4546-a0da-3f542ba73bd6 awaits confirmation; no pass claimed",
+    "20-40 player / ten-team long-duration performance",
+    "All third-party recipe bypasses, logistics, transfer devices and load tickets",
+    "Full one-hour real-time crop/breeding/restock decline matrix and modded growth accelerators",
+    "Full modpack release acceptance"
+  ],
+  "preservation": {
+    "original_save_files_unchanged": 170,
+    "other_mods_unchanged": true,
+    "active_top_level_jars": 286,
+    "natural_entropy_enabled": false
+  },
+  "retained_failures": [
+    {
+      "file": "native-server-first.log",
+      "cause": "Simulated-client keepalive, next-tick weather observation and cold chunk ticking assumptions corrected in QA fixtures; original failures retained"
+    },
+    {
+      "file": "native-restart.log",
+      "cause": "Unloaded biome query used generator fallback; target chunk now loaded before disk check, later actual restart passes"
+    },
+    {
+      "file": "production/console-first.log",
+      "cause": "First controller log decoding failed on mixed encoding after shutdown; raw console retained. Later controller records exit code before decoding with replacement"
+    },
+    {
+      "file": "client-release-thread.txt",
+      "cause": "Startup sampling while client was transforming mod classes; no deadlock inferred"
+    },
+    {
+      "file": "client-sky-first.png",
+      "cause": "Initial QA facing direction pointed above the rock; corrected test camera and verified actual interaction"
+    },
+    {
+      "cause": "Storm-core placeholder texture referred to a nonexistent item sprite; replaced with vanilla fire_charge before final JAR"
+    }
+  ],
+  "evidence_files": [
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\final-build-guards.log",
+      "sha256": "6a6ea6e1e70fdb9a60f23717fcd1e88fb09612dd76564684d8b396ba08d2d9b3"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\gametest-guards.log",
+      "sha256": "827fcbc3bccb70bc196dfc8a7403daf64b56c314e11b6d8b2f3df402df0140a9"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\native-guards.log",
+      "sha256": "773dbfecbeba4fdecb2175bd76b0e5a226bb1032db107bb157800d9cc146b16c"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\native-tests.json",
+      "sha256": "5f2f9969139416eae4872f18f43b5f4bb8659b0ec74126a5c5ee9fd5bfb37e0d"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\node-tests-all.log",
+      "sha256": "d352f711bcbb0579596b016659bdc58fd6f723aecae6e5565620ff4df46e4bbb"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\static-validation-final.log",
+      "sha256": "28947efd4aaa3ff80a2cebfa3d49296ea42bdf302ae94d0f6b95119015e2ebe4"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\install-result.json",
+      "sha256": "02d098e7bcdcdd6192da88d6d86cdbdddb03219463d6f1cf43ecbf350866faa7"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\release-client-proof.json",
+      "sha256": "5717dd24732ed489f5dc39298c5fca27a21b74d21fd10009117c7d7f0577f60e"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\production\\console-release.log",
+      "sha256": "a74b3cc4fe86a5c7e95dcc054059e750704d09d3eedb9d8bfe7f564217710bf1"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\production\\process-exit-release.json",
+      "sha256": "124fd50cb6d223cdd18fedc166d00af7254199b6e6dedf9be82f71db87af6d01"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\production\\exit-release.json",
+      "sha256": "db14a2fe507ccaad851359129daef4139d55807c5d89f45b2da05da141e5bf5a"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\production\\scope.json",
+      "sha256": "88e42fa4929c32a35da7d82ab5bdd77914359d3fe2050474b48e944a4351665a"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\production\\rcon-commands.jsonl",
+      "sha256": "451ceabe11423640c1d04a16bcbb3f9b4186fe2bef56bc9448ffa389a89913ac"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-release.log",
+      "sha256": "9e63a87fb617f06d55a168eba8adc084d8bebf295665ce4e2f49bde5a186cd1f"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-sky-platform.png",
+      "sha256": "754c9ca34ed718dac03320af47e47a09a3258aae2059960092bfdcc4461a78da"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-flight.png",
+      "sha256": "3db14cabc68c8c02099310a2ffc0d08ec5a4d1bf1e68c35b0c29ee880b0b556e"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-rain.png",
+      "sha256": "bc13e69bc24dd4a75851eedb6f8b7797a9e6e204dbfdb081101ff7e0a13d1d2a"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-snow.png",
+      "sha256": "f4c897b66047c72a58a5a9c9a97f9c8eb514e9f5627a605e274a54c26f0d1032"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-quests.png",
+      "sha256": "7113d02623ed154abac292efaf8b7bafdecb1b3afe5431c5730423c1712b2e8e"
+    },
+    {
+      "file": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\client-release.png",
+      "sha256": "89ed675a697a62c87ba7044238bc127154344ee369c3c58fb4968d2c0bbfa295"
+    }
+  ],
+  "changes": "D:\\MC\\skycore-build\\pack-mainline-0.2.0\\changed-instance-files.json",
+  "guide": "docs/pack/mainline-guide.md"
+}

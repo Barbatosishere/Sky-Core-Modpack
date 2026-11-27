@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "repairs": [
+    {
+      "schema_version": 1,
+      "status": "legacy_bridge_archived",
+      "reason": "anvilcraft_kubejs requires anvilcraft [1.5.0,1.5.9999), installed anvilcraft is 1.6.0+snapshot.2906",
+      "from": "minecraft/mods/anvilcraft_kubejs-neoforge-1.21.1-1.0.0+build.8.jar",
+      "to": "minecraft/mods-disabled/anvilcraft_kubejs-neoforge-1.21.1-1.0.0+build.8.jar",
+      "sha256": "1b5ea7e6e73e2e3ab0e8addc42b40ef1f97a1f69e677c63a258acf3497c9b6e0",
+      "gameplay_data_definitions_in_legacy_jar": 0,
+      "other_declared_dependents": [],
+      "pack_scripts_using_legacy_bridge": [],
+      "rollback": "Move the archived JAR back only after selecting a compatible AnvilCraft/bridge combination; otherwise the original startup failure returns.",
+      "native_1_6_plugin_declared": "dev.dubhe.anvilcraft.integration.kubejs.AnvilCraftKubeJsPlugin",
+      "native_plugin_behavior_verified": false
+    },
+    {
+      "schema_version": 1,
+      "status": "legacy_bridge_archived",
+      "reason": "AnvilCraftTransducers 0.1-beta fails mod construction with NoClassDefFoundError dev/anvilcraft/lib/config/ConfigManager against AnvilCraft 1.6 / AnvilLib 2",
+      "from": "minecraft/mods/anvilcrafttransducers-neoforge-0.1-beta.jar",
+      "to": "minecraft/mods-disabled/anvilcrafttransducers-neoforge-0.1-beta.jar",
+      "sha256": "363cef93ab6855b798591b2e5698b112bf980e2d7fa52552e306a539a5ca4104",
+      "other_declared_dependents": [],
+      "pack_scripts_using_legacy_bridge": [],
+      "rollback": "Move the archived JAR back only after selecting a compatible AnvilCraft/bridge combination; otherwise the original startup failure returns."
+    },
+    {
+      "schema_version": 1,
+      "status": "legacy_bridge_archived",
+      "reason": "Applied Astralsorcery 0.5.0 altar mixin expects java.util.Map but Astral Sorcery 2.0.3.59 uses java.util.Set; its altar recipes also use an obsolete schema",
+      "from": "minecraft/mods/appliedas-0.5.0.jar",
+      "to": "minecraft/mods-disabled/appliedas-0.5.0.jar",
+      "sha256": "5d666d554d9323b4f335f53e772c96757b723362239ca03bcb461b0c9d0318c6",
+      "other_declared_dependents": [],
+      "pack_scripts_using_legacy_bridge": [],
+      "rollback": "Move the archived JAR back only after selecting a compatible Astral Sorcery/bridge combination; otherwise the original failure returns."
+    }
+  ],
+  "recipe_workarounds": [
+    {
+      "source_jar": "minecraft/mods/bblcompat-1.21.1-5.6.8.jar",
+      "affected_recipe_prefix": "bblcompat:mekanism/pigment_extracting/color_tags/",
+      "count": 16,
+      "script": "minecraft/kubejs/server_scripts/skypack/05_compatibility.js",
+      "reason": "Mekanism 10.7.19 incomplete recipe scan calls Ingredient.getValues on a single-child NeoForge intersection and crashes if the underlying tag is empty",
+      "change": "Replace each single-child intersection by the identical vanilla tag ingredient; retain all recipe IDs, input count 1 and chemical output amount 64",
+      "source_equivalence_verified_by": "tools/validate_pack.py",
+      "failure_log": "D:/MC/skycore-build/pack-integration/20261115T184358707603Z/console.log",
+      "rollback": "Remove 05_compatibility.js only after installing a compatible upstream combination."
+    }
+  ]
+}

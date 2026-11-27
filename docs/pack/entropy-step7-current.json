@@ -1,0 +1,17 @@
+{
+  "evidence_directory": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z",
+  "server_evidence_directory": "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z",
+  "instance": "D:\\MC\\PrismLauncher_minecraft\\1.21.1(1)",
+  "core_version": "0.1.1",
+  "qa_world_directory": "D:\\MC\\skycore-build\\dedicated-entropy-step7\\20261118T002703216435Z\\game\\worlds\\entropy-qa",
+  "status": "integration_passed_readonly_review_pending",
+  "client_jvms": [
+    43148,
+    43160
+  ],
+  "client_exit_codes": [
+    0,
+    0
+  ],
+  "original_saves_modified": false
+}

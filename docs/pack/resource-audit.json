@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "note": "Static candidate recipes only. Conditions, tags, loot, Java-generated recipes and machine execution need in-game verification. Surviving storage conversions are not necessarily bypasses.",
+  "sources": [
+    {
+      "jar": "AdvancedAE-1.6.12-1.21.1.jar",
+      "recipe_id": "advanced_ae:quartzcrystal",
+      "type": "advanced_ae:reaction",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "ae2lt-2.1.4-beta3.jar",
+      "recipe_id": "ae2lt:crystal_catalyzer/quartz_block",
+      "type": "ae2lt:crystal_catalyzer",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_certus_quartz_bricks",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_chiseled_certus_quartz",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_smooth_certus_quartz_block",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_cut_certus_quartz_block",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_certus_quartz_pillar",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:misc/deconstruction_certus_quartz_block",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:network/blocks/inscribers",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "ae2:inscriber"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:network/crafting/cpu_crafting_unit",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "ae2:crafting_unit"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "appliedenergistics2-19.2.20.jar",
+      "recipe_id": "ae2:transform/certus_quartz_crystals",
+      "type": "ae2:transform",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "bblcompat-1.21.1-5.6.8.jar",
+      "recipe_id": "bblcompat:cloche/mysticalagriculture/inferium_seed",
+      "type": "cloche:cloche",
+      "outputs": [
+        "mysticalagriculture:inferium_seeds"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "casting-1.21.1-2.3.16.jar",
+      "recipe_id": "casting:solidifier/certus_quartz/crystal",
+      "type": "casting:solidifier",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": true
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:mixing/andesite_alloy_from_zinc",
+      "type": "create:mixing",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:mixing/andesite_alloy",
+      "type": "create:mixing",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:crafting/materials/andesite_alloy_from_zinc",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:crafting/materials/andesite_alloy",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:crafting/materials/andesite_alloy_from_block",
+      "type": "minecraft:crafting_shapeless",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "recipe_id": "create:sequenced_assembly/precision_mechanism",
+      "type": "create:sequenced_assembly",
+      "outputs": [
+        "create:andesite_alloy"
+      ],
+      "removed_by_pack": false,
+      "conditional": false
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/flint/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/iron/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/golden/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/string/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/netherite/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:sieve/sand/diamond/certus_quartz_crystal",
+      "type": "exdeorum:sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/flint/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/iron/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/golden/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/string/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/netherite/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "exdeorum-3.12.jar",
+      "recipe_id": "exdeorum:compressed_sieve/sand/diamond/certus_quartz_crystal",
+      "type": "exdeorum:compressed_sieve",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": true,
+      "conditional": true
+    },
+    {
+      "jar": "Mekanism-1.21.1-10.7.19.85.jar",
+      "recipe_id": "mekanism:metallurgic_infuser",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "mekanism:metallurgic_infuser"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "MysticalAgriculture-1.21.1-8.0.29.jar",
+      "recipe_id": "mysticalagriculture:essence/appliedenergistics2/certus_quartz",
+      "type": "crafting_shaped",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": true
+    },
+    {
+      "jar": "MysticalAgriculture-1.21.1-8.0.29.jar",
+      "recipe_id": "mysticalagriculture:inferium_seeds",
+      "type": "crafting_shaped",
+      "outputs": [
+        "mysticalagriculture:inferium_seeds"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "MysticalAgriculture-1.21.1-8.0.29.jar",
+      "recipe_id": "mysticalagriculture:prosperity_seed_base",
+      "type": "crafting_shaped",
+      "outputs": [
+        "mysticalagriculture:prosperity_seed_base"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "occultism-1.21.1-neoforge-1.227.0.jar",
+      "recipe_id": "occultism:crafting/golden_sacrificial_bowl",
+      "type": "minecraft:crafting_shaped",
+      "outputs": [
+        "occultism:golden_sacrificial_bowl"
+      ],
+      "removed_by_pack": true,
+      "conditional": false
+    },
+    {
+      "jar": "productivebees-1.21.1-13.14.0.jar",
+      "recipe_id": "productivebees:centrifuge/ae2/honeycomb_spacial",
+      "type": "productivebees:centrifuge",
+      "outputs": [
+        "ae2:certus_quartz_crystal"
+      ],
+      "removed_by_pack": false,
+      "conditional": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "command": [
+      "python",
+      "-B",
+      "tools/build_pack.py",
+      "--check"
+    ],
+    "exit_code": 0,
+    "log": "docs/pack/entropy-step-3-evidence/review-1/01-check.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "tools/validate_pack.py"
+    ],
+    "exit_code": 0,
+    "log": "docs/pack/entropy-step-3-evidence/review-1/02-check.log"
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "tools/validate_entropy_pack.py"
+    ],
+    "exit_code": 0,
+    "log": "docs/pack/entropy-step-3-evidence/review-1/03-check.log"
+  },
+  {
+    "command": [
+      "node",
+      "--test",
+      "tools/milestone_bridge.test.cjs",
+      "tools/entropy_content.test.cjs"
+    ],
+    "exit_code": 0,
+    "log": "docs/pack/entropy-step-3-evidence/review-1/04-check.log"
+  },
+  {
+    "command": [
+      "java",
+      "-cp",
+      "minecraft/mods/rhino-2101.2.8-build.91.jar",
+      "tools/CheckRhinoSyntax.java",
+      "minecraft/kubejs/server_scripts/skypack/20_milestone_bridge.js"
+    ],
+    "exit_code": 0,
+    "log": "docs/pack/entropy-step-3-evidence/review-1/05-check.log"
+  }
+]

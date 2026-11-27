@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "step": 3,
+  "status": "pack_content_delivered_pending_readonly_review_and_entropy_runtime_qa",
+  "verified_at_utc": "2026-11-17T04:56:31.157615+00:00",
+  "pack_root": "D:\\MC\\PrismLauncher_minecraft\\1.21.1(1)",
+  "contract_source": "E:\\mods\\Sky Core\\contracts\\entropy-shelter.v1.json",
+  "contract_sha256": "a6e4740169a24c1232fed04e17ab8f3ad9eb66b5d412f6113a18505df5d22076",
+  "backup": "D:\\MC\\skycore-build\\pack-entropy-step3-backup\\20261117T003913Z",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/build_pack.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "docs/pack/entropy-step-3-evidence/review-1/01-check.log"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/validate_pack.py"
+      ],
+      "exit_code": 0,
+      "log": "docs/pack/entropy-step-3-evidence/review-1/02-check.log"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/validate_entropy_pack.py"
+      ],
+      "exit_code": 0,
+      "log": "docs/pack/entropy-step-3-evidence/review-1/03-check.log"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/milestone_bridge.test.cjs",
+        "tools/entropy_content.test.cjs"
+      ],
+      "exit_code": 0,
+      "log": "docs/pack/entropy-step-3-evidence/review-1/04-check.log"
+    },
+    {
+      "command": [
+        "java",
+        "-cp",
+        "minecraft/mods/rhino-2101.2.8-build.91.jar",
+        "tools/CheckRhinoSyntax.java",
+        "minecraft/kubejs/server_scripts/skypack/20_milestone_bridge.js"
+      ],
+      "exit_code": 0,
+      "log": "docs/pack/entropy-step-3-evidence/review-1/05-check.log"
+    }
+  ],
+  "script_tests_passed": 26,
+  "native_legacy_tests_passed": 2,
+  "native_command": [
+    "python",
+    "-B",
+    "tools/run_server_integration.py",
+    "--legacy-core"
+  ],
+  "native_evidence_directory": "D:\\MC\\skycore-build\\pack-integration\\20261117T045351791250Z",
+  "native_result": {
+    "exit_code": 0,
+    "passed": true,
+    "original_changed_files": [],
+    "entropy_runtime_acceptance": false,
+    "mode": "legacy_core_compatibility",
+    "excluded_client_jars": [
+      "BetterPingDisplay-1.21.1-1.1.jar",
+      "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "I18nUpdateMod-3.7.0-all.jar",
+      "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+      "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "createbetterfps-1.21.1-1.1.5.jar",
+      "createjeicompat-1.0.3.jar",
+      "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "jecharacters-1.21.1-neoforge-4.5.30.jar",
+      "jeimultiblocks-1.21.1-1.0.6.jar",
+      "mafglib-0.4.3+mc1.21.1.jar",
+      "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "tweakerge-0.4.3+mc1.21.1.jar"
+    ],
+    "fixture_core_state": "controlled QA state for projection; real chain tested separately"
+  },
+  "recipe_definitions": {
+    "core_absent": 52,
+    "legacy_core": 64,
+    "entropy_core_static": 67
+  },
+  "chapters": 6,
+  "quests": 33,
+  "legacy_layout_preserved": true,
+  "natural_dimensions": [],
+  "protected_files_checked": 741,
+  "protected_changed_files": [],
+  "jar_installed": false,
+  "existing_saves_modified": false,
+  "core_source_modified": false,
+  "entropy_runtime_acceptance": false,
+  "graphical_client_acceptance": false,
+  "notes": [
+    "Actual dedicated server uses original enabled release JARs with 21 cataloged client-only files excluded only from QA classpath.",
+    "Legacy Java API missing entropyRuntimeReady is caught once; legacy synchronization continued in real Rhino.",
+    "Non-fatal upstream diagnostics include missing AnvilCraft plugin, better_lib language JSON, optional recipes/tags, and empty BBL tags; no other mods modified.",
+    "Native legacy core state was a controlled QA fixture for display projection; new entropy behavior and the physical bootstrap were not tested by these two GameTests."
+  ],
+  "remaining": [
+    "Step 5 read-only pack review and responsibility-owned fixes.",
+    "Step 6 reviewed entropy release handover; step 7 backup/hash-checked installation; current install_skycore.py only accepts old 0.1.0 release.",
+    "Step 7 real new-core dedicated server plus original-instance graphical client and complete JVM restart in new independent QA saves.",
+    "Step 7 dual-output blockage, actual production/supply tasks, no-wood/water/electricity chain, boundaries/overlaps/removal, permissions, hazards/anti-entropy stone, offline/unload/restart and budget checks.",
+    "Step 8 final independent review. Ecology decay/climate executor, independent team worlds/64 slots/platforms/portals/trade remain out of scope."
+  ],
+  "changed_file_sha256": {
+    "docs/pack/README.md": "c4e9c2a84e213914ffe92eb01bbd0eb804c9da23628ee8360446991cb9a81bf7",
+    "docs/pack/chapter-1-mapping.md": "191d06f05fb6b3dbbbc7826ef4dfa1a82870ef67140d5d1f83904789c230fa91",
+    "docs/pack/core-contract.json": "2b2e817ba7293407f32ac42dde9a1a1a291195bdbb33fc80d370497530b50f8e",
+    "docs/pack/core-integration.md": "b575ca9c0e9489b38a852254ed5c0b40d3fc7526d68c92ef6d05ca7e215fb221",
+    "docs/pack/entropy-information.json": "6eb0c7056a535b3966b9686cba740d4aed2880cb64ed6390fde45fd48b3cc229",
+    "docs/pack/entropy-integration.md": "ab7ea71dab81018f68f4df49d15a2e4980a80067b0b33542e5c9d7f9325a8baf",
+    "docs/pack/entropy-legacy-baseline.json": "08bd247200b26979841355e1f3c783eb71900b37adb7c1b65f4895efb4b0589c",
+    "docs/pack/entropy-step-3-evidence/01-check.log": "3adb976c76ef665b01364b4ae4802d62d1684f13f208aaa2433233d322ef5aac",
+    "docs/pack/entropy-step-3-evidence/02-check.log": "70fb28997400f03441979fc145622c02337cf020452a2e106a41aba15ecdd130",
+    "docs/pack/entropy-step-3-evidence/03-check.log": "7022cee65f39a6c78e5240f81bb02f31a2829eb9db09a2151db314004e8461df",
+    "docs/pack/entropy-step-3-evidence/04-check.log": "a22704358889688b8b698e4709850fc9c2e4f367778b15c56c4a50211ff9bc9c",
+    "docs/pack/entropy-step-3-evidence/05-check.log": "aa60212ed4f799afac4486bd27f0666dfed7ee9f65d19c775fba3492c2567289",
+    "docs/pack/entropy-step-3-evidence/legacy-native-result.json": "aeee15076597fbc963f9ac2a78fe1c68d133630f8a3480b51cdb6e97d251a1eb",
+    "docs/pack/entropy-step-3-evidence/review-1/01-check.log": "3adb976c76ef665b01364b4ae4802d62d1684f13f208aaa2433233d322ef5aac",
+    "docs/pack/entropy-step-3-evidence/review-1/02-check.log": "70fb28997400f03441979fc145622c02337cf020452a2e106a41aba15ecdd130",
+    "docs/pack/entropy-step-3-evidence/review-1/03-check.log": "7022cee65f39a6c78e5240f81bb02f31a2829eb9db09a2151db314004e8461df",
+    "docs/pack/entropy-step-3-evidence/review-1/04-check.log": "a0446bb774e4453aa7ff898b2af7e6021c2ebf071bdc0b7f7731b7d091b7993e",
+    "docs/pack/entropy-step-3-evidence/review-1/05-check.log": "b6ebe8868cee4a500296c4812e2d0e13f6a4c331c2c1f6db2d16b3bfb29f43e4",
+    "docs/pack/entropy-step-3-evidence/review-1/before-fix-regression.log": "9b89fc7dd3d2f4af7e99dcb65db315c5e8e82debab8cc1720ccb86d018a37f3a",
+    "docs/pack/entropy-step-3-evidence/review-1/checks.json": "ee25641f397e99aeadce5db772f9d430c5a5cd6c90c94139657e404a766d72dc",
+    "docs/pack/entropy-step-3-evidence/review-1/final-native-result.json": "aeee15076597fbc963f9ac2a78fe1c68d133630f8a3480b51cdb6e97d251a1eb",
+    "docs/pack/entropy-step-3-evidence/review-1/intermediate-ftb-short-circuit.log": "318ca8d3c7657f812a271b5a6a8b6940cc88bfd4091616994d327f8d6e4ec972",
+    "docs/pack/entropy-step-3-evidence/review-1/intermediate-native-result.json": "67790698bacca64d08b29c409c9d155167204d8c5ca5e8a7aa360de27e720e80",
+    "docs/pack/first-chapter-playtest.md": "3fca2ee624d6f1ef142d305a5076e42fe420d581e6154be48f8633115ce0dba8",
+    "docs/pack/milestone-mapping.json": "5adcec9aa1923d9a056e66ced867b7ee568da8de872c7ec40ca75936d4239ba0",
+    "docs/pack/progression.json": "fdeb21fea0f1b55c1e456987175d31bd1ca0243997a29abf7b54aba9deec1bc3",
+    "docs/pack/skycore-entropy-shelter.v1.json": "a6e4740169a24c1232fed04e17ab8f3ad9eb66b5d412f6113a18505df5d22076",
+    "minecraft/config/ftbquests/quests/chapters/01_sky_and_tree.snbt": "06fb65b89e0eacb8b52063de57a5a6f7158b73aa3f37d083865f70fde431b0f0",
+    "minecraft/config/ftbquests/quests/lang/en_us.snbt": "0940084d4a3153f209f6c37b338f2b8a1666f1cba5f201672ac02e398313f1a2",
+    "minecraft/config/ftbquests/quests/lang/zh_cn.snbt": "0940084d4a3153f209f6c37b338f2b8a1666f1cba5f201672ac02e398313f1a2",
+    "minecraft/defaultconfigs/skycore-server.toml": "9992af2fd681294061037aa33e2c2506986b1b1cd2e7a1a7ab5c962a3000afe5",
+    "minecraft/kubejs/client_scripts/10_entropy_information.js": "0dcb637066bd97f76bfdf7217da05c88ca181972d06c34c7da2a22658a0b88a5",
+    "minecraft/kubejs/server_scripts/skypack/01_entropy_shelter.js": "edf4153e9ed1d8bb636ff1eba024155d493388c5b77a9f86b2219b943dbb206f",
+    "minecraft/kubejs/server_scripts/skypack/20_milestone_bridge.js": "2a4ea065c6ffff49bb2da4da580bee4adcc5ccc762dbd214a6efa099ad9700bb",
+    "tools/build_pack.py": "06dc7d045af9a025467f85ff1b83543f123dcb16640ac652d5f2fceb852b4bf6",
+    "tools/check_recipes.cjs": "15853f7a4e53f9ce034ab98c96a9b7ea81821a9ab98169f1aa38894a466a9132",
+    "tools/entropy_content.test.cjs": "1c7cf81be5d6fa4643db40f34e4eda004e3c2f3882da4dcb749111ca2d60d1f9",
+    "tools/integration/java/dev/skypack/smoke/PackIntegrationTests.java": "c0b50eef5ec8b8448f2f0cac45bc2682ec91fd829f91a4f3c5a72bb1199424d2",
+    "tools/milestone_bridge.js.in": "b5bbe392d94837af203118dc81e20184d6ec32d94764ef0e97c13f6ec80b922b",
+    "tools/milestone_bridge.test.cjs": "1cdd2b6d87dffe13325b1c0934e7082f99fc20a1bda047b10e05c4f6a7d1cba8",
+    "tools/run_server_integration.py": "5f0f6888308b2642ec47c4313073e84475bca22caaeeefead4fd7c5234ed0b3c",
+    "tools/validate_entropy_pack.py": "ef17e33f6dc9be76a074923358fe67c58dc6ebba3783ad73b54919725154c6eb",
+    "tools/validate_pack.py": "f60bd321e444b53f6f660673bf31382694138061504b61e79e7775f9d9878001"
+  },
+  "initial_native_evidence_directory": "D:\\MC\\skycore-build\\pack-integration\\20261117T004545177018Z",
+  "review_fixes": [
+    {
+      "round": 1,
+      "issue": "P2: missing optional entropy evidence cleared valid legacy chapter completion timestamps",
+      "change": "Reset false task evidence; clear stale quest only if allTasksCompleted is false, then clear chapter only if required child progression is below 100. FTB excludes optional quests from chapter progression.",
+      "native_api_caveat": "Quest.getRelativeProgressFromChildren short-circuits on its completed flag. Final implementation uses Quest.allTasksCompleted, then Chapter.getRelativeProgressFromChildren.",
+      "regression_scenarios": [
+        "All required chapter tasks and all six legacy milestones completed, no new evidence: login/multiple polls/reload preserve legacy progress and chapter.",
+        "Only produced evidence, or only supplied evidence: login/multiple polls/reload preserve legacy progress and chapter.",
+        "False optional task with progress and stale optional parent with zero task progress are repaired while valid chapter remains.",
+        "Existing foreign required task/quest/chapter merge corrections remain; native test preserves original legitimate completion timestamp."
+      ],
+      "new_regression_tests": 5,
+      "bridge_tests_passed": 22,
+      "content_tests_passed": 4,
+      "pre_fix_failures": 5,
+      "pre_fix_log": "docs/pack/entropy-step-3-evidence/review-1/before-fix-regression.log",
+      "intermediate_node_log": "docs/pack/entropy-step-3-evidence/review-1/intermediate-ftb-short-circuit.log",
+      "intermediate_native_evidence": "D:/MC/skycore-build/pack-integration/20261117T045143108683Z",
+      "intermediate_native_result": "docs/pack/entropy-step-3-evidence/review-1/intermediate-native-result.json",
+      "intermediate_failure": "1 native test failed: Foreign parent quest completion must be cleared; corrected in final implementation.",
+      "final_native_evidence": "D:\\MC\\skycore-build\\pack-integration\\20261117T045351791250Z",
+      "final_native_result": "docs/pack/entropy-step-3-evidence/review-1/final-native-result.json",
+      "final_native_tests_passed": 2,
+      "checks": [
+        {
+          "command": [
+            "python",
+            "-B",
+            "tools/build_pack.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "log": "docs/pack/entropy-step-3-evidence/review-1/01-check.log"
+        },
+        {
+          "command": [
+            "python",
+            "-B",
+            "tools/validate_pack.py"
+          ],
+          "exit_code": 0,
+          "log": "docs/pack/entropy-step-3-evidence/review-1/02-check.log"
+        },
+        {
+          "command": [
+            "python",
+            "-B",
+            "tools/validate_entropy_pack.py"
+          ],
+          "exit_code": 0,
+          "log": "docs/pack/entropy-step-3-evidence/review-1/03-check.log"
+        },
+        {
+          "command": [
+            "node",
+            "--test",
+            "tools/milestone_bridge.test.cjs",
+            "tools/entropy_content.test.cjs"
+          ],
+          "exit_code": 0,
+          "log": "docs/pack/entropy-step-3-evidence/review-1/04-check.log"
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "minecraft/mods/rhino-2101.2.8-build.91.jar",
+            "tools/CheckRhinoSyntax.java",
+            "minecraft/kubejs/server_scripts/skypack/20_milestone_bridge.js"
+          ],
+          "exit_code": 0,
+          "log": "docs/pack/entropy-step-3-evidence/review-1/05-check.log"
+        }
+      ]
+    }
+  ]
+}

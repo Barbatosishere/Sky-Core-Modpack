@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "original_mod_count": 287,
+  "repairs": [
+    {
+      "required_by": "omnisequence-transfinite-21.3.0.1.jar",
+      "required_mod_id": "appliedenhancements",
+      "required_version_range": "[1.1.2,)",
+      "installed_file": "appliedenhancements-1.1.5.jar",
+      "version": "1.1.5",
+      "source_kind": "existing_local_instance",
+      "source": "D:/MC/PrismLauncher_minecraft/AQS-0.2.5/minecraft/mods/appliedenhancements-1.1.5.jar",
+      "sha256": "17253971fb0faaf4234e5514443fcd8a5f39a56c08617f73354485999a233ada",
+      "verified_requirements": {"minecraft": "[1.21.1]", "neoforge": "[21.1.220,)", "ae2": "[19.2.17,)"},
+      "runtime_verified": false
+    }
+  ]
+}

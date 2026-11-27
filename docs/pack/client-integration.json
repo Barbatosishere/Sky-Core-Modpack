@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "status": "original_prism_client_chapter1_and_jvm_restart_passed",
+  "completed_at_utc": "2026-11-16T01:25:25.993887+00:00",
+  "instance": "D:/MC/PrismLauncher_minecraft/1.21.1(1)",
+  "evidence_directory": "D:/MC/skycore-build/client-integration/20261116T003356102434Z",
+  "launch_entrypoint": [
+    "D:/MC/PrismLauncher/prismlauncher.exe",
+    "--launch",
+    "1.21.1(1)"
+  ],
+  "launch_kind": "Original Prism production client, not a ModDev run or a GameTest process",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "java": "Microsoft OpenJDK 21.0.7 (Prism-managed java-runtime-delta)",
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "gpu": "GeForce RTX 2060",
+    "opengl": "4.6.0",
+    "driver": "610.88"
+  },
+  "active_top_level_jars": 286,
+  "displayed_mod_count": 341,
+  "excluded_client_jars": [],
+  "qa_mods_or_java_agents_installed": false,
+  "core_jar_sha256": "4f1813259d32b5f9919a100a4a50e7091a58586a64944e1c4c29889befe7b67d",
+  "jvm_sessions": [
+    {
+      "pid": 27080,
+      "exit_code": 0,
+      "main_menu_seconds": 147.064,
+      "menu_to_world_seconds": 59.303345
+    },
+    {
+      "pid": 31500,
+      "exit_code": 0,
+      "main_menu_seconds": 101.927,
+      "menu_to_world_seconds": 40.910713
+    }
+  ],
+  "qa_save": "minecraft/saves/SkyPack Client QA 2026-11-16",
+  "qa_save_initialization": [
+    "created a new named QA save, original saves were empty",
+    "created real FTB party SkyPackClientQA before block placement",
+    "admin supplied only stone test platform and one rock core",
+    "set peaceful, disabled mob spawning, cleared default skyblock items"
+  ],
+  "renewable_chapter1_chain": {
+    "actual_rock_clicks": 28,
+    "harvested_fragments": 56,
+    "harvested_residue": 28,
+    "backpack_crafted_fuel": 6,
+    "backpack_crafted_workbench": 1,
+    "processed_quartz": 3,
+    "processed_redstone": 3,
+    "processed_condensate": 4,
+    "processed_soil": 2,
+    "processed_embryo": 1,
+    "fragment_remainder": 36,
+    "germination_inputs_consumed": {
+      "embryo": 1,
+      "condensate": 1
+    }
+  },
+  "admin_core_gives_before_tree": [
+    "skycore:rock_core 1"
+  ],
+  "extra_ordinary_quest_quantity_fixture_after_real_tree": {
+    "minecraft:granite": 16,
+    "minecraft:diorite": 16,
+    "minecraft:andesite": 16,
+    "minecraft:dirt": 4,
+    "minecraft:quartz": 8,
+    "minecraft:redstone": 8
+  },
+  "core_before_restart": {
+    "schema_version": 1,
+    "team_id": "573bb082-25c0-4d32-acb6-f8855cef342c",
+    "unlocked_chapter": 2,
+    "milestones": [
+      "skycore:ch01/core_extracted",
+      "skycore:ch01/workbench_placed",
+      "skycore:ch01/minerals_refined",
+      "skycore:ch01/condensate_obtained",
+      "skycore:ch01/life_embryo_created",
+      "skycore:ch01/first_tree"
+    ]
+  },
+  "core_after_restart": {
+    "schema_version": 1,
+    "team_id": "573bb082-25c0-4d32-acb6-f8855cef342c",
+    "unlocked_chapter": 2,
+    "milestones": [
+      "skycore:ch01/core_extracted",
+      "skycore:ch01/workbench_placed",
+      "skycore:ch01/minerals_refined",
+      "skycore:ch01/condensate_obtained",
+      "skycore:ch01/life_embryo_created",
+      "skycore:ch01/first_tree"
+    ]
+  },
+  "tree_blocks_verified": {
+    "oak_log": [
+      -4,
+      100,
+      3
+    ],
+    "oak_leaves": [
+      -4,
+      104,
+      3
+    ],
+    "soil": [
+      -4,
+      99,
+      3
+    ],
+    "soil_escrow_empty": true
+  },
+  "passed_ui_checks": [
+    "title screen",
+    "default skyblock world creation and integrated-server login",
+    "six Chinese FTB chapter labels and quest descriptions",
+    "manual tutorial submission",
+    "core workbench placement/menu/open/slot interactions/progress/output",
+    "automatic world_fuel completion shown in real FTB UI",
+    "all eight core items searchable in JEI",
+    "vanilla-shaped core workbench recipe shown in JEI",
+    "real germination accepted earned embryo and condensate; live oak tree generated",
+    "first_tree custom task visibly completed after its ordinary collection prerequisites",
+    "normal Save and Quit to Title followed by Quit Game, twice",
+    "new JVM reopened the same save; team UUID, six milestones, chapter 2 and tree unchanged",
+    "first_tree completion reappeared in the real FTB client UI after JVM restart"
+  ],
+  "kubejs_loading": {
+    "server_scripts_loaded": 4,
+    "client_scripts_loaded": 1,
+    "script_loading_errors": 0,
+    "script_loading_warnings": 0,
+    "pack_recipes_added": 64,
+    "pack_recipe_add_failures": 0
+  },
+  "screenshots": {
+    "main-menu.png": "docs/pack/client-evidence/main-menu.png",
+    "six-chapters.png": "docs/pack/client-evidence/six-chapters.png",
+    "workbench.png": "docs/pack/client-evidence/workbench.png",
+    "first-tree.png": "docs/pack/client-evidence/first-tree.png",
+    "restored-task.png": "docs/pack/client-evidence/restored-task.png"
+  },
+  "discarded_capture_evidence": "PrintWindow returned stale OpenGL frames for the second session (43..48); they were not used for pass/fail. 49 onward capture the verified foreground client rectangle.",
+  "runtime_config_note": "FTB Quests normalized the generated JSON-subset SNBT to native SNBT and defaults; preserved in the evidence directory and canonical files regenerated after both JVMs closed. Ordinary first-launch config/options and the QA save remain in the original instance.",
+  "remaining_findings": [
+    "PackMenu still shows default modpack background/logo/custom-button placeholders",
+    "Core v1 does not provide JEI categories for stone_processing/germination; item search and the vanilla crafting recipe were verified, processing instructions currently come from quests",
+    "Default SkyblockBuilder template contains its original chest/island/start items; the v1 test uses the documented administrator-supplied rock-only platform, not a finished one-click survival start",
+    "Upstream non-fatal logs remain: missing AnvilCraft KubeJS plugin class, JEI create potion subtype duplicate registration, Just Dire Things Patchouli book compilation error, optional recipes/tags/textures and BBL empty pigment tags"
+  ],
+  "not_verified": [
+    "independent dedicated server plus graphical client over TCP",
+    "multiple real clients and multiplayer load",
+    "shaderpack-specific rendering and other GPUs",
+    "all chapters and future world/ecology/portal/trade systems"
+  ],
+  "modified_authored_files": [
+    "instance.cfg",
+    "tools/client_window.py",
+    "docs/pack/client-validation.md",
+    "docs/pack/client-integration.json",
+    "docs/pack/client-evidence/*",
+    "docs/pack/README.md",
+    "docs/pack/validation.md",
+    "docs/pack/first-chapter-playtest.md",
+    "docs/pack/skycore-installation.json"
+  ],
+  "note": "Client evidence is distinct from the earlier two server GameTests and nine script regressions; tests are not counted twice."
+}

@@ -1,0 +1,46 @@
+{
+  "core-version.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\03-title.png",
+    "sha256": "bf44be2b781d1468adb015be74b39309e1d85ddf4d79d0ffd4e81343a1b27849"
+  },
+  "world-fuel-output.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\21-world-fuel-output.png",
+    "sha256": "f8735495beccd726f88a041911c5e7add903109d251047bec8ce5a9c89dfbeb1"
+  },
+  "recovery-crafting.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\20-recovery-recipe.png",
+    "sha256": "461ac7737f236eeca6b5fd29653cccbc2d25db1f13d2285bc27e26e61c69ca48"
+  },
+  "live-tree.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\43-safe-tree-final.png",
+    "sha256": "243ab177c2647a92baf8ba19e70b71e0a5312e2477d0ad3de52440f242a1df68"
+  },
+  "production-task.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\23-production-quest.png",
+    "sha256": "2ccd19aafbef9013954d3af818f9b727b5f547a10f351ea657336071ede4577d"
+  },
+  "supply-task.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\24-supply-quest.png",
+    "sha256": "dbe6780688c177541545b5e5f8d253069199d795e0cb295afc95cef2031cf014"
+  },
+  "jei-information.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\26-world-fuel-jei-information.png",
+    "sha256": "af6b925058ab78e1529b334e2292614b0d672f08828a7946db04f868a4739870"
+  },
+  "player-warning.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\41-player-warning.png",
+    "sha256": "949a2f38ad905feeb3faee5891ff4d9df27a9f997fea429149bc220e40a725ad"
+  },
+  "full-capacity.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\27-full-capacity-rejected.png",
+    "sha256": "a37ad236b896512675dfb4029f3cd6dd55f8779bb4fe74631dc826af5d71d1ad"
+  },
+  "mechanical-toggle.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\39-toggle-sneak-active.png",
+    "sha256": "bcf2244e3cc16d6e318d74043f0a906b1a1470415f88ac372100e784f0e1558d"
+  },
+  "registered-items.png": {
+    "source": "D:\\MC\\skycore-build\\entropy-client-step7\\20261118T002202130751Z\\25-jei-skycore.png",
+    "sha256": "0f9104cd888f4efdfa0008b08c5138043475d1c6e8ec4ff4c57add754f6689c0"
+  }
+}

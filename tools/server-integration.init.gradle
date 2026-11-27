@@ -1,0 +1,36 @@
+// Ad-hoc configuration of the existing Core build; does not edit that project or the Prism instance.
+gradle.projectsEvaluated {
+    def p = gradle.rootProject
+    def sourceRoot = new File(p.property('pack_integration_sources').toString())
+    def resourceRoot = new File(p.property('pack_integration_resources').toString())
+    def excluded = new File(p.property('pack_integration_exclusions').toString()).readLines('UTF-8').findAll { !it.isBlank() }.toSet()
+    def runtime = p.configurations.getByName('packSmokeRuntimeOnly')
+    def additions = []
+    runtime.dependencies.toList().each { dependency ->
+        if (dependency instanceof org.gradle.api.artifacts.FileCollectionDependency) {
+            def files = dependency.files.files
+            if (files.any { excluded.contains(it.name) }) {
+                runtime.dependencies.remove(dependency)
+                additions.addAll(files.findAll { !excluded.contains(it.name) })
+            }
+        }
+    }
+    if (!additions.isEmpty()) runtime.dependencies.add(p.dependencies.create(p.files(additions)))
+    def kept = p.fileTree("${p.property('pack_minecraft_dir')}/mods") { include '*.jar' }.files.findAll { !excluded.contains(it.name) }
+    p.sourceSets.packSmoke.java.setSrcDirs([new File(sourceRoot, 'java')])
+    if (p.findProperty('pack_legacy_core') == 'true') p.sourceSets.packSmoke.java.exclude('**/Entropy*Tests.java')
+    p.sourceSets.packSmoke.resources.setSrcDirs([resourceRoot])
+    p.sourceSets.packSmoke.compileClasspath += p.files(kept)
+    p.tasks.named('compilePackSmokeJava', JavaCompile) { options.compilerArgs.add('-proc:none') }
+    def qa = p.neoForge.mods.maybeCreate('skypack_smoke')
+    qa.sourceSet(p.sourceSets.packSmoke)
+    p.neoForge.runs.named('fullPackSmokeServer') {
+        type = 'gameTestServer'
+        loadedMods = [qa]
+        programArguments.set([])
+        systemProperty 'neoforge.enabledGameTestNamespaces', 'skypack_smoke'
+        systemProperty 'skypack.legacyCore', p.findProperty('pack_legacy_core') ?: 'false'
+        systemProperty 'skypack.hazardsOnly', p.findProperty('pack_hazards_only') ?: 'false'
+    }
+    p.logger.lifecycle("Pack integration excludes client renderers only: ${excluded.sort()}")
+}

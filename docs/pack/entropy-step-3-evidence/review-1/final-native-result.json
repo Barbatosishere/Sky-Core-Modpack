@@ -1,0 +1,31 @@
+{
+  "exit_code": 0,
+  "passed": true,
+  "original_changed_files": [],
+  "entropy_runtime_acceptance": false,
+  "mode": "legacy_core_compatibility",
+  "excluded_client_jars": [
+    "BetterPingDisplay-1.21.1-1.1.jar",
+    "Controlling-neoforge-1.21.1-19.0.5.jar",
+    "I18nUpdateMod-3.7.0-all.jar",
+    "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "athena-neoforge-1.21.1-4.0.6.jar",
+    "clienttweaks-neoforge-1.21.1-21.1.15.jar",
+    "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+    "createbetterfps-1.21.1-1.1.5.jar",
+    "createjeicompat-1.0.3.jar",
+    "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "fusion-1.3.16-neoforge-mc1.21.1.jar",
+    "iris-flywheel-compat-NeoForge-2.4.0.jar",
+    "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "jecharacters-1.21.1-neoforge-4.5.30.jar",
+    "jeimultiblocks-1.21.1-1.0.6.jar",
+    "mafglib-0.4.3+mc1.21.1.jar",
+    "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+    "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "tweakerge-0.4.3+mc1.21.1.jar"
+  ],
+  "fixture_core_state": "controlled QA state for projection; real chain tested separately"
+}
