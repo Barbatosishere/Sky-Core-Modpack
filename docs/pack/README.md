@@ -58,7 +58,7 @@ AE 合成单元加入 Mek 基础控制电路，冶金灌注机加入苔藓、魔
 
 验证直接使用现有实例的发布 JAR、配置、脚本和任务，不新建 Prism 实例。测试世界和运行时配置写入实例外的构建目录，原实例的存档不参与测试。未验证的功能保留在联调清单中。
 
-首次修复时从本机 AQS 实例补入 Applied Enhancements 1.1.5，此后随版本更新升级到 1.1.7。初始来源和摘要见 `dependency-repairs.json` 和 `original-mods.sha256`。现装启用 286 个顶层 JAR。3 个不兼容附属模组保存在 `minecraft/mods-disabled`，替换下来的 JAR 保存在各次更新的备份中。
+首次修复时从本机 AQS 实例补入 Applied Enhancements 1.1.5，此后随版本更新升级到 1.1.7。初始来源和摘要见 `dependency-repairs.json` 和 `original-mods.sha256`。现装启用 286 个顶层 JAR。`minecraft/mods-disabled` 中共 9 个 JAR：3 个不兼容附属模组，以及 6 个替换下来的旧版 Sky Core（0.1.0、0.1.1、0.1.3、0.1.4、0.2.0、0.2.1，供回滚使用）。其他替换下来的 JAR 保存在各次更新的备份中。
 
 实际启动确认的归档对象为旧版 `anvilcraft_kubejs`、`anvilcrafttransducers` 0.1-beta 和 `appliedas` 0.5.0，分别存在版本限制、移除的 ConfigManager API 和祭坛 Mixin 签名冲突。没有其他模组声明依赖它们，当前主线也未引用；其附加功能暂不启用。归档依据、摘要与回滚说明见 `compatibility-repairs.json`。铁砧 1.6 自身声明的 KubeJS 插件类也缺失，未将其当作可用接口。
 
