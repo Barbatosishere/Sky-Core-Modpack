@@ -169,14 +169,14 @@
             "燃料耗尽只收缩本机扩展范围；多个保护取并集，其他机器覆盖仍有效。强制移除只撤销该机器的保护。",
             "逆熵机正常采掘、爆炸和活塞不能移除。若被管理员强制移除，在背包按“碎石、原初燃料／残渣、碎石”2×2重建；原初燃料由4残渣制成。无需木、水、电或生命。",
             "世界复苏仪另有独立供养：在线断供10分钟转晴并减缓自然作物生长，30分钟停止自然生长与繁殖，60分钟停止村民补货。恢复燃料后解除；建筑、已有生命和永久里程碑保留。",
-            "全队离线时，供养计时与原生态衰退计时暂停，覆盖保留；机器区块卸载不替代全队离线。"
+            "全队离线时，供养计时与原生态衰退计时暂停，覆盖保留；机器区块卸载不替代全队离线。全队离线期间，本队世界的自然作物生长、繁殖和村民补货也会停止，有队员上线后按当前断供时长恢复。"
           ],
           "description_en": [
             "With no fuel, an anti-entropy field still protects its own 16×16 chunk at full height; keep existing buildings and life inside the protected area. Once fed World Fuel, by default it covers a 3×3 chunk area centered on the machine's chunk.",
             "Running out of fuel only shrinks this machine's extended area; protection areas combine, and other machines' coverage stays in effect. Force-removing a machine revokes only that machine's protection.",
             "An anti-entropy field cannot be removed by normal mining, explosions or pistons. If an admin force-removes it, rebuild it in your inventory with a 2×2 pattern of \"Stone Fragment, Primordial Fuel / Mineral Residue, Stone Fragment\"; Primordial Fuel is made from 4 Mineral Residue. No wood, water, power or life needed.",
             "The World Restorer has its own separate fuel supply: after 10 minutes unfunded while online, the weather clears and natural crop growth slows; after 30 minutes, natural growth and breeding stop; after 60 minutes, villagers stop restocking. Restoring fuel lifts these effects; buildings, existing life and permanent milestones are kept.",
-            "While your whole team is offline, the fuel timer and the native ecosystem decay timer pause, and coverage is kept; an unloaded machine chunk does not count as the whole team being offline."
+            "While your whole team is offline, the fuel timer and the native ecosystem decay timer pause, and coverage is kept; an unloaded machine chunk does not count as the whole team being offline. While the whole team is offline, natural crop growth, breeding and villager restocking in your team's worlds also stop; once a member is back online, they resume according to the current unfunded time."
           ]
         },
         {

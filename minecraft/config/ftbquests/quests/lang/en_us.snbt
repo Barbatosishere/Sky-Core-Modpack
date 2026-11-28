@@ -42,7 +42,7 @@
     "Running out of fuel only shrinks this machine's extended area; protection areas combine, and other machines' coverage stays in effect. Force-removing a machine revokes only that machine's protection.",
     "An anti-entropy field cannot be removed by normal mining, explosions or pistons. If an admin force-removes it, rebuild it in your inventory with a 2×2 pattern of \"Stone Fragment, Primordial Fuel / Mineral Residue, Stone Fragment\"; Primordial Fuel is made from 4 Mineral Residue. No wood, water, power or life needed.",
     "The World Restorer has its own separate fuel supply: after 10 minutes unfunded while online, the weather clears and natural crop growth slows; after 30 minutes, natural growth and breeding stop; after 60 minutes, villagers stop restocking. Restoring fuel lifts these effects; buildings, existing life and permanent milestones are kept.",
-    "While your whole team is offline, the fuel timer and the native ecosystem decay timer pause, and coverage is kept; an unloaded machine chunk does not count as the whole team being offline."
+    "While your whole team is offline, the fuel timer and the native ecosystem decay timer pause, and coverage is kept; an unloaded machine chunk does not count as the whole team being offline. While the whole team is offline, natural crop growth, breeding and villager restocking in your team's worlds also stop; once a member is back online, they resume according to the current unfunded time."
   ],
   "quest.6A2A296896207CE5.title": "Hold Your Shelter",
   "quest.6A2A296896207CE5.quest_desc": [
